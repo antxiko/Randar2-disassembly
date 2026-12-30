@@ -1,0 +1,5 @@
+# ASCII.BIN: el juego de letras
+B 0xD000 ===== EL JUEGO DE LETRAS =====
+B 0xD000 256 letras de ocho filas: las latinas, mas gruesas que las de la BIOS, y los dos kana. AUTOEXEC las copia con _FONTRN y las pone con _FONSET.
+D 0xD000 0xD800 letras  Una letra por renglon
+F 0xD000 8

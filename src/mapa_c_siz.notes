@@ -1,0 +1,5 @@
+# C-SIZ.MAP: la cueva de Shizukani
+B 0xD000 ===== C-SIZ.MAP: LA CUEVA DE SHIZUKANI =====
+B 0xD000 50 casillas por fila y 50 filas; cada numero es un dibujo de 16 x 16 de la hoja de ese sitio.
+D 0xD000 0xD9C4 mapa  Una fila por renglon, de arriba abajo
+F 0xD000 50

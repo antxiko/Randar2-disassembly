@@ -1,0 +1,68 @@
+JUEGO	A	cuentas; el número al azar; el precio	counters; the random number; the price
+JUEGO	A$	una letra; un dato que se lee; el nombre de lo que se encuentra	one letter; an item of DATA; the name of what is found
+JUEGO	B	cuentas; qué enemigo sale	counters; which enemy appears
+JUEGO	B$	la frase que se va a escribir letra a letra; el dibujo de un sprite	the sentence about to be typed letter by letter; the drawing of a sprite
+JUEGO	BA	1 dentro de una pelea	1 while in a fight
+JUEGO	C	cuentas; un color; la fuerza de una pieza	counters; a colour; the power of a part
+JUEGO	C()	los dieciséis colores, para subirlos uno a uno hasta el blanco	the sixteen colours, to raise them one step at a time up to white
+JUEGO	D	el daño de un golpe, en %	the damage of a blow, in %
+JUEGO	D1	la defensa que le queda al enemigo	the defence the enemy has left
+JUEGO	D2	el daño antes del último número al azar	the damage before the last random number
+JUEGO	E	el número de una pieza	the number of a part
+JUEGO	E()	el enemigo: 1 daño, 2 puntos que da, 3 ataque, 4 segundo ataque, 7 no lo lee nadie, 8 defensa, 9 lo que cambia contra un arma, 10 contra una espada, 11 cuánto pesa la corrección del arma, 12 de lo que deja, % de que sea un arma, 13 qué arma, 14 % de fallar	the enemy: 1 damage, 2 points it gives, 3 attack, 4 second attack, 7 nobody reads it, 8 defence, 9 change against a gun, 10 against a sword, 11 how much the weapon's correction weighs, 12 of what it drops, % chance of a weapon, 13 which one, 14 % chance of missing
+JUEGO	EG	el ataque del enemigo; o lo que cambia su defensa contra este arma	the enemy's attack; or how its defence changes against this weapon
+JUEGO	H	cuántos Naoruze se compran	how many Naoruze to buy
+JUEGO	H()	todo lo del héroe; el detalle, en la página de las variables	everything about the hero; the detail is on the variables page
+JUEGO	I	cuentas	counters
+JUEGO	J	cuentas	counters
+JUEGO	JT	lo que ya ha pasado con el profesor Curry; en Ankoku, si ya se ha hablado	what has already happened with Professor Curry; on Ankoku, whether you have already talked
+JUEGO	K	cuentas; en Nantoka, por dónde va la escena	counters; on Nantoka, how far the scene has got
+JUEGO	KK	la tecla, en número	the key, as a number
+JUEGO	KK$	la tecla	the key
+JUEGO	LY	lo que tarda en llegar el rayo hasta el enemigo	how long the beam takes to reach the enemy
+JUEGO	M	en qué planeta se está, para saber qué pueblo cargar	which planet you are on, to know which town to load
+JUEGO	M$	el nombre del destino	the name of the destination
+JUEGO	M()	años luz de cada camino; M(9), los que quedan	light years of each route; M(9), those left
+JUEGO	M1	qué camino se sigue	which route is being followed
+JUEGO	M2	el destino	the destination
+JUEGO	M3	el destino que había antes de cambiar de rumbo	the destination before the change of course
+JUEGO	M4	el planeta en el que se está	the planet you are on
+JUEGO	ME$()	las frases del que atiende	the lines of whoever serves you
+JUEGO	MM$	lo que se va tecleando	what is being typed
+JUEGO	MP	la esquina del mapa que se pinta	the corner of the map being drawn
+JUEGO	MS$	el nombre del enemigo	the enemy's name
+JUEGO	N	cuentas de los colores	counters for the colours
+JUEGO	NA$	el nombre del jugador	the player's name
+JUEGO	O()	por cada rango, 70, 50, 20 y 0; no la lee nadie	for each rank, 70, 50, 20 and 0; nobody reads it
+JUEGO	P	la hoja de la lista de la tienda; en los mapas, 1 con el mapa ya puesto	the page of the shop list; on the maps, 1 once the map is up
+JUEGO	P1	la pieza elegida	the chosen part
+JUEGO	Q	por qué letra de la frase va, o en qué columna	which letter of the sentence it is on, or in which column
+JUEGO	Q$	el número del fichero	the file number
+JUEGO	QW	por qué letra de la frase va, en los pueblos	which letter of the sentence it is on, in the towns
+JUEGO	R()	por cada rango, % de fallar el tiro. Solo se rellena en el espacio: en tierra vale 0	for each rank, % chance of missing the shot. Only filled in out in space: on land it is 0
+JUEGO	RG	la fuerza del arma	the power of the weapon
+JUEGO	S	hacia dónde se empuja el mando	which way the stick is pushed
+JUEGO	S1	no la lee nadie	nobody reads it
+JUEGO	S2	divide el daño, pero siempre vale 1	divides the damage, but it is always 1
+JUEGO	SG	la corrección del arma	the correction of the weapon
+JUEGO	ST	hacia dónde se empuja el mando, en los menús	which way the stick is pushed, in the menus
+JUEGO	ST()	no es una variable: es STRIG(1) mal escrito, STIRG(1), y el BASIC lo toma por una matriz vacía	not a variable: it is STRIG(1) misspelled as STIRG(1), which BASIC takes for an empty array
+JUEGO	T	qué dibujo toca de los dos de la animación	which of the two animation drawings is next
+JUEGO	T1	el mando con el que se dispara	the stick used to fire
+JUEGO	T2	el otro botón	the other button
+JUEGO	T3	1 si se ha pulsado aceptar, 2 si se ha pulsado cancelar	1 if accept was pressed, 2 if cancel was
+JUEGO	TJ	si la frase se escribe de golpe o letra a letra	whether the sentence appears at once or letter by letter
+JUEGO	TM	los segundos que quedan para salir de Ankoku	the seconds left to get out of Ankoku
+JUEGO	TS	no la lee nadie	nobody reads it
+JUEGO	V	qué dibujo le toca a la espada	which drawing goes with the sword
+JUEGO	W	el renglón de la frase, en los pueblos	the line of the sentence, in the towns
+JUEGO	X	dónde se pinta: columna	where it is drawn: column
+JUEGO	X()	dónde está cada planeta en el mapa: columna	where each planet is on the map: column
+JUEGO	XL	dónde está el enemigo: columna	where the enemy is: column
+JUEGO	XY	la casilla del héroe: su dirección en el mapa	the hero's square: its address in the map
+JUEGO	Y	dónde se pinta: fila; o la opción elegida	where it is drawn: row; or the chosen option
+JUEGO	Y()	dónde está cada planeta en el mapa: fila	where each planet is on the map: row
+JUEGO	Y1	cuántas opciones tiene el menú	how many options the menu has
+JUEGO	YD	cuántas opciones tiene la lista	how many options the list has
+JUEGO	YL	dónde está el enemigo: fila	where the enemy is: row
+JUEGO	Z	la nave del final: columna	the ship of the ending: column

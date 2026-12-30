@@ -1,0 +1,42 @@
+# DEL.BIN: borra la ventana de los dibujos
+B 0xCD50 ===== BORRAR LA VENTANA DE LOS DIBUJOS =====
+B 0xCD50 A=USR(0) desde el BASIC. No borra el cuadro de golpe: traza una raya negra de cada ocho, luego las de debajo, y en ocho vueltas lo tapa
+B 0xCD50 entero, como una persiana. La ventana es de 112 x 112 puntos, desde la columna 16 y la fila 24.
+L 0xCD50 borra_ventana  Tapa la ventana de los dibujos con rayas
+L 0xCD79 raya  Una raya de lado a lado de la ventana
+L 0xCDA1 otra_vuelta  Vuelve arriba, una fila mas abajo que antes
+D 0xCDC3 0xCDC4 sobra  Un byte de mas al guardar el fichero
+C 0xCD50 la primera fila de la ventana
+C 0xCD53 0xCA15 la fila de la raya
+C 0xCD57 GYPOS: la raya acaba en la misma fila en que empieza
+C 0xCD5B la columna 127, el borde derecho
+C 0xCD5E GXPOS
+C 0xCD62 catorce rayas por vuelta, y una de mas porque resta antes de mirar
+C 0xCD64 0xCA17 rayas que quedan
+C 0xCD67 ocho vueltas
+C 0xCD69 0xCA18 vueltas que quedan
+C 0xCD6D ATRBYT: el color 0
+C 0xCD70 LOGOPR: pintar encima sin mezclar
+C 0xCD73 en que fila empezo esta vuelta
+C 0xCD76 0xCA19 en que fila empezo la vuelta
+C 0xCD79 0xCA17 rayas que quedan
+C 0xCD7D 0xCA17 rayas que quedan
+C 0xCD80 catorce rayas hechas
+C 0xCD83 desde la columna 16
+C 0xCD86 0xCA15 la fila de la raya
+C 0xCD8A NVBXFL, en la SUB-ROM: rellenar un rectangulo
+C 0xCD91 0xCA15 la fila de la raya
+C 0xCD94 la siguiente, ocho filas mas abajo
+C 0xCD98 0xCA15 la fila de la raya
+C 0xCD9B 0xFCB5 GYPOS
+C 0xCD9E raya: Una raya de lado a lado de la ventana
+C 0xCDA1 0xCA18 vueltas que quedan
+C 0xCDA5 0xCA18 vueltas que quedan
+C 0xCDA8 ocho vueltas de catorce: las 112 filas
+C 0xCDAB 0xCA17 rayas que quedan
+C 0xCDAE 0xCA19 en que fila empezo la vuelta
+C 0xCDB1 empieza una fila mas abajo
+C 0xCDB5 0xCA15 la fila de la raya
+C 0xCDB9 0xFCB5 GYPOS
+C 0xCDBD 0xCA19 en que fila empezo la vuelta
+C 0xCDC0 raya: Una raya de lado a lado de la ventana

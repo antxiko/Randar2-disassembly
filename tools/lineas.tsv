@@ -1,0 +1,2432 @@
+AUTOEXEC.BAS	10	10	FBB1 es BASROM: con un 1, CTRL+STOP ya no corta el programa
+AUTOEXEC.BAS	20	30	Carga el motor de música del título: se instala en una ranura con memoria y añade nueve órdenes al BASIC
+AUTOEXEC.BAS	40	40	Mira qué chip de sonido hay
+AUTOEXEC.BAS	50	70	El juego de letras: de una tabla de un bit pasa a la pantalla, y desde ahí escribe el PRINT
+AUTOEXEC.BAS	80	80	Sitio para el código máquina, de CA00 en adelante
+AUTOEXEC.BAS	90	90	Al título
+TITLE.BAS	10	40	Firma: Randar II, Revenge of Death, presentado por Compile, 1989
+TITLE.BAS	50	50	El título
+TITLE.BAS	60	100	SCREEN 5, un disco en la memoria para pasar la partida de un programa a otro, y el canal 1 para escribir letras en la pantalla
+TITLE.BAS	110	110	Colores
+TITLE.BAS	120	160	Los colores, con la pantalla apagada
+TITLE.BAS	170	170	El título, dibujado
+TITLE.BAS	180	210	El sprite del cursor
+TITLE.BAS	220	280	El dibujo del título, comprimido, y su música
+TITLE.BAS	290	330	Espera el botón, o el segundo del mando
+TITLE.BAS	340	392	El cartel de START y CONTINUE, por la página de detrás
+TITLE.BAS	400	470	Elegir con los cursores
+TITLE.BAS	480	490	A una partida nueva o a la guardada
+TITLE.BAS	500	541	El nombre se escribe en kana. Si se teclean letras latinas, riñe: "¡Te he dicho que lo escribas en kana!"
+TITLE.BAS	542	543	Y al rato lo borra y vuelve a poner el kana
+TITLE.BAS	550	555	Una tecla
+TITLE.BAS	560	600	RETURN acaba, la de borrar borra, y lo demás se añade: caben ocho, pero solo se ven seis
+TITLE.BAS	610	613	Quita los blancos de detrás
+TITLE.BAS	620	630	Calla la música y a preparar la pantalla del juego
+TITLE.BAS	640	700	La pantalla con el marco, comprimida, y sus colores
+TITLE.BAS	710	710	El código que borra la ventana de los dibujos
+TITLE.BAS	720	720	La partida guardada va por otro lado
+TITLE.BAS	730	770	Una partida nueva: los números de salida de 1310. T1 y T2 son los dos botones del mando
+TITLE.BAS	780	800	El rango, en letras
+TITLE.BAS	810	830	Daño, puntos y dinero
+TITLE.BAS	831	840	El nombre, centrado
+TITLE.BAS	850	900	El arma, la espada, la armadura, el escudo y el motor, en letras
+TITLE.BAS	910	940	El objeto de curar y cuántos hay
+TITLE.BAS	950	950	A empezar
+TITLE.BAS	960	980	Escribe el nombre número A de la lista
+TITLE.BAS	990	1080	La partida se escribe en el disco de la memoria: así la lee el programa siguiente
+TITLE.BAS	1090	1090	En un punto de la pantalla que no se ve va el número del planeta
+TITLE.BAS	1100	1100	A cargar la música del viaje
+TITLE.BAS	1160	1160	Rótulos que no lee nadie
+TITLE.BAS	1170	1170	Los cuatro rangos
+TITLE.BAS	1180	1200	Las diecisiete armas de fuego, de "ninguna" a Final Scatter
+TITLE.BAS	1210	1230	Las diecisiete espadas
+TITLE.BAS	1240	1250	Las armaduras
+TITLE.BAS	1260	1270	Los escudos
+TITLE.BAS	1280	1280	Los motores
+TITLE.BAS	1290	1290	El objeto de curar
+TITLE.BAS	1300	1300	El nombre
+TITLE.BAS	1310	1320	Con lo que se empieza: salto de 1 año luz, sin daño, rango Normal, pistola, 10 GOLD y el peor motor
+TITLE.BAS	1330	1340	Los colores del juego
+TITLE.BAS	1350	1430	CONTINUE: lee la única partida del disco
+TITLE.BAS	1440	1500	A qué grupo de planetas pertenece
+TITLE.BAS	1510	1610	Los objetos importantes que ya se tienen, dibujados
+TITLE.BAS	1620	1660	Baja la música poco a poco y la calla
+TITLE.BAS	1670	1690	Los colores del título
+TITLE.BAS	1700	1780	El dibujo del cursor, en ceros y unos: un marciano
+LOAD1.BAS	10	40	Cambia la música del título por la del viaje
+LOAD1.BAS	50	50	El código que borra la ventana
+LOAD1.BAS	60	130	Según el planeta que dejó apuntado el título, a su pueblo
+LOAD2.BAS	10	40	Cambia la música del viaje por la del Planeta Oscuro
+LOAD2.BAS	50	60	El código que borra la ventana y el que mueve el mapa
+LOAD2.BAS	70	70	A la base
+OTO-T.BAS	10	20	El pueblo del planeta Otto
+OTO-T.BAS	30	30	Arranque: memoria y ventana de gráficos
+OTO-T.BAS	50	80	Sitio para dos ficheros, los números del héroe, y el canal de las letras
+OTO-T.BAS	81	88	Los dibujos de las tiendas, comprimidos, a las páginas de detrás
+OTO-T.BAS	90	90	Lee la partida del disco de la memoria
+OTO-T.BAS	100	100	El código que borra la ventana
+OTO-T.BAS	270	287	Los colores
+OTO-T.BAS	290	340	El sprite del cursor
+OTO-T.BAS	350	350	La música del pueblo
+OTO-T.BAS	400	416	El menú de los sitios. Con el profesor rescatado hay uno más: el laboratorio
+OTO-T.BAS	420	450	Se elige con los cursores
+OTO-T.BAS	460	470	A la tienda que sea
+OTO-T.BAS	500	500	No se llega nunca
+OTO-T.BAS	530	570	Cierra el menú y limpia el texto
+OTO-T.BAS	580	670	El recuadro de SÍ o NO
+OTO-T.BAS	700	760	Espera una tecla o un rato, y otra vez al menú. FALLO: pone STIRG en vez de STRIG, así que el botón del mando no cuenta
+OTO-T.BAS	800	860	Lo mismo, pero vuelve a quien llamó. Con el mismo STIRG
+OTO-T.BAS	1000	1060	La tienda de piezas: el dependiente y su saludo
+OTO-T.BAS	1070	1180	Dos hojas de cosas en venta: la última línea pasa la hoja
+OTO-T.BAS	1190	1192	La última de la segunda hoja es el Naoruze, que se vende por unidades
+OTO-T.BAS	1200	1220	El precio, y si llega el dinero
+OTO-T.BAS	1230	1290	No llega: ¿algo más?
+OTO-T.BAS	1300	1330	Lo que cuesta, y si se lo queda
+OTO-T.BAS	1340	1345	Lo cobra
+OTO-T.BAS	1350	1376	El nombre, de qué clase es y qué fuerza da
+OTO-T.BAS	1380	1430	Se pone en su sitio: arma, espada, armadura, escudo o motor. Lo que se llevaba se pierde
+OTO-T.BAS	1440	1445	El Naoruze: se suman los comprados
+OTO-T.BAS	1450	1460	Y se escribe a la derecha
+OTO-T.BAS	1480	1491	Cuántos Naoruze: arriba y abajo, de 1 a 99
+OTO-T.BAS	1492	1493	No caben más de 99
+OTO-T.BAS	1500	1565	El taller: cuesta 2 GOLD por cada punto de daño
+OTO-T.BAS	1570	1590	¿Lo arregla?
+OTO-T.BAS	1600	1600	Si no llega el dinero, arregla lo que alcance
+OTO-T.BAS	1605	1630	Cobra y lo deja como nuevo
+OTO-T.BAS	1640	1650	Sin nada de dinero, no
+OTO-T.BAS	1660	1660	Al menú
+OTO-T.BAS	1700	1761	La policía del espacio: sin puntos no hay nada que hacer
+OTO-T.BAS	1765	1774	Lo que pide para subir de rango: 1.000, 5.000 y 10.000 puntos
+OTO-T.BAS	1775	1779	No llega: compra los puntos, y cuanto más rango, más paga: 1, 2, 5 o 10 GOLD por punto
+OTO-T.BAS	1780	1787	Los puntos se quedan a cero
+OTO-T.BAS	1789	1820	Y dice cuántos faltan para el siguiente
+OTO-T.BAS	1830	1850	Llega: sube el rango, y gasta esos puntos
+OTO-T.BAS	1900	1995	El hotel: guarda la partida en el disco
+OTO-T.BAS	2000	2017	El laboratorio: según lo que ya haya pasado con el profesor Mirin
+OTO-T.BAS	2020	2060	Primera visita: da las gracias y pide Sasanishiki, un metal, para hacer un escudo
+OTO-T.BAS	2070	2090	Aún no se lo has traído
+OTO-T.BAS	2100	2120	Se lo das: se pone a trabajar. Desde aquí cuentan las peleas ganadas
+OTO-T.BAS	2300	2300	No se llega nunca
+OTO-T.BAS	2400	2470	El puerto espacial: al espacio
+OTO-T.BAS	2500	2570	Salir del pueblo, al campo
+OTO-T.BAS	2590	2595	No sale: al menú
+OTO-T.BAS	2600	2650	El bar: el camarero y cuatro clientes
+OTO-T.BAS	2655	2700	Se elige con quién hablar
+OTO-T.BAS	2710	2844	Cada uno, con su dibujo y su frase
+OTO-T.BAS	2850	2860	Al menú
+OTO-T.BAS	2900	2900	No se llega nunca
+OTO-T.BAS	2910	2930	Con menos de cinco peleas ganadas, aún no está
+OTO-T.BAS	2940	2982	Le han robado el escudo especial, y lo han dejado malherido. Lo cuenta y muere
+OTO-T.BAS	2985	2990	Desde ahora hay que buscar al ladrón
+OTO-T.BAS	3000	3040	Lee las frases de la tienda
+OTO-T.BAS	3050	3060	Dice una frase, desde arriba
+OTO-T.BAS	3070	3140	Letra a letra: R es línea nueva, E el final, y con el punto grueso se para un momento. Si no cabe, sube el texto
+OTO-T.BAS	5000	5050	Los botones: 1 el de aceptar, 2 el de volver
+OTO-T.BAS	5060	5140	Los cursores en un menú
+OTO-T.BAS	5500	5580	La partida, al disco de la memoria. XY es la casilla del campo en la que se sale
+OTO-T.BAS	5600	5680	Lee la partida del disco de la memoria
+OTO-T.BAS	5700	5780	La partida, al disco de verdad
+OTO-T.BAS	5800	5890	Fallo del disco: dice el número y pregunta si se repite
+OTO-T.BAS	5900	5990	Fallo del disco al salir: espera a que se meta el disco
+OTO-T.BAS	6000	6040	Baja la música poco a poco y la calla
+OTO-T.BAS	8000	8020	Los colores
+OTO-T.BAS	8050	8070	El dibujo del cursor
+OTO-T.BAS	8150	8200	Frases de la tienda de piezas
+OTO-T.BAS	8250	8280	Frases del taller
+OTO-T.BAS	8300	8340	Frases de la policía
+OTO-T.BAS	9000	9040	Lo que se vende. El Light Shield está mal escrito: ライトシルード
+OTO-T.BAS	9060	9080	Los precios
+OTO-T.BAS	9090	9110	De qué clase es cada cosa
+OTO-T.BAS	9120	9140	Fuerza, multiplicador y número de cada cosa
+OTO-T.BAS	9200	9210	Los rangos
+OTO-T.BAS	9350	9700	Lo que cuentan en el bar
+OTO-T.BAS	9750	9840	Lo que dice el profesor Mirin
+OTO-F.BAS	10	20	El campo del planeta Otto
+OTO-F.BAS	30	30	Arranque: memoria y ventana de gráficos
+OTO-F.BAS	40	51	Los dibujos de los enemigos y del suelo, comprimidos
+OTO-F.BAS	55	60	Los disparos y los menús
+OTO-F.BAS	65	66	El mapa, y el código que lo mueve
+OTO-F.BAS	70	100	Lee la partida, y el canal de las letras
+OTO-F.BAS	110	116	Las dos rutinas en código máquina, y el azar
+OTO-F.BAS	120	150	Desde qué casilla se pinta el mapa
+OTO-F.BAS	160	180	El motor decide lo deprisa que se anda: de 2 a 16 puntos por paso
+OTO-F.BAS	200	230	Los colores
+OTO-F.BAS	240	274	Los tres sprites: el cursor y Randar, en dos colores por línea
+OTO-F.BAS	275	275	La música del campo
+OTO-F.BAS	280	300	Enseña el mapa subiendo siete filas
+OTO-F.BAS	305	310	Lo mismo hacia abajo. No se llega nunca
+OTO-F.BAS	320	340	Pone a Randar en medio
+OTO-F.BAS	350	390	El menú: mirar y curarse
+OTO-F.BAS	420	460	Se elige
+OTO-F.BAS	470	510	Cierra el menú
+OTO-F.BAS	520	610	El recuadro de SÍ o NO
+OTO-F.BAS	620	660	A lo elegido
+OTO-F.BAS	700	750	Los cursores andan; el botón abre el menú
+OTO-F.BAS	800	810	Hacia qué lado
+OTO-F.BAS	820	970	Mira la casilla de al lado y se mueve: cada fila del mapa son 50 casillas
+OTO-F.BAS	1000	1020	Por dónde no se pasa
+OTO-F.BAS	1050	1070	Mueve el mapa, y mira si se ha llegado al pueblo o a la cueva
+OTO-F.BAS	1080	1090	Una vez de cada veinte, un enemigo
+OTO-F.BAS	1150	1170	Mirar: ¿hay un cofre debajo?
+OTO-F.BAS	1180	1260	No hay nada
+OTO-F.BAS	1280	1330	Un cofre: qué lleva, según la casilla. El mapa se queda sin él hasta que se vuelve a entrar
+OTO-F.BAS	1340	1380	Dinero
+OTO-F.BAS	1400	1455	Sugunaoru: cura todo el daño, y desaparece
+OTO-F.BAS	2030	2080	Los botones
+OTO-F.BAS	2090	2170	Los cursores en un menú
+OTO-F.BAS	2180	2180	Elige el enemigo
+OTO-F.BAS	2190	2196	Un enemigo: la pantalla parpadea
+OTO-F.BAS	2200	2270	Cuál de los tres, y sus números
+OTO-F.BAS	2280	2280	Sale ya con algo de daño, al azar, hasta 80 %, y con la fuerza cambiada
+OTO-F.BAS	2290	2340	Lo anuncia y lo dibuja
+OTO-F.BAS	2360	2510	El menú de la pelea: disparar, espada, objeto o huir
+OTO-F.BAS	2520	2520	A lo elegido
+OTO-F.BAS	2530	2560	Huir depende del rango: cuanto más alto, más fácil
+OTO-F.BAS	2570	2595	Ha escapado: otra vez al mapa
+OTO-F.BAS	2600	2740	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+OTO-F.BAS	2750	2750	La fuerza del arma contra este enemigo
+OTO-F.BAS	3000	3020	Sin espada no hay espadazo
+OTO-F.BAS	3030	3150	El espadazo: según cuál se lleve, un dibujo u otro
+OTO-F.BAS	3290	3290	La fuerza de la espada contra este enemigo
+OTO-F.BAS	3420	3520	Una explosión, en tres dibujos
+OTO-F.BAS	3530	3750	Le toca al enemigo: un rayo que baja
+OTO-F.BAS	3870	3970	Lo destruye: doce explosiones, que se pueden saltar con el botón
+OTO-F.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+OTO-F.BAS	4030	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+OTO-F.BAS	4080	4120	A los 100 % cae
+OTO-F.BAS	4130	4180	Lo ha destruido: suma sus puntos
+OTO-F.BAS	4185	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+OTO-F.BAS	4250	4290	¿Acierta el enemigo?
+OTO-F.BAS	4300	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+OTO-F.BAS	4360	4380	Otra ronda
+OTO-F.BAS	4390	4430	Usar el objeto de curar
+OTO-F.BAS	4470	4540	Gasta uno
+OTO-F.BAS	4770	4840	Naoruze: baja el daño de cinco en cinco hasta cero
+OTO-F.BAS	4850	4930	Un arma entre los restos: si se acepta, cambia por la que se lleva
+OTO-F.BAS	5100	5180	Randar muere: treinta explosiones, y al programa OVER
+OTO-F.BAS	5500	5590	La partida, al disco de la memoria
+OTO-F.BAS	5600	5690	Lee la partida del disco de la memoria
+OTO-F.BAS	5700	5740	Ha llegado al pueblo o a la cueva
+OTO-F.BAS	5800	5900	Fallo del disco: espera a que se meta
+OTO-F.BAS	8000	8020	Los colores
+OTO-F.BAS	8030	8080	El cursor y los dos sprites de Randar
+OTO-F.BAS	8090	8090	Tablas de dibujo
+OTO-F.BAS	8100	8110	Sus colores, línea a línea. El segundo está escrito en hexadecimal sin decirlo: 69 y 70 son números normales
+OTO-F.BAS	8200	8200	Los tres enemigos: daño, puntos, ataque, defensa, corrección de cada arma, lo que suelta, lo que falla y por dónde dispara
+OTO-F.BAS	8210	8210	ノズルス: 60 puntos, ataque 100, defensa 120, falla el 20 %; de lo que deja, el 5 % es un arma
+OTO-F.BAS	8220	8220	レッドストーン: 100 puntos, ataque 130, defensa 250, falla el 24 %; de lo que deja, el 2 % es un arma
+OTO-F.BAS	8230	8230	モスラス: 95 puntos, ataque 118, defensa 200, falla el 30 %
+OTO-F.BAS	8240	8240	Y sus nombres
+OTO-F.BAS	8250	8260	Qué dibujo tiene cada espada
+OTO-F.BAS	8300	8340	Baja la música poco a poco y la calla
+OTO-C.BAS	10	20	La cueva del planeta Otto
+OTO-C.BAS	30	30	Arranque: memoria y ventana de gráficos
+OTO-C.BAS	40	65	Los enemigos, el suelo, los disparos y el mapa
+OTO-C.BAS	70	85	Lee la partida, y el canal de las letras
+OTO-C.BAS	90	90	Sin el Dark Light, el código que solo enseña lo que se tiene al lado
+OTO-C.BAS	100	100	Lee la partida, y el canal de las letras
+OTO-C.BAS	110	110	Las dos rutinas en código máquina, y el azar
+OTO-C.BAS	115	125	Las rutinas y la entrada
+OTO-C.BAS	130	150	Desde qué casilla se pinta el mapa
+OTO-C.BAS	160	180	El motor decide lo deprisa que se anda: de 2 a 16 puntos por paso
+OTO-C.BAS	200	230	Los colores
+OTO-C.BAS	240	274	Los tres sprites: el cursor y Randar, en dos colores por línea
+OTO-C.BAS	275	275	La música de las cuevas
+OTO-C.BAS	280	284	Le dice a la rutina de pintar el mapa desde qué casilla empieza
+OTO-C.BAS	285	295	Enseña el mapa subiendo siete filas
+OTO-C.BAS	300	300	Lo mismo hacia abajo. No se llega nunca
+OTO-C.BAS	320	340	Pone a Randar en medio
+OTO-C.BAS	350	390	El menú: mirar y curarse
+OTO-C.BAS	410	410	Al menú
+OTO-C.BAS	420	460	Se elige
+OTO-C.BAS	470	510	Cierra el menú
+OTO-C.BAS	520	610	El recuadro de SÍ o NO
+OTO-C.BAS	620	660	A lo elegido
+OTO-C.BAS	700	750	Los cursores andan; el botón abre el menú
+OTO-C.BAS	800	810	Hacia qué lado
+OTO-C.BAS	820	970	Mira la casilla de al lado y se mueve: cada fila del mapa son 50 casillas
+OTO-C.BAS	1000	1020	Por dónde no se pasa
+OTO-C.BAS	1050	1060	Mueve el mapa, y mira si se ha llegado al pueblo o a la cueva
+OTO-C.BAS	1061	1064	Cuatro escaleras
+OTO-C.BAS	1070	1070	La salida
+OTO-C.BAS	1080	1090	Una vez de cada veinte, un enemigo
+OTO-C.BAS	1100	1114	Cada escalera, a su pareja
+OTO-C.BAS	1150	1150	Mirar: ¿hay un cofre debajo?
+OTO-C.BAS	1170	1170	El suelo con cofre es el 0
+OTO-C.BAS	1180	1240	No hay nada
+OTO-C.BAS	1250	1250	Una pausa y al menú
+OTO-C.BAS	1260	1260	No hay nada
+OTO-C.BAS	1280	1285	Un cofre: qué lleva, según la casilla. El mapa se queda sin él hasta que se vuelve a entrar
+OTO-C.BAS	1290	1330	Un cofre: qué lleva
+OTO-C.BAS	1340	1380	Dinero
+OTO-C.BAS	1400	1455	Sugunaoru: cura todo el daño, y desaparece
+OTO-C.BAS	1500	1500	El del Seeker, ya vacío
+OTO-C.BAS	1550	1560	El Seeker: hace falta en Uru
+OTO-C.BAS	1570	1570	Vuelve a mirar qué hay alrededor
+OTO-C.BAS	2030	2080	Los botones
+OTO-C.BAS	2090	2170	Los cursores en un menú
+OTO-C.BAS	2180	2180	Elige el enemigo
+OTO-C.BAS	2190	2196	Un enemigo: la pantalla parpadea
+OTO-C.BAS	2200	2345	Uno de cinco enemigos
+OTO-C.BAS	2360	2510	El menú de la pelea: disparar, espada, objeto o huir
+OTO-C.BAS	2520	2520	A lo elegido
+OTO-C.BAS	2530	2550	Huir depende del rango: cuanto más alto, más fácil
+OTO-C.BAS	2560	2560	Aquí no siempre se puede huir
+OTO-C.BAS	2570	2570	Ha escapado: otra vez al mapa
+OTO-C.BAS	2575	2575	La música de la cueva otra vez
+OTO-C.BAS	2580	2590	Ha escapado: otra vez al mapa
+OTO-C.BAS	2600	2615	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+OTO-C.BAS	2620	2740	El disparo, guardando el fondo en otra página
+OTO-C.BAS	2750	2750	La fuerza del arma contra este enemigo
+OTO-C.BAS	3000	3020	Sin espada no hay espadazo
+OTO-C.BAS	3030	3045	El espadazo: según cuál se lleve, un dibujo u otro
+OTO-C.BAS	3050	3150	El espadazo, guardando el fondo en otra página
+OTO-C.BAS	3290	3290	La fuerza de la espada contra este enemigo
+OTO-C.BAS	3420	3430	Una explosión, en tres dibujos
+OTO-C.BAS	3450	3510	La explosión, guardando el fondo en otra página
+OTO-C.BAS	3515	3520	Una explosión, en tres dibujos
+OTO-C.BAS	3530	3540	Le toca al enemigo: un rayo que baja
+OTO-C.BAS	3545	3545	El Pitan MK-2 ataca con un calambrazo
+OTO-C.BAS	3550	3560	Los que tienen espada la usan tres veces de cada diez
+OTO-C.BAS	3600	3605	Le toca al enemigo: un rayo que baja
+OTO-C.BAS	3610	3750	El rayo del enemigo
+OTO-C.BAS	3760	3860	El espadazo del enemigo
+OTO-C.BAS	3870	3890	Lo destruye: doce explosiones, que se pueden saltar con el botón
+OTO-C.BAS	3900	3970	Cae
+OTO-C.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+OTO-C.BAS	4030	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+OTO-C.BAS	4080	4120	A los 100 % cae
+OTO-C.BAS	4130	4140	Lo ha destruido: suma sus puntos
+OTO-C.BAS	4145	4145	La música de la cueva otra vez
+OTO-C.BAS	4150	4180	Lo ha destruido: suma sus puntos
+OTO-C.BAS	4190	4205	Lo que suelta
+OTO-C.BAS	4210	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+OTO-C.BAS	4250	4290	¿Acierta el enemigo?
+OTO-C.BAS	4300	4300	El daño que recibe Randar, según su defensa. Con 100 % muere
+OTO-C.BAS	4305	4305	El daño: el ataque del enemigo menos la defensa por un número al azar, entre diez
+OTO-C.BAS	4310	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+OTO-C.BAS	4360	4380	Otra ronda
+OTO-C.BAS	4390	4400	Usar el objeto de curar
+OTO-C.BAS	4410	4550	El objeto: el Naoruze solo vale fuera de la pelea
+OTO-C.BAS	4770	4831	Cura
+OTO-C.BAS	4850	4940	El calambrazo: baja por la pantalla
+OTO-C.BAS	4950	4993	Un arma entre los restos: cuál es, y si se queda
+OTO-C.BAS	5100	5140	Randar muere: treinta explosiones, y al programa OVER
+OTO-C.BAS	5150	5150	Una explosión al morir
+OTO-C.BAS	5160	5180	Randar muere: treinta explosiones, y al programa OVER
+OTO-C.BAS	5500	5560	La partida, al disco de la memoria
+OTO-C.BAS	5570	5570	La casilla del campo donde se sale
+OTO-C.BAS	5580	5590	La partida, al disco de la memoria
+OTO-C.BAS	5600	5660	Lee la partida del disco de la memoria
+OTO-C.BAS	5670	5670	Los mandos y el planeta
+OTO-C.BAS	5680	5690	Lee la partida del disco de la memoria
+OTO-C.BAS	5700	5700	Ha llegado al pueblo o a la cueva
+OTO-C.BAS	5710	5730	Al campo
+OTO-C.BAS	5800	5900	Fallo del disco: espera a que se meta
+OTO-C.BAS	8000	8020	Los colores
+OTO-C.BAS	8030	8080	El cursor y los dos sprites de Randar
+OTO-C.BAS	8090	8090	Tablas de dibujo
+OTO-C.BAS	8100	8110	Sus colores, línea a línea. El segundo está escrito en hexadecimal sin decirlo: 69 y 70 son números normales
+OTO-C.BAS	8200	8200	Los cinco enemigos
+OTO-C.BAS	8210	8210	クジライ: 80 puntos, ataque 122, defensa 280, falla el 15 %; de lo que deja, el 2 % es un arma
+OTO-C.BAS	8220	8220	ピータンMK-2: 150 puntos, ataque 100, defensa 300, falla el 10 %
+OTO-C.BAS	8230	8230	アーイース: 90 puntos, ataque 110, defensa 320, falla el 22 %; de lo que deja, el 2 % es un arma
+OTO-C.BAS	8231	8231	オクト・パス: 120 puntos, ataque 136, defensa 350, falla el 15 %; de lo que deja, el 3 % es un arma
+OTO-C.BAS	8232	8232	バート: 90 puntos, ataque 90, defensa 235, falla el 60 %
+OTO-C.BAS	8240	8240	Y sus nombres
+OTO-C.BAS	8250	8260	Qué dibujo tiene cada espada
+OTO-C.BAS	8300	8340	Baja la música poco a poco y la calla
+SPACE1.BAS	10	20	El espacio de casa
+SPACE1.BAS	30	30	Arranque: memoria y ventana de gráficos
+SPACE1.BAS	40	66	El mapa de estrellas, los enemigos, los planetas y los disparos
+SPACE1.BAS	70	90	Lee la partida, y el canal de las letras
+SPACE1.BAS	95	95	Con el colgante, el barco pirata sale en el mapa
+SPACE1.BAS	100	100	Lee la partida, y el canal de las letras
+SPACE1.BAS	110	110	La rutina que borra la ventana
+SPACE1.BAS	120	140	Los años luz de cada ruta: 20, 16, 10, 12 y 10
+SPACE1.BAS	150	160	Lo que falla al disparar y al usar la espada según el rango: del 30 % al 0 %
+SPACE1.BAS	170	170	Las dos rutinas en código máquina, y el azar
+SPACE1.BAS	180	190	Cómo se llama donde se está
+SPACE1.BAS	200	210	Los colores
+SPACE1.BAS	220	290	Colores y sprites
+SPACE1.BAS	300	300	Siguiente sprite
+SPACE1.BAS	305	340	La música, y a elegir destino
+SPACE1.BAS	350	490	El menú de la nave
+SPACE1.BAS	500	510	Cierra el menú
+SPACE1.BAS	520	610	El recuadro de SÍ o NO
+SPACE1.BAS	620	640	A lo elegido
+SPACE1.BAS	650	650	Warp, rumbo, mapa y objeto
+SPACE1.BAS	660	660	A lo elegido
+SPACE1.BAS	670	730	El mapa: dónde se está, o cuánto falta
+SPACE1.BAS	740	810	Espera un botón
+SPACE1.BAS	820	890	Dibuja la ruta
+SPACE1.BAS	900	1000	Warp: avanza tantos años luz como dé el motor. Una vez de cada cinco sale un enemigo
+SPACE1.BAS	1010	1070	Ha llegado: el planeta
+SPACE1.BAS	1080	1080	Con rango Middle, sabiendo lo del pirata y en Otto, llega la señal
+SPACE1.BAS	1085	1085	En el Ombligo, si han robado el escudo, está el ladrón
+SPACE1.BAS	1090	1130	¿Aterrizar?
+SPACE1.BAS	1135	1260	La nave baja hacia el planeta
+SPACE1.BAS	1270	1330	Elegir destino: por dónde va el cursor
+SPACE1.BAS	1340	1400	Un botón o un cursor
+SPACE1.BAS	1410	1490	Al Ombligo solo con el Reflection, y al barco pirata solo con el colgante
+SPACE1.BAS	1500	1580	Los nombres
+SPACE1.BAS	1590	1680	En tierra solo se va a los planetas que tienen ruta
+SPACE1.BAS	1690	1770	A medio camino solo se puede dar la vuelta
+SPACE1.BAS	1780	1970	Qué ruta es y cuántos años luz
+SPACE1.BAS	1980	2020	Pone el rumbo
+SPACE1.BAS	2030	2080	Los botones
+SPACE1.BAS	2090	2130	Los cursores en un menú
+SPACE1.BAS	2140	2170	Cursores en un menú de cuatro
+SPACE1.BAS	2180	2180	Elige el enemigo
+SPACE1.BAS	2190	2270	Un enemigo del espacio
+SPACE1.BAS	2280	2280	Sale ya con algo de daño, al azar, hasta 80 %, y con la fuerza cambiada
+SPACE1.BAS	2290	2295	Lo anuncia y lo dibuja
+SPACE1.BAS	2300	2360	Lo dibuja
+SPACE1.BAS	2370	2430	El menú de la pelea: disparar, espada, objeto o huir
+SPACE1.BAS	2440	2460	El menú de la pelea
+SPACE1.BAS	2470	2510	El menú de la pelea: disparar, espada, objeto o huir
+SPACE1.BAS	2520	2520	A lo elegido
+SPACE1.BAS	2530	2530	Huir depende del rango: cuanto más alto, más fácil
+SPACE1.BAS	2535	2535	Del Tomaton Alfa no se huye
+SPACE1.BAS	2540	2550	Huir depende del rango: cuanto más alto, más fácil
+SPACE1.BAS	2560	2590	Huir
+SPACE1.BAS	2600	2630	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+SPACE1.BAS	2640	2710	El disparo, con los dibujos de esta parte
+SPACE1.BAS	2730	2740	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+SPACE1.BAS	2750	2750	La fuerza del arma contra este enemigo
+SPACE1.BAS	3000	3020	Sin espada no hay espadazo
+SPACE1.BAS	3030	3030	«¡Ataca!», con el nombre del jugador
+SPACE1.BAS	3035	3140	El espadazo, con los dibujos de esta parte
+SPACE1.BAS	3150	3150	El espadazo: según cuál se lleve, un dibujo u otro
+SPACE1.BAS	3290	3290	La fuerza de la espada contra este enemigo
+SPACE1.BAS	3420	3425	Una explosión, en tres dibujos
+SPACE1.BAS	3430	3700	Explosiones y rayos, con los dibujos de esta parte
+SPACE1.BAS	3710	3750	Le toca al enemigo: un rayo que baja
+SPACE1.BAS	3870	3950	Lo destruye: doce explosiones, que se pueden saltar con el botón
+SPACE1.BAS	3960	3960	Si el profesor trabaja en el escudo, cuenta la pelea
+SPACE1.BAS	3965	3965	Prepara el sonido de la explosión
+SPACE1.BAS	3970	3970	Lo destruye: doce explosiones, que se pueden saltar con el botón
+SPACE1.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+SPACE1.BAS	4030	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+SPACE1.BAS	4080	4120	A los 100 % cae
+SPACE1.BAS	4130	4140	Lo ha destruido: suma sus puntos
+SPACE1.BAS	4145	4145	La música del espacio otra vez
+SPACE1.BAS	4150	4180	Lo ha destruido: suma sus puntos
+SPACE1.BAS	4185	4185	El ladrón lleva algo
+SPACE1.BAS	4190	4240	Una vez de cada veinte queda un Naoruze
+SPACE1.BAS	4250	4290	¿Acierta el enemigo?
+SPACE1.BAS	4300	4300	En el espacio el daño que se recibe es la mitad
+SPACE1.BAS	4305	4305	Ruido del golpe
+SPACE1.BAS	4310	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+SPACE1.BAS	4360	4380	Otra ronda
+SPACE1.BAS	4390	4430	Usar el objeto de curar
+SPACE1.BAS	4470	4530	Gasta uno
+SPACE1.BAS	4540	4840	A la nave
+SPACE1.BAS	4900	4940	El escudo especial: 1.000 de defensa
+SPACE1.BAS	4950	5030	Vuelve a cargar los dibujos
+SPACE1.BAS	5100	5180	Randar muere: treinta explosiones, y al programa OVER
+SPACE1.BAS	5300	5380	La señal rara: si se va, al barco pirata
+SPACE1.BAS	5400	5450	El ladrón del escudo: Tomaton Alfa
+SPACE1.BAS	5500	5590	La partida, al disco de la memoria
+SPACE1.BAS	5600	5660	Lee la partida del disco de la memoria
+SPACE1.BAS	5670	5670	Los mandos y el planeta
+SPACE1.BAS	5680	5690	Lee la partida del disco de la memoria
+SPACE1.BAS	5700	5750	Baja al planeta
+SPACE1.BAS	5800	5950	En el barco pirata Valkyrie arregla todo el daño gratis
+SPACE1.BAS	6000	6100	Fallo del disco
+SPACE1.BAS	8000	8050	Colores y sprites
+SPACE1.BAS	8060	8070	Los cinco sitios
+SPACE1.BAS	8080	8080	Los tres enemigos: daño, puntos, ataque, defensa, corrección de cada arma, lo que suelta, lo que falla y por dónde dispara
+SPACE1.BAS	8100	8100	ホイホイ: 20 puntos, ataque 50, defensa 20, falla el 40 %
+SPACE1.BAS	8110	8110	メクジラ: 25 puntos, ataque 90, defensa 30, falla el 25 %
+SPACE1.BAS	8120	8120	カップー: 10 puntos, ataque 30, defensa 12, falla el 50 %
+SPACE1.BAS	8125	8125	トマトーンアルファ: 500 puntos, ataque 600 y 620, defensa 800, falla el 30 %
+SPACE1.BAS	8130	8130	Los tres enemigos y el Tomaton Alfa, con 30 a 98 de ataque y él, 600
+SPACE1.BAS	8200	8210	Qué dibujo tiene cada espada
+SPACE1.BAS	8300	8340	Baja la música poco a poco y la calla
+ALK-T.BAS	10	20	El pueblo del planeta Alcali, el de Randar
+ALK-T.BAS	30	30	Arranque: memoria y ventana de gráficos
+ALK-T.BAS	40	50	Sitio para dos ficheros, los números del héroe, y el canal de las letras
+ALK-T.BAS	60	110	Los dibujos del pueblo
+ALK-T.BAS	120	120	El código que borra la ventana
+ALK-T.BAS	130	130	Los colores
+ALK-T.BAS	140	190	Colores y sprites
+ALK-T.BAS	200	240	Dos sprites
+ALK-T.BAS	245	245	La música del pueblo
+ALK-T.BAS	250	380	El menú: taller, policía, hotel, puerto y plaza
+ALK-T.BAS	390	440	Cierra el menú
+ALK-T.BAS	450	450	El recuadro de SÍ o NO
+ALK-T.BAS	460	530	SÍ o NO
+ALK-T.BAS	540	620	Espera, y al menú
+ALK-T.BAS	630	710	Espera, y vuelve
+ALK-T.BAS	720	860	El taller, aquí gratis
+ALK-T.BAS	870	960	La policía del espacio
+ALK-T.BAS	970	1010	Lo que pide para subir de rango
+ALK-T.BAS	1020	1140	Compra los puntos
+ALK-T.BAS	1150	1200	Sube el rango
+ALK-T.BAS	1210	1310	El hotel: guarda la partida
+ALK-T.BAS	1320	1420	El puerto espacial
+ALK-T.BAS	1430	1560	La plaza: quedan un anciano, un hombre y dos mujeres
+ALK-T.BAS	1570	1620	El anciano
+ALK-T.BAS	1630	1650	El hombre: su prometida es una de las que se han llevado
+ALK-T.BAS	1660	1680	Las dos mujeres
+ALK-T.BAS	1690	1710	Al menú
+ALK-T.BAS	1720	1760	Lee las frases
+ALK-T.BAS	1770	1870	Dice una frase
+ALK-T.BAS	1880	1930	Los botones
+ALK-T.BAS	1940	2020	Los cursores
+ALK-T.BAS	2030	2120	La partida, al disco de la memoria
+ALK-T.BAS	2130	2220	Lee la partida del disco de la memoria
+ALK-T.BAS	2230	2340	La partida, al disco de verdad
+ALK-T.BAS	2350	2540	Fallos del disco
+ALK-T.BAS	2550	2570	Los colores
+ALK-T.BAS	2580	2600	Los sprites
+ALK-T.BAS	2610	2640	Frases del taller
+ALK-T.BAS	2650	2690	Frases de la policía
+ALK-T.BAS	2700	2720	Los rangos
+ALK-T.BAS	2730	2760	Frases de la plaza
+ALK-T.BAS	2800	2840	Baja la música poco a poco y la calla
+SIZ-T.BAS	10	20	El pueblo del planeta Shizukani, con su castillo
+SIZ-T.BAS	30	30	Arranque: memoria y ventana de gráficos
+SIZ-T.BAS	50	80	Sitio para dos ficheros, los números del héroe, y el canal de las letras
+SIZ-T.BAS	81	85	Los tres dibujos del pueblo: tiendas, castillo y gente
+SIZ-T.BAS	86	87	Los dibujos de las tiendas, comprimidos, a las páginas de detrás
+SIZ-T.BAS	90	90	Lee la partida del disco de la memoria
+SIZ-T.BAS	100	100	El código que borra la ventana
+SIZ-T.BAS	270	287	Los colores
+SIZ-T.BAS	290	290	El sprite del cursor
+SIZ-T.BAS	300	350	Los dos sprites, leídos como dieciséis números en hexadecimal
+SIZ-T.BAS	360	360	La música del pueblo
+SIZ-T.BAS	400	415	El menú de los sitios. Con el profesor rescatado hay uno más: el laboratorio
+SIZ-T.BAS	420	420	La flecha, en la primera opción
+SIZ-T.BAS	430	450	Se elige con los cursores
+SIZ-T.BAS	460	460	Salvo en las dos salidas, cierra el menú
+SIZ-T.BAS	465	470	A la tienda que sea
+SIZ-T.BAS	500	500	No se llega nunca
+SIZ-T.BAS	530	570	Cierra el menú y limpia el texto
+SIZ-T.BAS	580	670	El recuadro de SÍ o NO
+SIZ-T.BAS	700	760	Espera una tecla o un rato, y otra vez al menú. FALLO: pone STIRG en vez de STRIG, así que el botón del mando no cuenta
+SIZ-T.BAS	800	860	Lo mismo, pero vuelve a quien llamó. Con el mismo STIRG
+SIZ-T.BAS	1000	1060	La tienda de piezas: el dependiente y su saludo
+SIZ-T.BAS	1070	1080	La primera página de la lista, y la flecha arriba
+SIZ-T.BAS	1085	1130	Dos hojas de cosas en venta: la última línea pasa la hoja
+SIZ-T.BAS	1140	1145	Pasa a la segunda página de la lista
+SIZ-T.BAS	1150	1166	Dos hojas de cosas en venta: la última línea pasa la hoja
+SIZ-T.BAS	1170	1170	Vuelve a la primera página
+SIZ-T.BAS	1175	1180	Dos hojas de cosas en venta: la última línea pasa la hoja
+SIZ-T.BAS	1190	1192	La última de la segunda hoja es el Naoruze, que se vende por unidades
+SIZ-T.BAS	1200	1220	El precio, y si llega el dinero
+SIZ-T.BAS	1230	1240	No llega: ¿algo más?
+SIZ-T.BAS	1245	1245	Saca el saludo de golpe o letra a letra
+SIZ-T.BAS	1250	1290	No llega: ¿algo más?
+SIZ-T.BAS	1300	1300	Lo que cuesta, y si se lo queda
+SIZ-T.BAS	1310	1310	«Son tantos GOLD. ¿Lo compra?»
+SIZ-T.BAS	1311	1330	Lo que cuesta, y si se lo queda
+SIZ-T.BAS	1340	1345	Lo cobra
+SIZ-T.BAS	1350	1376	El nombre, de qué clase es y qué fuerza da
+SIZ-T.BAS	1380	1430	Se pone en su sitio: arma, espada, armadura, escudo o motor. Lo que se llevaba se pierde
+SIZ-T.BAS	1440	1445	El Naoruze: se suman los comprados
+SIZ-T.BAS	1450	1460	Y se escribe a la derecha
+SIZ-T.BAS	1480	1490	Cuántos Naoruze: arriba y abajo, de 1 a 99
+SIZ-T.BAS	1491	1491	Aquí el Naoruze cuesta 100
+SIZ-T.BAS	1492	1493	No caben más de 99
+SIZ-T.BAS	1500	1540	El taller: cuesta 2 GOLD por cada punto de daño
+SIZ-T.BAS	1550	1605	El taller, a 1 GOLD por punto de daño
+SIZ-T.BAS	1610	1630	Cobra y lo deja como nuevo
+SIZ-T.BAS	1640	1650	Sin nada de dinero, no
+SIZ-T.BAS	1660	1660	«Vuelva otro día»
+SIZ-T.BAS	1670	1670	Al menú
+SIZ-T.BAS	1700	1761	La policía del espacio: sin puntos no hay nada que hacer
+SIZ-T.BAS	1765	1774	Lo que pide para subir de rango: 1.000, 5.000 y 10.000 puntos
+SIZ-T.BAS	1775	1779	No llega: compra los puntos, y cuanto más rango, más paga: 1, 2, 5 o 10 GOLD por punto
+SIZ-T.BAS	1780	1787	Los puntos se quedan a cero
+SIZ-T.BAS	1789	1789	Y dice cuántos faltan para el siguiente
+SIZ-T.BAS	1790	1790	«Si juntas tantos puntos te subo de rango»
+SIZ-T.BAS	1792	1820	Y dice cuántos faltan para el siguiente
+SIZ-T.BAS	1830	1850	Llega: sube el rango, y gasta esos puntos
+SIZ-T.BAS	1900	1910	El hotel: guarda la partida en el disco
+SIZ-T.BAS	1920	1920	«Bienvenido. ¿Guardamos los datos?»
+SIZ-T.BAS	1930	1930	El hotel: guarda la partida en el disco
+SIZ-T.BAS	1940	1940	Borra la ventana de los textos
+SIZ-T.BAS	1950	2000	El hotel: guarda la partida en el disco
+SIZ-T.BAS	2100	2115	El castillo
+SIZ-T.BAS	2120	2125	Sin el colgante no se pasa
+SIZ-T.BAS	2140	2150	La reina no está. Con el colgante, los guardias se ponen firmes
+SIZ-T.BAS	2210	2230	La reina Shizuka reconoce el colgante de su hermano
+SIZ-T.BAS	2240	2250	El colgante brilla
+SIZ-T.BAS	2260	2290	Su retrato se cambia línea a línea por el de después de curarse
+SIZ-T.BAS	2295	2295	Borra la ventana de los textos
+SIZ-T.BAS	2300	2350	Tiene los ojos curados, y da el Reflection: con él se entra en el Ombligo
+SIZ-T.BAS	2360	2380	Ya no hay más que hablar
+SIZ-T.BAS	2400	2410	El puerto espacial: al espacio
+SIZ-T.BAS	2420	2420	«¿Sales al espacio?»
+SIZ-T.BAS	2430	2470	El puerto espacial: al espacio
+SIZ-T.BAS	2500	2565	Salir del pueblo, al campo
+SIZ-T.BAS	2570	2570	Sale al campo de Shizukani
+SIZ-T.BAS	2590	2595	No sale: al menú
+SIZ-T.BAS	2600	2840	El bar. El tercer cliente habla de la enfermedad de la reina, y eso (H31) abre lo del pirata
+SIZ-T.BAS	2850	2860	Al menú
+SIZ-T.BAS	2900	2900	No se llega nunca
+SIZ-T.BAS	3000	3040	Lee las frases de la tienda
+SIZ-T.BAS	3050	3060	Dice una frase, desde arriba
+SIZ-T.BAS	3070	3140	Letra a letra: R es línea nueva, E el final, y con el punto grueso se para un momento. Si no cabe, sube el texto
+SIZ-T.BAS	5000	5050	Los botones: 1 el de aceptar, 2 el de volver
+SIZ-T.BAS	5060	5140	Los cursores en un menú
+SIZ-T.BAS	5500	5540	La partida, al disco de la memoria. XY es la casilla del campo en la que se sale
+SIZ-T.BAS	5550	5560	Las últimas variables, los mandos, el planeta (3 = Shizukani) y la casilla
+SIZ-T.BAS	5570	5580	La partida, al disco de la memoria. XY es la casilla del campo en la que se sale
+SIZ-T.BAS	5600	5640	Lee la partida del disco de la memoria
+SIZ-T.BAS	5650	5660	Lee las últimas variables, los mandos y el planeta
+SIZ-T.BAS	5670	5680	Lee la partida del disco de la memoria
+SIZ-T.BAS	5700	5740	La partida, al disco de verdad
+SIZ-T.BAS	5750	5760	Lo mismo, al disco de verdad
+SIZ-T.BAS	5770	5780	La partida, al disco de verdad
+SIZ-T.BAS	5800	5890	Fallo del disco: dice el número y pregunta si se repite
+SIZ-T.BAS	5900	5990	Fallo del disco al salir: espera a que se meta el disco
+SIZ-T.BAS	8000	8020	Los colores
+SIZ-T.BAS	8050	8050	El dibujo del cursor
+SIZ-T.BAS	8060	8070	El dibujo de la flecha y el del botón de seguir
+SIZ-T.BAS	8150	8200	Frases de la tienda de piezas
+SIZ-T.BAS	8250	8285	Frases del taller
+SIZ-T.BAS	8300	8340	Frases de la policía
+SIZ-T.BAS	9000	9000	Lo que se vende. El Light Shield está mal escrito: ライトシルード
+SIZ-T.BAS	9010	9040	Las quince cosas que vende la tienda
+SIZ-T.BAS	9060	9070	Los precios
+SIZ-T.BAS	9080	9080	Los precios de la segunda página y del final de la primera
+SIZ-T.BAS	9090	9100	De qué clase es cada cosa
+SIZ-T.BAS	9110	9110	Qué es cada cosa: 1 arma, 2 espada, 3 armadura, 4 escudo, 5 motor, 6 reparación
+SIZ-T.BAS	9120	9130	Fuerza, multiplicador y número de cada cosa
+SIZ-T.BAS	9140	9140	Por cada cosa: su fuerza o su defensa, su corrección y su número
+SIZ-T.BAS	9200	9210	Los rangos
+SIZ-T.BAS	9250	9340	Lo que se dice en el castillo
+SIZ-T.BAS	9350	9690	Lo que cuentan en el bar
+SIZ-T.BAS	9800	9840	Baja la música poco a poco y la calla
+MIK-T.BAS	10	20	El pueblo del planeta Mikan
+MIK-T.BAS	30	30	Arranque: memoria y ventana de gráficos
+MIK-T.BAS	40	50	Sitio para dos ficheros, los números del héroe, y el canal de las letras
+MIK-T.BAS	60	60	El dibujo del pueblo
+MIK-T.BAS	70	70	Los dibujos del pueblo
+MIK-T.BAS	80	80	Una raya en la página 1, para borrar con ella
+MIK-T.BAS	100	110	Los dibujos del pueblo
+MIK-T.BAS	120	120	El código que borra la ventana
+MIK-T.BAS	130	130	Los colores
+MIK-T.BAS	140	190	Colores y sprites
+MIK-T.BAS	200	240	Dos sprites
+MIK-T.BAS	245	245	La música del pueblo
+MIK-T.BAS	250	260	El menú: taller, policía, hotel, puerto y plaza
+MIK-T.BAS	270	370	El menú: taller, hotel, el alcalde y salir
+MIK-T.BAS	380	380	El menú: taller, policía, hotel, puerto y plaza
+MIK-T.BAS	390	440	Cierra el menú
+MIK-T.BAS	450	450	El recuadro de SÍ o NO
+MIK-T.BAS	460	530	SÍ o NO
+MIK-T.BAS	540	620	Espera, y al menú
+MIK-T.BAS	630	710	Espera, y vuelve
+MIK-T.BAS	720	860	El taller, gratis: baja el daño de dos en dos
+MIK-T.BAS	1210	1310	El hotel
+MIK-T.BAS	1320	1420	Salir del pueblo. El comentario del programa duda: "¿puerto espacial, o qué?"
+MIK-T.BAS	1430	1650	El alcalde: cuenta lo de la barrera y dice la palabra que la abre
+MIK-T.BAS	1720	1760	Lee las frases
+MIK-T.BAS	1770	1870	Dice una frase
+MIK-T.BAS	1880	1930	Los botones
+MIK-T.BAS	1940	2020	Los cursores
+MIK-T.BAS	2030	2090	La partida, al disco de la memoria
+MIK-T.BAS	2100	2100	Las últimas variables, los mandos, el planeta (2 = Mikan) y la casilla de salida al campo
+MIK-T.BAS	2110	2120	La partida, al disco de la memoria
+MIK-T.BAS	2130	2220	Lee la partida del disco de la memoria
+MIK-T.BAS	2230	2340	La partida, al disco de verdad
+MIK-T.BAS	2350	2540	Fallos del disco
+MIK-T.BAS	2550	2570	Los colores
+MIK-T.BAS	2580	2600	Los sprites
+MIK-T.BAS	2610	2620	Frases del taller
+MIK-T.BAS	2630	2640	Frases del taller: aquí no cobra
+MIK-T.BAS	2650	2650	Frases de la policía
+MIK-T.BAS	2730	2760	Frases del alcalde: la palabra es BABIBABI
+MIK-T.BAS	3000	3040	Baja la música poco a poco y la calla
+JIN-T.BAS	10	20	El pueblo del planeta Jin, en el otro universo
+JIN-T.BAS	30	30	Arranque: memoria y ventana de gráficos
+JIN-T.BAS	50	80	Sitio para dos ficheros, los números del héroe, y el canal de las letras
+JIN-T.BAS	81	85	Los tres dibujos del pueblo
+JIN-T.BAS	86	87	Los dibujos de las tiendas, comprimidos, a las páginas de detrás
+JIN-T.BAS	90	90	Lee la partida del disco de la memoria
+JIN-T.BAS	100	100	El código que borra la ventana
+JIN-T.BAS	270	287	Los colores
+JIN-T.BAS	290	290	El sprite del cursor
+JIN-T.BAS	300	350	Los dos sprites, leídos como dieciséis números en hexadecimal
+JIN-T.BAS	360	360	La música del pueblo
+JIN-T.BAS	400	415	El menú de los sitios. Con el profesor rescatado hay uno más: el laboratorio
+JIN-T.BAS	420	420	La flecha, en la primera opción
+JIN-T.BAS	430	450	Se elige con los cursores
+JIN-T.BAS	460	460	Salvo en las dos salidas, cierra el menú
+JIN-T.BAS	465	465	A la tienda que sea
+JIN-T.BAS	470	470	Siete opciones: tienda, puntos, policía, taller, hotel, puerto y campo
+JIN-T.BAS	500	500	No se llega nunca
+JIN-T.BAS	530	570	Cierra el menú y limpia el texto
+JIN-T.BAS	580	670	El recuadro de SÍ o NO
+JIN-T.BAS	700	760	Espera una tecla o un rato, y otra vez al menú. FALLO: pone STIRG en vez de STRIG, así que el botón del mando no cuenta
+JIN-T.BAS	800	860	Lo mismo, pero vuelve a quien llamó. Con el mismo STIRG
+JIN-T.BAS	1000	1180	La chatarrería: lo mejor y lo más caro
+JIN-T.BAS	1190	1192	La última de la segunda hoja es el Naoruze, que se vende por unidades
+JIN-T.BAS	1200	1220	El precio, y si llega el dinero
+JIN-T.BAS	1230	1240	No llega: ¿algo más?
+JIN-T.BAS	1245	1245	Saca el saludo de golpe o letra a letra
+JIN-T.BAS	1250	1290	No llega: ¿algo más?
+JIN-T.BAS	1300	1300	Lo que cuesta, y si se lo queda
+JIN-T.BAS	1310	1310	«Pues son tantos GOLD. ¿Lo compras?»
+JIN-T.BAS	1311	1330	Lo que cuesta, y si se lo queda
+JIN-T.BAS	1340	1345	Lo cobra
+JIN-T.BAS	1350	1376	El nombre, de qué clase es y qué fuerza da
+JIN-T.BAS	1380	1430	Se pone en su sitio: arma, espada, armadura, escudo o motor. Lo que se llevaba se pierde
+JIN-T.BAS	1440	1445	El Naoruze: se suman los comprados
+JIN-T.BAS	1450	1460	Y se escribe a la derecha
+JIN-T.BAS	1480	1490	Cuántos Naoruze: arriba y abajo, de 1 a 99
+JIN-T.BAS	1491	1491	Aquí el Naoruze cuesta 7.400
+JIN-T.BAS	1492	1493	No caben más de 99
+JIN-T.BAS	1500	1540	El taller: cuesta 2 GOLD por cada punto de daño
+JIN-T.BAS	1550	1605	El taller, a 10 GOLD por punto de daño, y si no llega el dinero no arregla nada
+JIN-T.BAS	1610	1630	Cobra y lo deja como nuevo
+JIN-T.BAS	1640	1650	Sin nada de dinero, no
+JIN-T.BAS	1660	1660	«Vuelva otro día»
+JIN-T.BAS	1670	1670	Al menú
+JIN-T.BAS	1700	1830	La tienda HIT compra los puntos por 8 GOLD cada uno
+JIN-T.BAS	1840	1840	Llega: sube el rango, y gasta esos puntos
+JIN-T.BAS	1900	1910	El hotel: guarda la partida en el disco
+JIN-T.BAS	1920	1920	«Gracias por venir de tan lejos. ¿Guardamos los datos?»
+JIN-T.BAS	1930	1930	El hotel: guarda la partida en el disco
+JIN-T.BAS	1940	1940	Borra la ventana de los textos
+JIN-T.BAS	1950	1950	El hotel: guarda la partida en el disco
+JIN-T.BAS	1955	1955	Baja la música poco a poco
+JIN-T.BAS	1960	1970	El hotel: guarda la partida en el disco
+JIN-T.BAS	1975	1975	Y la vuelve a poner
+JIN-T.BAS	1980	1980	El hotel: guarda la partida en el disco
+JIN-T.BAS	1990	1990	«Vuelva por aquí»
+JIN-T.BAS	2000	2000	Ya no hay más que hablar
+JIN-T.BAS	2400	2410	El puerto espacial: al espacio
+JIN-T.BAS	2420	2420	«¿Sales al espacio?»
+JIN-T.BAS	2430	2440	El puerto espacial: al espacio
+JIN-T.BAS	2445	2445	Baja la música poco a poco
+JIN-T.BAS	2450	2465	El puerto espacial: al espacio
+JIN-T.BAS	2470	2470	Al espacio, el segundo mapa
+JIN-T.BAS	2500	2540	Salir del pueblo, al campo
+JIN-T.BAS	2545	2545	Baja la música poco a poco
+JIN-T.BAS	2550	2565	Salir del pueblo, al campo
+JIN-T.BAS	2570	2570	Sale al campo de Jin
+JIN-T.BAS	2590	2595	No sale: al menú
+JIN-T.BAS	2600	2650	El bar. El tercer cliente habla de la enfermedad de la reina, y eso (H31) abre lo del pirata
+JIN-T.BAS	2655	2655	Se elige con quién hablar
+JIN-T.BAS	2660	2840	El bar. El tercer cliente habla de la enfermedad de la reina, y eso (H31) abre lo del pirata
+JIN-T.BAS	2850	2860	Al menú
+JIN-T.BAS	2900	2900	No se llega nunca
+JIN-T.BAS	3000	3040	Lee las frases de la tienda
+JIN-T.BAS	3050	3060	Dice una frase, desde arriba
+JIN-T.BAS	3070	3140	Letra a letra: R es línea nueva, E el final, y con el punto grueso se para un momento. Si no cabe, sube el texto
+JIN-T.BAS	5000	5050	Los botones: 1 el de aceptar, 2 el de volver
+JIN-T.BAS	5060	5140	Los cursores en un menú
+JIN-T.BAS	5500	5540	La partida, al disco de la memoria. XY es la casilla del campo en la que se sale
+JIN-T.BAS	5550	5560	Las últimas variables, los mandos, el planeta (3 = Shizukani) y la casilla
+JIN-T.BAS	5570	5580	La partida, al disco de la memoria. XY es la casilla del campo en la que se sale
+JIN-T.BAS	5600	5640	Lee la partida del disco de la memoria
+JIN-T.BAS	5650	5660	Lee las últimas variables, los mandos y el planeta
+JIN-T.BAS	5670	5680	Lee la partida del disco de la memoria
+JIN-T.BAS	5700	5740	La partida, al disco de verdad
+JIN-T.BAS	5750	5760	Lo mismo, al disco de verdad
+JIN-T.BAS	5770	5780	La partida, al disco de verdad
+JIN-T.BAS	5800	5890	Fallo del disco: dice el número y pregunta si se repite
+JIN-T.BAS	5900	5990	Fallo del disco al salir: espera a que se meta el disco
+JIN-T.BAS	8000	8020	Los colores
+JIN-T.BAS	8050	8050	El dibujo del cursor
+JIN-T.BAS	8060	8070	El dibujo de la flecha y el del botón de seguir
+JIN-T.BAS	8150	8160	Frases de la tienda de piezas
+JIN-T.BAS	8170	8200	Frases de la tienda de piezas, con acento de barrio
+JIN-T.BAS	8250	8285	Frases del taller
+JIN-T.BAS	8300	8300	Frases de la policía
+JIN-T.BAS	8310	8340	El que compra puntos HIT: paga ocho GOLD por cada uno, y echa a gritos al que no trae
+JIN-T.BAS	9000	9000	Lo que se vende. El Light Shield está mal escrito: ライトシルード
+JIN-T.BAS	9010	9040	Lo que se vende
+JIN-T.BAS	9060	9060	Los precios
+JIN-T.BAS	9070	9080	Los precios: el Scatter Laser cuesta 80.000
+JIN-T.BAS	9090	9110	De qué clase es cada cosa
+JIN-T.BAS	9120	9120	Fuerza, multiplicador y número de cada cosa
+JIN-T.BAS	9130	9145	Por cada cosa: su fuerza o su defensa, su corrección y su número
+JIN-T.BAS	9200	9200	Los rangos
+JIN-T.BAS	9210	9210	Los cuatro rangos
+JIN-T.BAS	9350	9690	Lo que cuentan en el bar
+JIN-T.BAS	9800	9840	Baja la música poco a poco y la calla
+NAN-T.BAS	10	20	El pueblo del planeta Nantoka
+NAN-T.BAS	30	30	Arranque: memoria y ventana de gráficos
+NAN-T.BAS	50	70	El dibujo del pueblo, descomprimido en la página 1
+NAN-T.BAS	80	85	Sitio para dos ficheros, los números del héroe, y el canal de las letras
+NAN-T.BAS	90	90	Lee la partida del disco de la memoria
+NAN-T.BAS	100	100	El código que borra la ventana
+NAN-T.BAS	270	287	Los colores
+NAN-T.BAS	290	290	El sprite del cursor
+NAN-T.BAS	300	350	Los dos sprites, leídos como dieciséis números en hexadecimal
+NAN-T.BAS	360	360	La música del pueblo
+NAN-T.BAS	400	415	El menú de los sitios. Con el profesor rescatado hay uno más: el laboratorio
+NAN-T.BAS	420	420	La flecha, en la primera opción
+NAN-T.BAS	430	450	Se elige con los cursores
+NAN-T.BAS	460	460	Salvo en las dos salidas, cierra el menú
+NAN-T.BAS	465	465	A la tienda que sea
+NAN-T.BAS	470	470	Taller, tienda HIT, hotel, puerto y salir
+NAN-T.BAS	500	500	No se llega nunca
+NAN-T.BAS	530	570	Cierra el menú y limpia el texto
+NAN-T.BAS	580	670	El recuadro de SÍ o NO
+NAN-T.BAS	700	760	Espera una tecla o un rato, y otra vez al menú. FALLO: pone STIRG en vez de STRIG, así que el botón del mando no cuenta
+NAN-T.BAS	800	860	Lo mismo, pero vuelve a quien llamó. Con el mismo STIRG
+NAN-T.BAS	1500	1540	El taller: cuesta 2 GOLD por cada punto de daño
+NAN-T.BAS	1550	1605	El taller más caro: 20 GOLD por punto de daño
+NAN-T.BAS	1610	1630	Cobra y lo deja como nuevo
+NAN-T.BAS	1640	1650	Sin nada de dinero, no
+NAN-T.BAS	1660	1660	«Vuelva otro día»
+NAN-T.BAS	1670	1670	Al menú
+NAN-T.BAS	1700	1830	La tienda HIT compra los puntos por 8 GOLD cada uno
+NAN-T.BAS	1840	1840	Llega: sube el rango, y gasta esos puntos
+NAN-T.BAS	1900	1910	El hotel: guarda la partida en el disco
+NAN-T.BAS	1920	1920	«Bienvenido. ¿Le importa que guardemos?»
+NAN-T.BAS	1930	1930	El hotel: guarda la partida en el disco
+NAN-T.BAS	1940	1940	Borra la ventana de los textos
+NAN-T.BAS	1950	1970	El hotel: guarda la partida en el disco
+NAN-T.BAS	1975	1975	Y la vuelve a poner
+NAN-T.BAS	1980	1980	El hotel: guarda la partida en el disco
+NAN-T.BAS	1990	1990	«Muchas gracias. Vuelva a usarnos»
+NAN-T.BAS	2000	2000	Ya no hay más que hablar
+NAN-T.BAS	2400	2410	El puerto espacial: al espacio
+NAN-T.BAS	2420	2420	«¿Sales al espacio?»
+NAN-T.BAS	2430	2440	El puerto espacial: al espacio
+NAN-T.BAS	2445	2445	Baja la música poco a poco
+NAN-T.BAS	2450	2465	El puerto espacial: al espacio
+NAN-T.BAS	2470	2470	Al espacio, el tercer mapa
+NAN-T.BAS	2500	2540	Salir del pueblo, al campo
+NAN-T.BAS	2545	2545	Baja la música poco a poco
+NAN-T.BAS	2550	2565	Salir del pueblo, al campo
+NAN-T.BAS	2570	2570	Sale al campo de Nantoka
+NAN-T.BAS	2590	2595	No sale: al menú
+NAN-T.BAS	2850	2860	Al menú
+NAN-T.BAS	2900	2900	No se llega nunca
+NAN-T.BAS	3000	3040	Lee las frases de la tienda
+NAN-T.BAS	3050	3060	Dice una frase, desde arriba
+NAN-T.BAS	3070	3140	Letra a letra: R es línea nueva, E el final, y con el punto grueso se para un momento. Si no cabe, sube el texto
+NAN-T.BAS	5000	5050	Los botones: 1 el de aceptar, 2 el de volver
+NAN-T.BAS	5060	5140	Los cursores en un menú
+NAN-T.BAS	5500	5540	La partida, al disco de la memoria. XY es la casilla del campo en la que se sale
+NAN-T.BAS	5550	5560	Las últimas variables, los mandos, el planeta (3 = Shizukani) y la casilla
+NAN-T.BAS	5570	5580	La partida, al disco de la memoria. XY es la casilla del campo en la que se sale
+NAN-T.BAS	5600	5640	Lee la partida del disco de la memoria
+NAN-T.BAS	5650	5660	Lee las últimas variables, los mandos y el planeta
+NAN-T.BAS	5670	5680	Lee la partida del disco de la memoria
+NAN-T.BAS	5700	5740	La partida, al disco de verdad
+NAN-T.BAS	5750	5760	Lo mismo, al disco de verdad
+NAN-T.BAS	5770	5780	La partida, al disco de verdad
+NAN-T.BAS	5800	5890	Fallo del disco: dice el número y pregunta si se repite
+NAN-T.BAS	5900	5990	Fallo del disco al salir: espera a que se meta el disco
+NAN-T.BAS	8000	8020	Los colores
+NAN-T.BAS	8050	8050	El dibujo del cursor
+NAN-T.BAS	8060	8070	El dibujo de la flecha y el del botón de seguir
+NAN-T.BAS	8150	8150	Frases de la tienda de piezas
+NAN-T.BAS	8250	8280	Frases del taller: habla del doctor Curry, de Uru
+NAN-T.BAS	8285	8285	Frases del taller
+NAN-T.BAS	8300	8340	Frases de la tienda HIT
+NAN-T.BAS	9200	9200	Los rangos
+NAN-T.BAS	9210	9210	Los cuatro rangos
+NAN-T.BAS	9300	9340	Baja la música poco a poco y la calla
+SIZ-F.BAS	10	20	El campo del planeta Shizukani
+SIZ-F.BAS	30	30	Arranque: memoria y ventana de gráficos
+SIZ-F.BAS	40	45	Los dibujos de los enemigos y del suelo, comprimidos
+SIZ-F.BAS	50	50	El dibujo del suelo
+SIZ-F.BAS	51	51	Los dibujos de los enemigos y del suelo, comprimidos
+SIZ-F.BAS	55	60	Los disparos y los menús
+SIZ-F.BAS	65	65	El mapa
+SIZ-F.BAS	66	66	El mapa, y el código que lo mueve
+SIZ-F.BAS	70	100	Lee la partida, y el canal de las letras
+SIZ-F.BAS	110	116	Las dos rutinas en código máquina, y el azar
+SIZ-F.BAS	120	150	Desde qué casilla se pinta el mapa
+SIZ-F.BAS	160	180	El motor decide lo deprisa que se anda: de 2 a 16 puntos por paso
+SIZ-F.BAS	200	230	Los colores
+SIZ-F.BAS	240	274	Los tres sprites: el cursor y Randar, en dos colores por línea
+SIZ-F.BAS	275	275	La música del campo
+SIZ-F.BAS	280	300	Enseña el mapa subiendo siete filas
+SIZ-F.BAS	305	310	Lo mismo hacia abajo. No se llega nunca
+SIZ-F.BAS	320	340	Pone a Randar en medio
+SIZ-F.BAS	350	390	El menú: mirar y curarse
+SIZ-F.BAS	410	410	Una pausa corta
+SIZ-F.BAS	420	460	Se elige
+SIZ-F.BAS	470	510	Cierra el menú
+SIZ-F.BAS	520	610	El recuadro de SÍ o NO
+SIZ-F.BAS	620	660	A lo elegido
+SIZ-F.BAS	700	750	Los cursores andan; el botón abre el menú
+SIZ-F.BAS	800	810	Hacia qué lado
+SIZ-F.BAS	820	970	Mira la casilla de al lado y se mueve: cada fila del mapa son 50 casillas
+SIZ-F.BAS	1000	1000	Por dónde no se pasa
+SIZ-F.BAS	1010	1010	El mar y las montañas no dejan pasar
+SIZ-F.BAS	1020	1020	Por dónde no se pasa
+SIZ-F.BAS	1050	1060	Mueve el mapa, y mira si se ha llegado al pueblo o a la cueva
+SIZ-F.BAS	1070	1070	El pueblo y la cueva
+SIZ-F.BAS	1080	1090	Una vez de cada veinte, un enemigo
+SIZ-F.BAS	1150	1170	Mirar: ¿hay un cofre debajo?
+SIZ-F.BAS	1180	1240	No hay nada
+SIZ-F.BAS	1250	1250	Una pausa y al menú
+SIZ-F.BAS	1260	1260	No hay nada
+SIZ-F.BAS	1280	1300	Un cofre: qué lleva, según la casilla. El mapa se queda sin él hasta que se vuelve a entrar
+SIZ-F.BAS	1310	1330	Tres cofres: el Sugunaoru, 100 GOLD y 200 GOLD
+SIZ-F.BAS	1340	1380	Dinero
+SIZ-F.BAS	1400	1455	Sugunaoru: cura todo el daño, y desaparece
+SIZ-F.BAS	2030	2080	Los botones
+SIZ-F.BAS	2090	2170	Los cursores en un menú
+SIZ-F.BAS	2180	2180	Elige el enemigo
+SIZ-F.BAS	2190	2196	Un enemigo: la pantalla parpadea
+SIZ-F.BAS	2200	2270	Cuál de los tres, y sus números
+SIZ-F.BAS	2280	2280	Sale ya con algo de daño, al azar, hasta 80 %, y con la fuerza cambiada
+SIZ-F.BAS	2290	2340	Lo anuncia y lo dibuja
+SIZ-F.BAS	2360	2510	El menú de la pelea: disparar, espada, objeto o huir
+SIZ-F.BAS	2520	2520	A lo elegido
+SIZ-F.BAS	2530	2560	Huir depende del rango: cuanto más alto, más fácil
+SIZ-F.BAS	2570	2580	Ha escapado: otra vez al mapa
+SIZ-F.BAS	2581	2581	La música del campo otra vez
+SIZ-F.BAS	2585	2595	Ha escapado: otra vez al mapa
+SIZ-F.BAS	2600	2740	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+SIZ-F.BAS	2750	2750	La fuerza del arma contra este enemigo
+SIZ-F.BAS	3000	3020	Sin espada no hay espadazo
+SIZ-F.BAS	3030	3045	El espadazo: según cuál se lleve, un dibujo u otro
+SIZ-F.BAS	3046	3046	Ruido de la espada
+SIZ-F.BAS	3050	3150	El espadazo: según cuál se lleve, un dibujo u otro
+SIZ-F.BAS	3290	3290	La fuerza de la espada contra este enemigo
+SIZ-F.BAS	3420	3520	Una explosión, en tres dibujos
+SIZ-F.BAS	3530	3605	Le toca al enemigo: un rayo que baja
+SIZ-F.BAS	3610	3610	Guarda lo que hay debajo del rayo
+SIZ-F.BAS	3620	3750	Le toca al enemigo: un rayo que baja
+SIZ-F.BAS	3870	3970	Lo destruye: doce explosiones, que se pueden saltar con el botón
+SIZ-F.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+SIZ-F.BAS	4030	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+SIZ-F.BAS	4080	4120	A los 100 % cae
+SIZ-F.BAS	4130	4140	Lo ha destruido: suma sus puntos
+SIZ-F.BAS	4145	4145	La música del campo otra vez
+SIZ-F.BAS	4150	4180	Lo ha destruido: suma sus puntos
+SIZ-F.BAS	4185	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+SIZ-F.BAS	4250	4290	¿Acierta el enemigo?
+SIZ-F.BAS	4300	4300	El daño que recibe Randar, según su defensa. Con 100 % muere
+SIZ-F.BAS	4305	4305	Ruido del golpe
+SIZ-F.BAS	4310	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+SIZ-F.BAS	4360	4380	Otra ronda
+SIZ-F.BAS	4390	4430	Usar el objeto de curar
+SIZ-F.BAS	4470	4540	Gasta uno
+SIZ-F.BAS	4770	4840	Naoruze: baja el daño de cinco en cinco hasta cero
+SIZ-F.BAS	5100	5110	Randar muere: treinta explosiones, y al programa OVER
+SIZ-F.BAS	5120	5120	El fondo se pone azul
+SIZ-F.BAS	5130	5180	Randar muere: treinta explosiones, y al programa OVER
+SIZ-F.BAS	5500	5590	La partida, al disco de la memoria
+SIZ-F.BAS	5600	5690	Lee la partida del disco de la memoria
+SIZ-F.BAS	5700	5700	Ha llegado al pueblo o a la cueva
+SIZ-F.BAS	5705	5715	Quita el sprite, baja la música y guarda la partida
+SIZ-F.BAS	5720	5720	Ha llegado al pueblo o a la cueva
+SIZ-F.BAS	5730	5730	En la casilla D177 está la cueva
+SIZ-F.BAS	5740	5740	En las demás, el pueblo
+SIZ-F.BAS	5800	5900	Fallo del disco: espera a que se meta
+SIZ-F.BAS	8000	8020	Los colores
+SIZ-F.BAS	8030	8080	El cursor y los dos sprites de Randar
+SIZ-F.BAS	8090	8090	Tablas de dibujo
+SIZ-F.BAS	8100	8110	Sus colores, línea a línea. El segundo está escrito en hexadecimal sin decirlo: 69 y 70 son números normales
+SIZ-F.BAS	8200	8200	Los tres enemigos: daño, puntos, ataque, defensa, corrección de cada arma, lo que suelta, lo que falla y por dónde dispara
+SIZ-F.BAS	8210	8210	モスラーヤ: 32 puntos, ataque 40, defensa 50, falla el 40 %
+SIZ-F.BAS	8220	8220	アイスル: 40 puntos, ataque 56, defensa 68, falla el 45 %
+SIZ-F.BAS	8230	8230	オクトパス・ミニ: 56 puntos, ataque 72, defensa 85, falla el 15 %
+SIZ-F.BAS	8240	8240	Los nombres de los tres enemigos
+SIZ-F.BAS	8250	8260	Qué dibujo tiene cada espada
+SIZ-F.BAS	8300	8340	Baja la música poco a poco y la calla
+JIN-F.BAS	10	20	El campo del planeta Jin
+JIN-F.BAS	30	30	Arranque: memoria y ventana de gráficos
+JIN-F.BAS	40	41	Los dibujos de los enemigos y del suelo, comprimidos
+JIN-F.BAS	42	50	Los enemigos vienen de dos ficheros y se juntan en una página
+JIN-F.BAS	51	51	Los dibujos de los enemigos y del suelo, comprimidos
+JIN-F.BAS	55	60	Los disparos y los menús
+JIN-F.BAS	65	65	El mapa
+JIN-F.BAS	66	66	El mapa, y el código que lo mueve
+JIN-F.BAS	70	100	Lee la partida, y el canal de las letras
+JIN-F.BAS	110	116	Las dos rutinas en código máquina, y el azar
+JIN-F.BAS	120	150	Desde qué casilla se pinta el mapa
+JIN-F.BAS	160	180	El motor decide lo deprisa que se anda: de 2 a 16 puntos por paso
+JIN-F.BAS	200	230	Los colores
+JIN-F.BAS	240	274	Los tres sprites: el cursor y Randar, en dos colores por línea
+JIN-F.BAS	275	275	La música del campo
+JIN-F.BAS	280	300	Enseña el mapa subiendo siete filas
+JIN-F.BAS	305	305	Corre el mapa siete filas hacia arriba
+JIN-F.BAS	310	310	Lo mismo hacia abajo. No se llega nunca
+JIN-F.BAS	320	340	Pone a Randar en medio
+JIN-F.BAS	350	390	El menú: mirar y curarse
+JIN-F.BAS	410	410	Una pausa que quitaron
+JIN-F.BAS	420	460	Se elige
+JIN-F.BAS	470	510	Cierra el menú
+JIN-F.BAS	520	610	El recuadro de SÍ o NO
+JIN-F.BAS	620	660	A lo elegido
+JIN-F.BAS	700	750	Los cursores andan; el botón abre el menú
+JIN-F.BAS	800	810	Hacia qué lado
+JIN-F.BAS	820	970	Mira la casilla de al lado y se mueve: cada fila del mapa son 50 casillas
+JIN-F.BAS	1000	1000	Por dónde no se pasa
+JIN-F.BAS	1010	1010	El mar y las montañas no dejan pasar
+JIN-F.BAS	1020	1020	Por dónde no se pasa
+JIN-F.BAS	1050	1070	Mueve el mapa, y mira si se ha llegado al pueblo o a la cueva
+JIN-F.BAS	1080	1090	Una vez de cada veinte, un enemigo
+JIN-F.BAS	1150	1170	Mirar: ¿hay un cofre debajo?
+JIN-F.BAS	1180	1180	No hay nada
+JIN-F.BAS	1190	1190	Una pausa
+JIN-F.BAS	1200	1240	No hay nada
+JIN-F.BAS	1250	1250	Una pausa y al menú
+JIN-F.BAS	1260	1260	No hay nada
+JIN-F.BAS	1280	1285	Un cofre: qué lleva, según la casilla. El mapa se queda sin él hasta que se vuelve a entrar
+JIN-F.BAS	1290	1330	Un cofre
+JIN-F.BAS	1340	1380	Dinero
+JIN-F.BAS	1400	1455	Sugunaoru: cura todo el daño, y desaparece
+JIN-F.BAS	2030	2080	Los botones
+JIN-F.BAS	2090	2170	Los cursores en un menú
+JIN-F.BAS	2180	2180	Elige el enemigo
+JIN-F.BAS	2190	2196	Un enemigo: la pantalla parpadea
+JIN-F.BAS	2200	2270	Cuál de los tres, y sus números
+JIN-F.BAS	2280	2280	Sale ya con algo de daño, al azar, hasta 80 %, y con la fuerza cambiada
+JIN-F.BAS	2290	2325	Lo anuncia y lo dibuja
+JIN-F.BAS	2330	2342	Dibuja al enemigo
+JIN-F.BAS	2360	2510	El menú de la pelea: disparar, espada, objeto o huir
+JIN-F.BAS	2520	2520	A lo elegido
+JIN-F.BAS	2530	2560	Huir depende del rango: cuanto más alto, más fácil
+JIN-F.BAS	2570	2595	Ha escapado: otra vez al mapa
+JIN-F.BAS	2600	2740	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+JIN-F.BAS	2750	2750	La fuerza del arma contra este enemigo
+JIN-F.BAS	3000	3020	Sin espada no hay espadazo
+JIN-F.BAS	3030	3045	El espadazo: según cuál se lleve, un dibujo u otro
+JIN-F.BAS	3046	3046	Ruido de la espada
+JIN-F.BAS	3050	3150	El espadazo: según cuál se lleve, un dibujo u otro
+JIN-F.BAS	3290	3290	La fuerza de la espada contra este enemigo
+JIN-F.BAS	3420	3520	Una explosión, en tres dibujos
+JIN-F.BAS	3530	3540	Le toca al enemigo: un rayo que baja
+JIN-F.BAS	3550	3550	El ataque del enemigo
+JIN-F.BAS	3590	3605	Le toca al enemigo: un rayo que baja
+JIN-F.BAS	3610	3610	Guarda lo que hay debajo del rayo
+JIN-F.BAS	3620	3750	Le toca al enemigo: un rayo que baja
+JIN-F.BAS	3870	3970	Lo destruye: doce explosiones, que se pueden saltar con el botón
+JIN-F.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+JIN-F.BAS	4030	4050	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+JIN-F.BAS	4060	4060	Con el Naoruze gastado, S2 parte el daño
+JIN-F.BAS	4065	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+JIN-F.BAS	4080	4120	A los 100 % cae
+JIN-F.BAS	4130	4180	Lo ha destruido: suma sus puntos
+JIN-F.BAS	4185	4185	Aquí suelta algo una vez de cada diez
+JIN-F.BAS	4200	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+JIN-F.BAS	4250	4290	¿Acierta el enemigo?
+JIN-F.BAS	4300	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+JIN-F.BAS	4360	4380	Otra ronda
+JIN-F.BAS	4390	4430	Usar el objeto de curar
+JIN-F.BAS	4470	4540	Gasta uno
+JIN-F.BAS	4770	4840	Naoruze: baja el daño de cinco en cinco hasta cero
+JIN-F.BAS	4850	4930	Un arma entre los restos: si se acepta, cambia por la que se lleva
+JIN-F.BAS	5100	5180	Randar muere: treinta explosiones, y al programa OVER
+JIN-F.BAS	5500	5560	La partida, al disco de la memoria
+JIN-F.BAS	5570	5570	Guarda la casilla de la puerta del pueblo
+JIN-F.BAS	5580	5590	La partida, al disco de la memoria
+JIN-F.BAS	5600	5690	Lee la partida del disco de la memoria
+JIN-F.BAS	5700	5710	Ha llegado al pueblo o a la cueva
+JIN-F.BAS	5715	5715	Guarda la partida
+JIN-F.BAS	5720	5720	Ha llegado al pueblo o a la cueva
+JIN-F.BAS	5730	5730	En la casilla D133 está el pueblo
+JIN-F.BAS	5740	5740	En la otra, la cueva
+JIN-F.BAS	5800	5900	Fallo del disco: espera a que se meta
+JIN-F.BAS	8000	8020	Los colores
+JIN-F.BAS	8030	8080	El cursor y los dos sprites de Randar
+JIN-F.BAS	8090	8090	Tablas de dibujo
+JIN-F.BAS	8100	8110	Sus colores, línea a línea. El segundo está escrito en hexadecimal sin decirlo: 69 y 70 son números normales
+JIN-F.BAS	8200	8200	Los tres enemigos: daño, puntos, ataque, defensa, corrección de cada arma, lo que suelta, lo que falla y por dónde dispara
+JIN-F.BAS	8210	8210	レイ・キャット: 180 puntos, ataque 440, defensa 780, falla el 50 %
+JIN-F.BAS	8220	8220	フェニックス: 280 puntos, ataque 480, defensa 800, falla el 30 %; de lo que deja, el 3 % es un arma
+JIN-F.BAS	8230	8230	ディアモンズ: 340 puntos, ataque 510, defensa 920, falla el 20 %
+JIN-F.BAS	8240	8240	Los nombres de los tres enemigos
+JIN-F.BAS	8250	8260	Qué dibujo tiene cada espada
+JIN-F.BAS	8300	8340	Baja la música poco a poco y la calla
+SIZ-C.BAS	10	20	La cueva del planeta Shizukani
+SIZ-C.BAS	30	30	Arranque: memoria y ventana de gráficos
+SIZ-C.BAS	40	45	Los enemigos, el suelo, los disparos y el mapa
+SIZ-C.BAS	50	50	El dibujo de la cueva
+SIZ-C.BAS	55	60	Los enemigos, el suelo, los disparos y el mapa
+SIZ-C.BAS	65	65	El mapa
+SIZ-C.BAS	70	85	Lee la partida, y el canal de las letras
+SIZ-C.BAS	90	90	Sin el Dark Light, el código que solo enseña lo que se tiene al lado
+SIZ-C.BAS	100	100	Lee la partida, y el canal de las letras
+SIZ-C.BAS	110	110	Las dos rutinas en código máquina, y el azar
+SIZ-C.BAS	115	125	Las rutinas y la entrada
+SIZ-C.BAS	130	150	Desde qué casilla se pinta el mapa
+SIZ-C.BAS	160	180	El motor decide lo deprisa que se anda: de 2 a 16 puntos por paso
+SIZ-C.BAS	200	230	Los colores
+SIZ-C.BAS	240	274	Los tres sprites: el cursor y Randar, en dos colores por línea
+SIZ-C.BAS	275	275	La música de la cueva
+SIZ-C.BAS	280	284	Le dice a la rutina de pintar el mapa desde qué casilla empieza
+SIZ-C.BAS	285	295	Enseña el mapa subiendo siete filas
+SIZ-C.BAS	300	300	Lo mismo hacia abajo. No se llega nunca
+SIZ-C.BAS	320	340	Pone a Randar en medio
+SIZ-C.BAS	350	390	El menú: mirar y curarse
+SIZ-C.BAS	420	460	Se elige
+SIZ-C.BAS	470	510	Cierra el menú
+SIZ-C.BAS	520	610	El recuadro de SÍ o NO
+SIZ-C.BAS	620	660	A lo elegido
+SIZ-C.BAS	700	750	Los cursores andan; el botón abre el menú
+SIZ-C.BAS	800	810	Hacia qué lado
+SIZ-C.BAS	820	970	Mira la casilla de al lado y se mueve: cada fila del mapa son 50 casillas
+SIZ-C.BAS	1000	1000	Por dónde no se pasa
+SIZ-C.BAS	1010	1020	Por dónde se pasa
+SIZ-C.BAS	1050	1060	Mueve el mapa, y mira si se ha llegado al pueblo o a la cueva
+SIZ-C.BAS	1070	1070	La salida
+SIZ-C.BAS	1080	1090	Una vez de cada veinte, un enemigo
+SIZ-C.BAS	1150	1150	Mirar: ¿hay un cofre debajo?
+SIZ-C.BAS	1170	1170	El suelo con cofre es el 0
+SIZ-C.BAS	1180	1240	No hay nada
+SIZ-C.BAS	1250	1250	Una pausa y al menú
+SIZ-C.BAS	1260	1260	No hay nada
+SIZ-C.BAS	1280	1285	Un cofre: qué lleva, según la casilla. El mapa se queda sin él hasta que se vuelve a entrar
+SIZ-C.BAS	1290	1340	Un cofre
+SIZ-C.BAS	1350	1380	Dinero
+SIZ-C.BAS	1400	1455	Sugunaoru: cura todo el daño, y desaparece
+SIZ-C.BAS	1500	1500	El del Seeker, ya vacío
+SIZ-C.BAS	1550	1560	El Dark Light: desde ahora se ve toda la cueva
+SIZ-C.BAS	1570	1620	Cambia el código que mueve el mapa y repinta la ventana entera
+SIZ-C.BAS	1640	1640	Vuelve a mirar qué hay alrededor
+SIZ-C.BAS	2030	2080	Los botones
+SIZ-C.BAS	2090	2170	Los cursores en un menú
+SIZ-C.BAS	2180	2180	Elige el enemigo
+SIZ-C.BAS	2190	2196	Un enemigo: la pantalla parpadea
+SIZ-C.BAS	2200	2345	Uno de cinco enemigos
+SIZ-C.BAS	2360	2510	El menú de la pelea: disparar, espada, objeto o huir
+SIZ-C.BAS	2520	2520	A lo elegido
+SIZ-C.BAS	2530	2550	Huir depende del rango: cuanto más alto, más fácil
+SIZ-C.BAS	2560	2560	Aquí no siempre se puede huir
+SIZ-C.BAS	2570	2570	Ha escapado: otra vez al mapa
+SIZ-C.BAS	2575	2575	La música de la cueva otra vez
+SIZ-C.BAS	2580	2590	Ha escapado: otra vez al mapa
+SIZ-C.BAS	2600	2615	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+SIZ-C.BAS	2620	2740	El disparo, guardando el fondo en otra página
+SIZ-C.BAS	2750	2750	La fuerza del arma contra este enemigo
+SIZ-C.BAS	3000	3020	Sin espada no hay espadazo
+SIZ-C.BAS	3030	3045	El espadazo: según cuál se lleve, un dibujo u otro
+SIZ-C.BAS	3046	3046	Ruido de la espada
+SIZ-C.BAS	3050	3150	El espadazo, guardando el fondo en otra página
+SIZ-C.BAS	3290	3290	La fuerza de la espada contra este enemigo
+SIZ-C.BAS	3420	3430	Una explosión, en tres dibujos
+SIZ-C.BAS	3450	3510	La explosión, guardando el fondo en otra página
+SIZ-C.BAS	3515	3520	Una explosión, en tres dibujos
+SIZ-C.BAS	3530	3540	Le toca al enemigo: un rayo que baja
+SIZ-C.BAS	3545	3545	El Pitan ataca con un calambrazo
+SIZ-C.BAS	3550	3560	Los que tienen espada la usan tres veces de cada diez
+SIZ-C.BAS	3600	3605	Le toca al enemigo: un rayo que baja
+SIZ-C.BAS	3610	3750	El rayo del enemigo
+SIZ-C.BAS	3760	3860	El espadazo del enemigo
+SIZ-C.BAS	3870	3890	Lo destruye: doce explosiones, que se pueden saltar con el botón
+SIZ-C.BAS	3900	3970	Cae
+SIZ-C.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+SIZ-C.BAS	4030	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+SIZ-C.BAS	4080	4120	A los 100 % cae
+SIZ-C.BAS	4130	4140	Lo ha destruido: suma sus puntos
+SIZ-C.BAS	4145	4145	La música de la cueva otra vez
+SIZ-C.BAS	4150	4180	Lo ha destruido: suma sus puntos
+SIZ-C.BAS	4190	4200	Lo que suelta
+SIZ-C.BAS	4210	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+SIZ-C.BAS	4250	4290	¿Acierta el enemigo?
+SIZ-C.BAS	4300	4300	El daño que recibe Randar, según su defensa. Con 100 % muere
+SIZ-C.BAS	4305	4305	El daño: el ataque del enemigo menos la defensa por un número al azar, entre diez
+SIZ-C.BAS	4310	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+SIZ-C.BAS	4360	4380	Otra ronda
+SIZ-C.BAS	4390	4400	Usar el objeto de curar
+SIZ-C.BAS	4410	4550	El objeto: el Naoruze solo vale fuera de la pelea
+SIZ-C.BAS	4770	4831	Cura
+SIZ-C.BAS	4850	4940	El calambrazo: baja por la pantalla
+SIZ-C.BAS	5100	5140	Randar muere: treinta explosiones, y al programa OVER
+SIZ-C.BAS	5150	5150	Una explosión al morir
+SIZ-C.BAS	5160	5180	Randar muere: treinta explosiones, y al programa OVER
+SIZ-C.BAS	5500	5560	La partida, al disco de la memoria
+SIZ-C.BAS	5570	5570	La casilla del campo donde se sale
+SIZ-C.BAS	5580	5590	La partida, al disco de la memoria
+SIZ-C.BAS	5600	5660	Lee la partida del disco de la memoria
+SIZ-C.BAS	5670	5670	Los mandos y el planeta
+SIZ-C.BAS	5680	5690	Lee la partida del disco de la memoria
+SIZ-C.BAS	5700	5700	Ha llegado al pueblo o a la cueva
+SIZ-C.BAS	5705	5705	Al campo
+SIZ-C.BAS	5710	5710	Ha llegado al pueblo o a la cueva
+SIZ-C.BAS	5720	5720	Al campo
+SIZ-C.BAS	5730	5730	Sale al campo de Shizukani
+SIZ-C.BAS	5800	5900	Fallo del disco: espera a que se meta
+SIZ-C.BAS	8000	8020	Los colores
+SIZ-C.BAS	8030	8080	El cursor y los dos sprites de Randar
+SIZ-C.BAS	8090	8090	Tablas de dibujo
+SIZ-C.BAS	8100	8110	Sus colores, línea a línea. El segundo está escrito en hexadecimal sin decirlo: 69 y 70 son números normales
+SIZ-C.BAS	8200	8200	Los cinco enemigos
+SIZ-C.BAS	8210	8210	ピータン: 68 puntos, ataque 72, defensa 92, falla el 20 %
+SIZ-C.BAS	8220	8220	ユキコーン: 75 puntos, ataque 84 y 110, defensa 134, falla el 36 %
+SIZ-C.BAS	8230	8230	バッティー: 42 puntos, ataque 56, defensa 64, falla el 60 %
+SIZ-C.BAS	8231	8231	スピダー: 58 puntos, ataque 64, defensa 72, falla el 43 %
+SIZ-C.BAS	8232	8232	サクラジマ: 87 puntos, ataque 90 y 95, defensa 162, falla el 18 %
+SIZ-C.BAS	8240	8240	Los nombres de los cinco enemigos
+SIZ-C.BAS	8250	8260	Qué dibujo tiene cada espada
+SIZ-C.BAS	8300	8340	Baja la música poco a poco y la calla
+MIK-C.BAS	10	20	La cueva del planeta Mikan
+MIK-C.BAS	30	30	Arranque: memoria y ventana de gráficos
+MIK-C.BAS	40	61	Los enemigos vienen de dos ficheros
+MIK-C.BAS	65	65	El mapa
+MIK-C.BAS	70	85	Lee la partida, y el canal de las letras
+MIK-C.BAS	90	95	Sin la Dark Light entra la rutina que pinta a oscuras; con ella, la normal
+MIK-C.BAS	100	100	Lee la partida, y el canal de las letras
+MIK-C.BAS	110	110	Las dos rutinas en código máquina, y el azar
+MIK-C.BAS	115	120	Las rutinas y la entrada
+MIK-C.BAS	130	150	Desde qué casilla se pinta el mapa
+MIK-C.BAS	160	180	El motor decide lo deprisa que se anda: de 2 a 16 puntos por paso
+MIK-C.BAS	200	230	Los colores
+MIK-C.BAS	240	274	Los tres sprites: el cursor y Randar, en dos colores por línea
+MIK-C.BAS	275	275	La música de las cuevas
+MIK-C.BAS	280	284	Le dice a la rutina de pintar el mapa desde qué casilla empieza
+MIK-C.BAS	285	295	Enseña el mapa subiendo siete filas
+MIK-C.BAS	300	300	Lo mismo hacia abajo. No se llega nunca
+MIK-C.BAS	320	340	Pone a Randar en medio
+MIK-C.BAS	350	390	El menú: mirar y curarse
+MIK-C.BAS	410	410	Al menú
+MIK-C.BAS	420	460	Se elige
+MIK-C.BAS	470	510	Cierra el menú
+MIK-C.BAS	520	610	El recuadro de SÍ o NO
+MIK-C.BAS	620	660	A lo elegido
+MIK-C.BAS	700	750	Los cursores andan; el botón abre el menú
+MIK-C.BAS	800	810	Hacia qué lado
+MIK-C.BAS	820	970	Mira la casilla de al lado y se mueve: cada fila del mapa son 50 casillas
+MIK-C.BAS	1000	1000	Por dónde no se pasa
+MIK-C.BAS	1010	1010	Las paredes no dejan pasar
+MIK-C.BAS	1020	1020	Por dónde no se pasa
+MIK-C.BAS	1050	1060	Mueve el mapa, y mira si se ha llegado al pueblo o a la cueva
+MIK-C.BAS	1061	1061	La salida y el pueblo
+MIK-C.BAS	1062	1062	La casilla de delante de la barrera
+MIK-C.BAS	1070	1075	Escaleras: 14 y 16 bajan, 13 y 15 suben
+MIK-C.BAS	1080	1090	Una vez de cada veinte, un enemigo
+MIK-C.BAS	1100	1100	Cada escalera, a su pareja
+MIK-C.BAS	1110	1126	Bajar: quince escaleras, una a una
+MIK-C.BAS	1130	1146	Subir: las mismas, al revés
+MIK-C.BAS	1150	1150	Mirar: ¿hay un cofre debajo?
+MIK-C.BAS	1170	1170	El suelo con cofre es el 0
+MIK-C.BAS	1180	1180	No hay nada
+MIK-C.BAS	1190	1190	Una pausa
+MIK-C.BAS	1200	1240	No hay nada
+MIK-C.BAS	1250	1250	Una pausa y al menú
+MIK-C.BAS	1260	1260	No hay nada
+MIK-C.BAS	1280	1285	Un cofre: qué lleva, según la casilla. El mapa se queda sin él hasta que se vuelve a entrar
+MIK-C.BAS	1290	1300	Un cofre: qué lleva
+MIK-C.BAS	1310	1360	El cofre del Sasanishiki
+MIK-C.BAS	1600	1650	La barrera pide la palabra
+MIK-C.BAS	1660	1700	Se teclea, hasta ocho letras
+MIK-C.BAS	1710	1710	BABIBABI, en mayúsculas o en minúsculas
+MIK-C.BAS	1720	1730	Mal: un pitido y a la calle
+MIK-C.BAS	1740	1770	Bien: la barrera desaparece del mapa
+MIK-C.BAS	1900	1960	Dice una frase
+MIK-C.BAS	2030	2080	Los botones
+MIK-C.BAS	2090	2170	Los cursores en un menú
+MIK-C.BAS	2180	2180	Elige el enemigo
+MIK-C.BAS	2190	2196	Un enemigo: la pantalla parpadea
+MIK-C.BAS	2200	2335	Uno de cinco enemigos
+MIK-C.BAS	2360	2510	El menú de la pelea: disparar, espada, objeto o huir
+MIK-C.BAS	2520	2520	A lo elegido
+MIK-C.BAS	2530	2550	Huir depende del rango: cuanto más alto, más fácil
+MIK-C.BAS	2560	2560	Aquí no siempre se puede huir
+MIK-C.BAS	2570	2570	Ha escapado: otra vez al mapa
+MIK-C.BAS	2575	2575	La música de la cueva otra vez
+MIK-C.BAS	2580	2590	Ha escapado: otra vez al mapa
+MIK-C.BAS	2600	2615	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+MIK-C.BAS	2620	2740	El disparo, guardando el fondo en otra página
+MIK-C.BAS	2750	2750	La fuerza del arma contra este enemigo
+MIK-C.BAS	3000	3020	Sin espada no hay espadazo
+MIK-C.BAS	3030	3045	El espadazo: según cuál se lleve, un dibujo u otro
+MIK-C.BAS	3046	3046	Ruido de la espada
+MIK-C.BAS	3050	3150	El espadazo, guardando el fondo en otra página
+MIK-C.BAS	3290	3290	La fuerza de la espada contra este enemigo
+MIK-C.BAS	3420	3430	Una explosión, en tres dibujos
+MIK-C.BAS	3450	3510	La explosión, guardando el fondo en otra página
+MIK-C.BAS	3515	3520	Una explosión, en tres dibujos
+MIK-C.BAS	3530	3540	Le toca al enemigo: un rayo que baja
+MIK-C.BAS	3545	3545	El One Base ataca con un calambrazo
+MIK-C.BAS	3550	3560	Los que tienen espada la usan tres veces de cada diez
+MIK-C.BAS	3600	3605	Le toca al enemigo: un rayo que baja
+MIK-C.BAS	3610	3750	El rayo del enemigo
+MIK-C.BAS	3760	3860	El espadazo del enemigo
+MIK-C.BAS	3870	3890	Lo destruye: doce explosiones, que se pueden saltar con el botón
+MIK-C.BAS	3900	3970	Cae
+MIK-C.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+MIK-C.BAS	4030	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+MIK-C.BAS	4080	4120	A los 100 % cae
+MIK-C.BAS	4130	4140	Lo ha destruido: suma sus puntos
+MIK-C.BAS	4145	4145	La música de la cueva otra vez
+MIK-C.BAS	4150	4180	Lo ha destruido: suma sus puntos
+MIK-C.BAS	4190	4205	Lo que suelta
+MIK-C.BAS	4210	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+MIK-C.BAS	4250	4290	¿Acierta el enemigo?
+MIK-C.BAS	4300	4300	El daño que recibe Randar, según su defensa. Con 100 % muere
+MIK-C.BAS	4305	4305	El daño: el ataque del enemigo menos la defensa por un número al azar, entre diez
+MIK-C.BAS	4310	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+MIK-C.BAS	4360	4380	Otra ronda
+MIK-C.BAS	4390	4400	Usar el objeto de curar
+MIK-C.BAS	4410	4550	El objeto: el Naoruze solo vale fuera de la pelea
+MIK-C.BAS	4770	4831	Cura
+MIK-C.BAS	4850	4940	El calambrazo
+MIK-C.BAS	4950	4950	Un arma entre los restos: cuál es, y si se queda
+MIK-C.BAS	4960	4994	Un arma entre los restos
+MIK-C.BAS	5100	5140	Randar muere: treinta explosiones, y al programa OVER
+MIK-C.BAS	5150	5150	Una explosión al morir
+MIK-C.BAS	5160	5180	Randar muere: treinta explosiones, y al programa OVER
+MIK-C.BAS	5500	5590	La partida, al disco de la memoria
+MIK-C.BAS	5600	5690	Lee la partida del disco de la memoria
+MIK-C.BAS	5700	5740	Al espacio o al pueblo
+MIK-C.BAS	5800	5900	Fallo del disco: espera a que se meta
+MIK-C.BAS	8000	8020	Los colores
+MIK-C.BAS	8030	8080	El cursor y los dos sprites de Randar
+MIK-C.BAS	8090	8090	Tablas de dibujo
+MIK-C.BAS	8100	8110	Sus colores, línea a línea. El segundo está escrito en hexadecimal sin decirlo: 69 y 70 son números normales
+MIK-C.BAS	8200	8200	Los cinco enemigos
+MIK-C.BAS	8210	8210	ファルコン: 700 puntos, ataque 680, defensa 820, falla el 32 %; de lo que deja, el 3 % es un arma
+MIK-C.BAS	8220	8220	コッブラー: 380 puntos, ataque 590, defensa 900, falla el 36 %; de lo que deja, el 3 % es un arma
+MIK-C.BAS	8230	8230	スパイラー: 450 puntos, ataque 630, defensa 750, falla el 10 %
+MIK-C.BAS	8231	8231	ブリチャード: 560 puntos, ataque 500 y 580, defensa 800, falla el 40 %; de lo que deja, el 2 % es un arma
+MIK-C.BAS	8232	8232	ワンベース: 300 puntos, ataque 560, defensa 860, falla el 30 %; de lo que deja, el 5 % es un arma
+MIK-C.BAS	8240	8240	Los nombres de los cinco enemigos
+MIK-C.BAS	8250	8260	Qué dibujo tiene cada espada
+MIK-C.BAS	8300	8340	Baja la música poco a poco y la calla
+NAN-F.BAS	10	20	El campo del planeta Nantoka
+NAN-F.BAS	30	30	Arranque: memoria y ventana de gráficos
+NAN-F.BAS	40	40	Dibujos de enemigos
+NAN-F.BAS	41	41	Los enemigos, el suelo, los disparos y el mapa
+NAN-F.BAS	42	61	Los enemigos y el suelo
+NAN-F.BAS	65	65	El mapa
+NAN-F.BAS	66	66	El mapa, y el código que lo mueve
+NAN-F.BAS	70	80	Lee la partida, y el canal de las letras
+NAN-F.BAS	85	85	La entrada
+NAN-F.BAS	100	100	Lee la partida, y el canal de las letras
+NAN-F.BAS	110	110	Las dos rutinas en código máquina, y el azar
+NAN-F.BAS	115	120	Las rutinas y la entrada
+NAN-F.BAS	130	150	Desde qué casilla se pinta el mapa
+NAN-F.BAS	160	180	El motor decide lo deprisa que se anda: de 2 a 16 puntos por paso
+NAN-F.BAS	200	230	Los colores
+NAN-F.BAS	240	274	Los tres sprites: el cursor y Randar, en dos colores por línea
+NAN-F.BAS	275	275	La música del campo
+NAN-F.BAS	280	284	Le dice a la rutina de pintar el mapa desde qué casilla empieza
+NAN-F.BAS	285	295	Enseña el mapa subiendo siete filas
+NAN-F.BAS	300	300	Lo mismo hacia abajo. No se llega nunca
+NAN-F.BAS	320	340	Pone a Randar en medio
+NAN-F.BAS	350	390	El menú: mirar y curarse
+NAN-F.BAS	410	410	Una pausa corta
+NAN-F.BAS	420	460	Se elige
+NAN-F.BAS	470	510	Cierra el menú
+NAN-F.BAS	520	610	El recuadro de SÍ o NO
+NAN-F.BAS	620	660	A lo elegido
+NAN-F.BAS	700	750	Los cursores andan; el botón abre el menú
+NAN-F.BAS	800	810	Hacia qué lado
+NAN-F.BAS	820	970	Mira la casilla de al lado y se mueve: cada fila del mapa son 50 casillas
+NAN-F.BAS	1000	1000	Por dónde no se pasa
+NAN-F.BAS	1010	1010	La casilla 5 no deja pasar
+NAN-F.BAS	1020	1020	Por dónde no se pasa
+NAN-F.BAS	1050	1060	Mueve el mapa, y mira si se ha llegado al pueblo o a la cueva
+NAN-F.BAS	1061	1061	El pueblo
+NAN-F.BAS	1080	1090	Una vez de cada veinte, un enemigo
+NAN-F.BAS	1150	1150	Mirar: ¿hay un cofre debajo?
+NAN-F.BAS	1170	1170	El suelo con cofre es el 19
+NAN-F.BAS	1180	1240	No hay nada
+NAN-F.BAS	1250	1250	Una pausa y al menú
+NAN-F.BAS	1260	1260	No hay nada
+NAN-F.BAS	1280	1285	Un cofre: qué lleva, según la casilla. El mapa se queda sin él hasta que se vuelve a entrar
+NAN-F.BAS	1290	1300	Un cofre: qué lleva
+NAN-F.BAS	1400	1420	El cofre: 40.000 GOLD
+NAN-F.BAS	1430	1430	Dinero
+NAN-F.BAS	1900	1960	Dice una frase
+NAN-F.BAS	2030	2080	Los botones
+NAN-F.BAS	2090	2170	Los cursores en un menú
+NAN-F.BAS	2180	2180	Elige el enemigo
+NAN-F.BAS	2190	2196	Un enemigo: la pantalla parpadea
+NAN-F.BAS	2200	2220	Uno de cinco enemigos
+NAN-F.BAS	2230	2230	Cuál de los tres, y sus números
+NAN-F.BAS	2240	2280	Uno de cinco enemigos
+NAN-F.BAS	2285	2285	El enemigo especial sale entero
+NAN-F.BAS	2290	2290	Uno de cinco enemigos
+NAN-F.BAS	2295	2295	La música del combate
+NAN-F.BAS	2300	2310	Uno de cinco enemigos
+NAN-F.BAS	2320	2320	Quita el sprite y borra la ventana
+NAN-F.BAS	2330	2333	Dibuja al enemigo
+NAN-F.BAS	2360	2510	El menú de la pelea: disparar, espada, objeto o huir
+NAN-F.BAS	2520	2520	A lo elegido
+NAN-F.BAS	2530	2550	Huir depende del rango: cuanto más alto, más fácil
+NAN-F.BAS	2560	2560	Aquí no siempre se puede huir
+NAN-F.BAS	2570	2590	Ha escapado: otra vez al mapa
+NAN-F.BAS	2600	2615	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+NAN-F.BAS	2620	2740	El disparo, guardando el fondo en otra página
+NAN-F.BAS	2750	2750	La fuerza del arma contra este enemigo
+NAN-F.BAS	3000	3020	Sin espada no hay espadazo
+NAN-F.BAS	3030	3045	El espadazo: según cuál se lleve, un dibujo u otro
+NAN-F.BAS	3046	3046	Ruido de la espada
+NAN-F.BAS	3050	3150	El espadazo, guardando el fondo en otra página
+NAN-F.BAS	3290	3290	La fuerza de la espada contra este enemigo
+NAN-F.BAS	3420	3430	Una explosión, en tres dibujos
+NAN-F.BAS	3450	3510	La explosión, guardando el fondo en otra página
+NAN-F.BAS	3515	3520	Una explosión, en tres dibujos
+NAN-F.BAS	3530	3540	Le toca al enemigo: un rayo que baja
+NAN-F.BAS	3550	3550	El Gaikosu ataca con un calambrazo
+NAN-F.BAS	3600	3605	Le toca al enemigo: un rayo que baja
+NAN-F.BAS	3610	3750	El rayo del enemigo
+NAN-F.BAS	3760	3860	El espadazo del enemigo
+NAN-F.BAS	3870	3890	Lo destruye: doce explosiones, que se pueden saltar con el botón
+NAN-F.BAS	3900	3970	Cae
+NAN-F.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+NAN-F.BAS	4030	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+NAN-F.BAS	4080	4120	A los 100 % cae
+NAN-F.BAS	4130	4180	Lo ha destruido: suma sus puntos
+NAN-F.BAS	4190	4190	Suelta algo una vez de cada diez
+NAN-F.BAS	4200	4205	Lo que suelta
+NAN-F.BAS	4210	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+NAN-F.BAS	4250	4290	¿Acierta el enemigo?
+NAN-F.BAS	4300	4300	El daño que recibe Randar, según su defensa. Con 100 % muere
+NAN-F.BAS	4305	4305	Aquí el daño se parte entre 35
+NAN-F.BAS	4310	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+NAN-F.BAS	4360	4380	Otra ronda
+NAN-F.BAS	4390	4400	Usar el objeto de curar
+NAN-F.BAS	4410	4550	El objeto: el Naoruze solo vale fuera de la pelea
+NAN-F.BAS	4770	4831	Cura
+NAN-F.BAS	4850	4940	El calambrazo
+NAN-F.BAS	4950	4950	Un arma entre los restos: cuál es, y si se queda
+NAN-F.BAS	4960	4992	Un arma entre los restos
+NAN-F.BAS	5100	5140	Randar muere: treinta explosiones, y al programa OVER
+NAN-F.BAS	5150	5150	Una explosión al morir
+NAN-F.BAS	5160	5180	Randar muere: treinta explosiones, y al programa OVER
+NAN-F.BAS	5500	5590	La partida, al disco de la memoria
+NAN-F.BAS	5600	5660	Lee la partida del disco de la memoria
+NAN-F.BAS	5670	5670	Los mandos y el planeta
+NAN-F.BAS	5680	5690	Lee la partida del disco de la memoria
+NAN-F.BAS	5700	5700	Ha llegado al pueblo o a la cueva
+NAN-F.BAS	5710	5715	Quita el sprite y baja la música
+NAN-F.BAS	5716	5720	Al campo
+NAN-F.BAS	5730	5730	Entra en el pueblo de Nantoka
+NAN-F.BAS	5800	5900	Fallo del disco: espera a que se meta
+NAN-F.BAS	8000	8020	Los colores
+NAN-F.BAS	8030	8080	El cursor y los dos sprites de Randar
+NAN-F.BAS	8090	8090	Tablas de dibujo
+NAN-F.BAS	8100	8110	Sus colores, línea a línea. El segundo está escrito en hexadecimal sin decirlo: 69 y 70 son números normales
+NAN-F.BAS	8200	8200	Los cinco enemigos
+NAN-F.BAS	8210	8210	ファントム: 870 puntos, ataque 2020, defensa 1720, falla el 30 %
+NAN-F.BAS	8220	8220	フシトーリ: 920 puntos, ataque 2060, defensa 1900, falla el 20 %
+NAN-F.BAS	8230	8230	ガイコス: 588 puntos, ataque 1820, defensa 1660, falla el 21 %
+NAN-F.BAS	8240	8240	Los nombres de los tres enemigos
+NAN-F.BAS	8250	8260	Qué dibujo tiene cada espada
+NAN-F.BAS	8300	8340	Baja la música poco a poco y la calla
+URU-F.BAS	10	20	Las ruinas del planeta Uru
+URU-F.BAS	30	30	Arranque: memoria y ventana de gráficos
+URU-F.BAS	40	67	Los enemigos vienen de dos ficheros. En D7E1 tapa una casilla
+URU-F.BAS	70	100	Lee la partida, y el canal de las letras
+URU-F.BAS	110	116	Las dos rutinas en código máquina, y el azar
+URU-F.BAS	120	120	Desde qué casilla se pinta el mapa
+URU-F.BAS	125	125	Se entra siempre por la casilla D177
+URU-F.BAS	130	150	Desde qué casilla se pinta el mapa
+URU-F.BAS	160	180	El motor decide lo deprisa que se anda: de 2 a 16 puntos por paso
+URU-F.BAS	200	230	Los colores
+URU-F.BAS	240	274	Los tres sprites: el cursor y Randar, en dos colores por línea
+URU-F.BAS	275	275	La música del campo
+URU-F.BAS	280	300	Enseña el mapa subiendo siete filas
+URU-F.BAS	305	305	Corre el mapa siete filas hacia arriba
+URU-F.BAS	310	310	Lo mismo hacia abajo. No se llega nunca
+URU-F.BAS	320	340	Pone a Randar en medio
+URU-F.BAS	350	390	El menú: mirar y curarse
+URU-F.BAS	410	410	Una pausa corta
+URU-F.BAS	420	460	Se elige
+URU-F.BAS	470	510	Cierra el menú
+URU-F.BAS	520	610	El recuadro de SÍ o NO
+URU-F.BAS	620	660	A lo elegido
+URU-F.BAS	700	750	Los cursores andan; el botón abre el menú
+URU-F.BAS	800	810	Hacia qué lado
+URU-F.BAS	820	970	Mira la casilla de al lado y se mueve: cada fila del mapa son 50 casillas
+URU-F.BAS	1000	1000	Por dónde no se pasa
+URU-F.BAS	1010	1010	La casilla 5 no deja pasar
+URU-F.BAS	1020	1020	Por dónde no se pasa
+URU-F.BAS	1050	1060	Mueve el mapa, y mira si se ha llegado al pueblo o a la cueva
+URU-F.BAS	1070	1070	La salida: al espacio o al edificio
+URU-F.BAS	1080	1090	Una vez de cada veinte, un enemigo
+URU-F.BAS	1150	1150	Mirar: ¿hay un cofre debajo?
+URU-F.BAS	1160	1160	Con el Seeker, en esta casilla está la trampilla del refugio
+URU-F.BAS	1170	1170	Mirar: ¿hay un cofre debajo?
+URU-F.BAS	1180	1180	No hay nada
+URU-F.BAS	1190	1190	Una pausa
+URU-F.BAS	1200	1240	No hay nada
+URU-F.BAS	1250	1250	Una pausa y al menú
+URU-F.BAS	1260	1260	No hay nada
+URU-F.BAS	1280	1285	Un cofre: qué lleva, según la casilla. El mapa se queda sin él hasta que se vuelve a entrar
+URU-F.BAS	1290	1370	Un cofre
+URU-F.BAS	1400	1420	El doctor Curry: si se le ha negado cuatro veces, o si ya se lo han llevado, otra frase
+URU-F.BAS	1450	1500	La ventana se abre y sale él
+URU-F.BAS	1530	1590	Se presenta y pide 95.000 GOLD para reconstruir el planeta
+URU-F.BAS	1600	1610	Le dices que no
+URU-F.BAS	1620	1640	No los tienes
+URU-F.BAS	1650	1690	Los tienes: da el Final Scatter, el arma más fuerte
+URU-F.BAS	1700	1740	Y manda acabar con el Planeta Oscuro
+URU-F.BAS	1750	1760	Al volver a entrar, el refugio está destruido y él ha desaparecido
+URU-F.BAS	1770	1800	A la tercera negativa se harta y te insulta
+URU-F.BAS	1850	1890	Se cierra la ventana
+URU-F.BAS	1900	1990	Dice una frase
+URU-F.BAS	2030	2080	Los botones
+URU-F.BAS	2090	2170	Los cursores en un menú
+URU-F.BAS	2180	2180	Elige el enemigo
+URU-F.BAS	2190	2196	Un enemigo: la pantalla parpadea
+URU-F.BAS	2200	2270	Cuál de los tres, y sus números
+URU-F.BAS	2280	2280	Sale ya con algo de daño, al azar, hasta 80 %, y con la fuerza cambiada
+URU-F.BAS	2290	2325	Lo anuncia y lo dibuja
+URU-F.BAS	2330	2342	Dibuja al enemigo
+URU-F.BAS	2360	2510	El menú de la pelea: disparar, espada, objeto o huir
+URU-F.BAS	2520	2520	A lo elegido
+URU-F.BAS	2530	2560	Huir depende del rango: cuanto más alto, más fácil
+URU-F.BAS	2570	2595	Ha escapado: otra vez al mapa
+URU-F.BAS	2600	2740	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+URU-F.BAS	2750	2750	La fuerza del arma contra este enemigo
+URU-F.BAS	3000	3020	Sin espada no hay espadazo
+URU-F.BAS	3030	3040	El espadazo: según cuál se lleve, un dibujo u otro
+URU-F.BAS	3041	3041	Ruido de la espada
+URU-F.BAS	3045	3150	El espadazo: según cuál se lleve, un dibujo u otro
+URU-F.BAS	3290	3290	La fuerza de la espada contra este enemigo
+URU-F.BAS	3420	3520	Una explosión, en tres dibujos
+URU-F.BAS	3530	3540	Le toca al enemigo: un rayo que baja
+URU-F.BAS	3550	3550	El Pitan Z tiene un calambrazo doble
+URU-F.BAS	3600	3605	Le toca al enemigo: un rayo que baja
+URU-F.BAS	3610	3610	Guarda lo que hay debajo del rayo
+URU-F.BAS	3620	3750	Le toca al enemigo: un rayo que baja
+URU-F.BAS	3870	3970	Lo destruye: doce explosiones, que se pueden saltar con el botón
+URU-F.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+URU-F.BAS	4030	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+URU-F.BAS	4080	4120	A los 100 % cae
+URU-F.BAS	4130	4180	Lo ha destruido: suma sus puntos
+URU-F.BAS	4185	4185	Aquí suelta algo una vez de cada diez
+URU-F.BAS	4200	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+URU-F.BAS	4250	4290	¿Acierta el enemigo?
+URU-F.BAS	4300	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+URU-F.BAS	4360	4380	Otra ronda
+URU-F.BAS	4390	4430	Usar el objeto de curar
+URU-F.BAS	4470	4540	Gasta uno
+URU-F.BAS	4550	4600	Cura
+URU-F.BAS	4610	4620	Naoruze: baja el daño de cinco en cinco hasta cero
+URU-F.BAS	4650	4880	El calambrazo doble: dos rayos a la vez
+URU-F.BAS	4890	4890	Un arma entre los restos: si se acepta, cambia por la que se lleva
+URU-F.BAS	5100	5180	Randar muere: treinta explosiones, y al programa OVER
+URU-F.BAS	5500	5500	La partida, al disco de la memoria
+URU-F.BAS	5505	5505	Baja la música poco a poco
+URU-F.BAS	5510	5560	La partida, al disco de la memoria
+URU-F.BAS	5570	5570	Los mandos, el planeta y la casilla
+URU-F.BAS	5580	5590	La partida, al disco de la memoria
+URU-F.BAS	5600	5660	Lee la partida del disco de la memoria
+URU-F.BAS	5670	5670	Los mandos y el planeta
+URU-F.BAS	5680	5680	Lee la partida del disco de la memoria
+URU-F.BAS	5685	5685	Aquí se vuelve a la primera estrella del mapa
+URU-F.BAS	5690	5690	Lee la partida del disco de la memoria
+URU-F.BAS	5700	5770	¿Al espacio, o al edificio?
+URU-F.BAS	5800	5900	Fallo del disco: espera a que se meta
+URU-F.BAS	8000	8020	Los colores
+URU-F.BAS	8030	8080	El cursor y los dos sprites de Randar
+URU-F.BAS	8090	8090	Tablas de dibujo
+URU-F.BAS	8100	8110	Sus colores, línea a línea. El segundo está escrito en hexadecimal sin decirlo: 69 y 70 son números normales
+URU-F.BAS	8200	8200	Los tres enemigos: daño, puntos, ataque, defensa, corrección de cada arma, lo que suelta, lo que falla y por dónde dispara
+URU-F.BAS	8210	8210	リーグル: 600 puntos, ataque 1540, defensa 1580, falla el 40 %
+URU-F.BAS	8220	8220	スネーク: 660 puntos, ataque 1780, defensa 1500, falla el 32 %
+URU-F.BAS	8230	8230	ピータンZ: 620 puntos, ataque 1800, defensa 1700, falla el 10 %
+URU-F.BAS	8240	8240	Los nombres de los tres enemigos
+URU-F.BAS	8250	8260	Qué dibujo tiene cada espada
+URU-F.BAS	8300	8340	Baja la música poco a poco y la calla
+JIN-C.BAS	10	20	La cueva del planeta Jin, con el teletransporte
+JIN-C.BAS	30	30	Arranque: memoria y ventana de gráficos
+JIN-C.BAS	40	46	Los enemigos vienen de dos ficheros
+JIN-C.BAS	50	50	El dibujo de la cueva
+JIN-C.BAS	55	61	Los enemigos vienen de dos ficheros
+JIN-C.BAS	65	65	El mapa
+JIN-C.BAS	70	85	Lee la partida, y el canal de las letras
+JIN-C.BAS	90	90	Sin la Dark Light entra la rutina que pinta a oscuras; con ella, la normal
+JIN-C.BAS	100	100	Lee la partida, y el canal de las letras
+JIN-C.BAS	110	110	Las dos rutinas en código máquina, y el azar
+JIN-C.BAS	115	120	Las rutinas y la entrada
+JIN-C.BAS	130	150	Desde qué casilla se pinta el mapa
+JIN-C.BAS	160	180	El motor decide lo deprisa que se anda: de 2 a 16 puntos por paso
+JIN-C.BAS	200	230	Los colores
+JIN-C.BAS	240	274	Los tres sprites: el cursor y Randar, en dos colores por línea
+JIN-C.BAS	275	275	La música de las cuevas
+JIN-C.BAS	280	284	Le dice a la rutina de pintar el mapa desde qué casilla empieza
+JIN-C.BAS	285	295	Enseña el mapa subiendo siete filas
+JIN-C.BAS	300	300	Lo mismo hacia abajo. No se llega nunca
+JIN-C.BAS	320	340	Pone a Randar en medio
+JIN-C.BAS	350	390	El menú: mirar y curarse
+JIN-C.BAS	410	410	Una pausa corta
+JIN-C.BAS	420	460	Se elige
+JIN-C.BAS	470	510	Cierra el menú
+JIN-C.BAS	520	610	El recuadro de SÍ o NO
+JIN-C.BAS	620	660	A lo elegido
+JIN-C.BAS	700	750	Los cursores andan; el botón abre el menú
+JIN-C.BAS	800	810	Hacia qué lado
+JIN-C.BAS	820	970	Mira la casilla de al lado y se mueve: cada fila del mapa son 50 casillas
+JIN-C.BAS	1000	1000	Por dónde no se pasa
+JIN-C.BAS	1010	1010	Las paredes no dejan pasar
+JIN-C.BAS	1020	1020	Por dónde no se pasa
+JIN-C.BAS	1050	1060	Mueve el mapa, y mira si se ha llegado al pueblo o a la cueva
+JIN-C.BAS	1061	1061	El teletransporte
+JIN-C.BAS	1062	1062	La vieja de la licencia
+JIN-C.BAS	1070	1075	Escaleras: 14 y 16 bajan, 13 y 15 suben
+JIN-C.BAS	1080	1090	Una vez de cada veinte, un enemigo
+JIN-C.BAS	1100	1100	Cada escalera, a su pareja
+JIN-C.BAS	1110	1111	Bajar: quince escaleras, una a una
+JIN-C.BAS	1112	1133	Una escalera, y la salida
+JIN-C.BAS	1150	1150	Mirar: ¿hay un cofre debajo?
+JIN-C.BAS	1170	1170	El suelo con cofre es el 0
+JIN-C.BAS	1180	1180	No hay nada
+JIN-C.BAS	1190	1190	Una pausa que quitaron
+JIN-C.BAS	1200	1240	No hay nada
+JIN-C.BAS	1250	1250	Una pausa y al menú
+JIN-C.BAS	1260	1260	No hay nada
+JIN-C.BAS	1280	1285	Un cofre: qué lleva, según la casilla. El mapa se queda sin él hasta que se vuelve a entrar
+JIN-C.BAS	1290	1300	Un cofre: qué lleva
+JIN-C.BAS	1400	1455	Un cofre
+JIN-C.BAS	1600	1660	La vieja que cuida el teletransporte: ¿quieres la licencia?
+JIN-C.BAS	1670	1690	Hay que ganarle: guarda el daño y empieza la pelea
+JIN-C.BAS	1700	1740	Ganas: la licencia
+JIN-C.BAS	1750	1780	Pierdes, pero no mueres
+JIN-C.BAS	1790	1830	El daño vuelve a ser el de antes de la pelea
+JIN-C.BAS	1900	1960	Dice una frase
+JIN-C.BAS	2030	2080	Los botones
+JIN-C.BAS	2090	2170	Los cursores en un menú
+JIN-C.BAS	2180	2180	Elige el enemigo
+JIN-C.BAS	2190	2196	Un enemigo: la pantalla parpadea
+JIN-C.BAS	2200	2280	Uno de cinco enemigos
+JIN-C.BAS	2285	2285	El Blue Stone sale entero
+JIN-C.BAS	2290	2290	Uno de cinco enemigos
+JIN-C.BAS	2295	2295	La música del combate
+JIN-C.BAS	2300	2335	Uno de cinco enemigos
+JIN-C.BAS	2360	2510	El menú de la pelea: disparar, espada, objeto o huir
+JIN-C.BAS	2520	2520	A lo elegido
+JIN-C.BAS	2530	2530	Huir depende del rango: cuanto más alto, más fácil
+JIN-C.BAS	2535	2535	De él no se huye
+JIN-C.BAS	2540	2550	Huir depende del rango: cuanto más alto, más fácil
+JIN-C.BAS	2560	2560	Aquí no siempre se puede huir
+JIN-C.BAS	2570	2570	Ha escapado: otra vez al mapa
+JIN-C.BAS	2575	2575	La música de la cueva otra vez
+JIN-C.BAS	2580	2590	Ha escapado: otra vez al mapa
+JIN-C.BAS	2600	2615	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+JIN-C.BAS	2620	2740	El disparo, guardando el fondo en otra página
+JIN-C.BAS	2750	2750	La fuerza del arma contra este enemigo
+JIN-C.BAS	3000	3020	Sin espada no hay espadazo
+JIN-C.BAS	3030	3045	El espadazo: según cuál se lleve, un dibujo u otro
+JIN-C.BAS	3046	3046	Ruido de la espada
+JIN-C.BAS	3050	3150	El espadazo, guardando el fondo en otra página
+JIN-C.BAS	3290	3290	La fuerza de la espada contra este enemigo
+JIN-C.BAS	3420	3430	Una explosión, en tres dibujos
+JIN-C.BAS	3450	3510	La explosión, guardando el fondo en otra página
+JIN-C.BAS	3515	3520	Una explosión, en tres dibujos
+JIN-C.BAS	3530	3540	Le toca al enemigo: un rayo que baja
+JIN-C.BAS	3545	3545	El Sukeretts ataca con descargas
+JIN-C.BAS	3550	3550	El Nindou, siempre con la espada
+JIN-C.BAS	3600	3605	Le toca al enemigo: un rayo que baja
+JIN-C.BAS	3610	3750	El rayo del enemigo
+JIN-C.BAS	3760	3860	El espadazo del enemigo
+JIN-C.BAS	3870	3890	Lo destruye: doce explosiones, que se pueden saltar con el botón
+JIN-C.BAS	3900	3970	Cae
+JIN-C.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+JIN-C.BAS	4030	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+JIN-C.BAS	4080	4120	A los 100 % cae
+JIN-C.BAS	4130	4140	Lo ha destruido: suma sus puntos
+JIN-C.BAS	4145	4145	La música de la cueva otra vez
+JIN-C.BAS	4150	4180	Lo ha destruido: suma sus puntos
+JIN-C.BAS	4185	4185	Al ganarle, la vieja cumple
+JIN-C.BAS	4190	4205	Lo que suelta
+JIN-C.BAS	4210	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+JIN-C.BAS	4250	4290	¿Acierta el enemigo?
+JIN-C.BAS	4300	4300	El daño que recibe Randar, según su defensa. Con 100 % muere
+JIN-C.BAS	4305	4305	El daño: el ataque del enemigo menos la defensa por un número al azar, entre diez
+JIN-C.BAS	4310	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+JIN-C.BAS	4360	4380	Otra ronda
+JIN-C.BAS	4390	4400	Usar el objeto de curar
+JIN-C.BAS	4410	4550	El objeto: el Naoruze solo vale fuera de la pelea
+JIN-C.BAS	4770	4831	Cura
+JIN-C.BAS	4850	4880	El calambrazo
+JIN-C.BAS	4890	4890	El calambrazo: baja por la pantalla
+JIN-C.BAS	4900	4940	El calambrazo
+JIN-C.BAS	4950	4960	Un arma entre los restos: cuál es, y si se queda
+JIN-C.BAS	4961	4962	Lo que puede soltar: el rifle eléctrico o la espada eléctrica
+JIN-C.BAS	4970	4980	Un arma entre los restos
+JIN-C.BAS	4985	4985	Escribe el nombre en su renglón: arma o espada
+JIN-C.BAS	4986	4987	Un arma entre los restos
+JIN-C.BAS	4990	4990	Y se lo pone, con su fuerza
+JIN-C.BAS	4991	4992	Un arma entre los restos
+JIN-C.BAS	5100	5100	Randar muere: treinta explosiones, y al programa OVER
+JIN-C.BAS	5105	5105	Al perder, la vieja se ríe
+JIN-C.BAS	5110	5140	Randar muere: treinta explosiones, y al programa OVER
+JIN-C.BAS	5150	5150	Una explosión al morir
+JIN-C.BAS	5160	5180	Randar muere: treinta explosiones, y al programa OVER
+JIN-C.BAS	5200	5250	El teletransporte: sin licencia no funciona
+JIN-C.BAS	5260	5300	Randar parpadea y sale en Uru
+JIN-C.BAS	5500	5560	La partida, al disco de la memoria
+JIN-C.BAS	5570	5570	Los mandos, el planeta y la casilla
+JIN-C.BAS	5580	5590	La partida, al disco de la memoria
+JIN-C.BAS	5600	5690	Lee la partida del disco de la memoria
+JIN-C.BAS	5700	5700	Al espacio o al pueblo
+JIN-C.BAS	5710	5710	¿Al espacio, o al edificio?
+JIN-C.BAS	5715	5740	A Uru o al campo
+JIN-C.BAS	5800	5900	Fallo del disco: espera a que se meta
+JIN-C.BAS	8000	8020	Los colores
+JIN-C.BAS	8030	8080	El cursor y los dos sprites de Randar
+JIN-C.BAS	8090	8090	Tablas de dibujo
+JIN-C.BAS	8100	8110	Sus colores, línea a línea. El segundo está escrito en hexadecimal sin decirlo: 69 y 70 son números normales
+JIN-C.BAS	8200	8200	Los cinco enemigos
+JIN-C.BAS	8210	8210	ホエールン: 410 puntos, ataque 590, defensa 950, falla el 30 %
+JIN-C.BAS	8220	8220	イミテート: 900 puntos, ataque 600, defensa 950, falla el 20 %; de lo que deja, el 4 % es un arma
+JIN-C.BAS	8230	8230	スケレッツ: 200 puntos, ataque 450, defensa 640, falla el 35 %
+JIN-C.BAS	8231	8231	ニンドウ: 580 puntos, ataque 560 y 600, defensa 920, falla el 20 %; de lo que deja, el 4 % es un arma
+JIN-C.BAS	8232	8232	ブルーストーン: 500 puntos, ataque 1700, defensa 1600, falla el 5 %; de lo que deja, el 100 % es un arma
+JIN-C.BAS	8240	8240	Los nombres de los cinco enemigos
+JIN-C.BAS	8250	8260	Qué dibujo tiene cada espada
+JIN-C.BAS	8300	8340	Baja la música poco a poco y la calla
+URU-C.BAS	10	20	El edificio del planeta Uru
+URU-C.BAS	30	30	Arranque: memoria y ventana de gráficos
+URU-C.BAS	40	43	Los enemigos vienen de dos ficheros
+URU-C.BAS	45	46	Más dibujos de enemigos
+URU-C.BAS	50	50	El dibujo de la cueva
+URU-C.BAS	55	61	Los enemigos vienen de dos ficheros
+URU-C.BAS	65	65	El mapa
+URU-C.BAS	70	85	Lee la partida, y el canal de las letras
+URU-C.BAS	90	90	Sin la Dark Light entra la rutina que pinta a oscuras; con ella, la normal
+URU-C.BAS	100	100	Lee la partida, y el canal de las letras
+URU-C.BAS	110	110	Las dos rutinas en código máquina, y el azar
+URU-C.BAS	115	120	Las rutinas y la entrada
+URU-C.BAS	130	150	Desde qué casilla se pinta el mapa
+URU-C.BAS	160	180	El motor decide lo deprisa que se anda: de 2 a 16 puntos por paso
+URU-C.BAS	200	230	Los colores
+URU-C.BAS	240	274	Los tres sprites: el cursor y Randar, en dos colores por línea
+URU-C.BAS	275	275	La música de las cuevas
+URU-C.BAS	280	284	Le dice a la rutina de pintar el mapa desde qué casilla empieza
+URU-C.BAS	285	295	Enseña el mapa subiendo siete filas
+URU-C.BAS	300	300	Lo mismo hacia abajo. No se llega nunca
+URU-C.BAS	320	340	Pone a Randar en medio
+URU-C.BAS	350	390	El menú: mirar y curarse
+URU-C.BAS	410	410	Una pausa corta
+URU-C.BAS	420	460	Se elige
+URU-C.BAS	470	510	Cierra el menú
+URU-C.BAS	520	610	El recuadro de SÍ o NO
+URU-C.BAS	620	660	A lo elegido
+URU-C.BAS	700	750	Los cursores andan; el botón abre el menú
+URU-C.BAS	800	810	Hacia qué lado
+URU-C.BAS	820	970	Mira la casilla de al lado y se mueve: cada fila del mapa son 50 casillas
+URU-C.BAS	1000	1000	Por dónde no se pasa
+URU-C.BAS	1010	1010	Todo lo que va antes del dibujo 28 es pared
+URU-C.BAS	1020	1020	Por dónde no se pasa
+URU-C.BAS	1050	1060	Mueve el mapa, y mira si se ha llegado al pueblo o a la cueva
+URU-C.BAS	1061	1061	El teletransporte
+URU-C.BAS	1070	1133	Dos escaleras
+URU-C.BAS	1150	1150	Mirar: ¿hay un cofre debajo?
+URU-C.BAS	1170	1170	El suelo con cofre es el 0
+URU-C.BAS	1180	1180	No hay nada
+URU-C.BAS	1190	1190	Una pausa
+URU-C.BAS	1200	1240	No hay nada
+URU-C.BAS	1250	1250	Una pausa y al menú
+URU-C.BAS	1260	1260	No hay nada
+URU-C.BAS	1280	1285	Un cofre: qué lleva, según la casilla. El mapa se queda sin él hasta que se vuelve a entrar
+URU-C.BAS	1290	1455	Un cofre
+URU-C.BAS	1900	1960	Dice una frase
+URU-C.BAS	2030	2080	Los botones
+URU-C.BAS	2090	2170	Los cursores en un menú
+URU-C.BAS	2180	2180	Elige el enemigo
+URU-C.BAS	2190	2196	Un enemigo: la pantalla parpadea
+URU-C.BAS	2200	2280	Uno de cinco enemigos
+URU-C.BAS	2285	2285	El enemigo especial sale entero
+URU-C.BAS	2290	2335	Uno de cinco enemigos
+URU-C.BAS	2360	2510	El menú de la pelea: disparar, espada, objeto o huir
+URU-C.BAS	2520	2520	A lo elegido
+URU-C.BAS	2530	2530	Huir depende del rango: cuanto más alto, más fácil
+URU-C.BAS	2535	2535	De él no se huye
+URU-C.BAS	2540	2550	Huir depende del rango: cuanto más alto, más fácil
+URU-C.BAS	2560	2560	Aquí no siempre se puede huir
+URU-C.BAS	2570	2570	Ha escapado: otra vez al mapa
+URU-C.BAS	2575	2575	La música de la cueva otra vez
+URU-C.BAS	2580	2590	Ha escapado: otra vez al mapa
+URU-C.BAS	2600	2615	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+URU-C.BAS	2620	2740	El disparo, guardando el fondo en otra página
+URU-C.BAS	2750	2750	La fuerza del arma contra este enemigo
+URU-C.BAS	3000	3020	Sin espada no hay espadazo
+URU-C.BAS	3030	3045	El espadazo: según cuál se lleve, un dibujo u otro
+URU-C.BAS	3046	3046	Ruido de la espada
+URU-C.BAS	3050	3150	El espadazo, guardando el fondo en otra página
+URU-C.BAS	3290	3290	La fuerza de la espada contra este enemigo
+URU-C.BAS	3420	3430	Una explosión, en tres dibujos
+URU-C.BAS	3450	3510	La explosión, guardando el fondo en otra página
+URU-C.BAS	3515	3520	Una explosión, en tres dibujos
+URU-C.BAS	3530	3540	Le toca al enemigo: un rayo que baja
+URU-C.BAS	3545	3545	El Shinobis usa la espada
+URU-C.BAS	3550	3555	Los que tienen espada la usan tres veces de cada diez
+URU-C.BAS	3600	3605	Le toca al enemigo: un rayo que baja
+URU-C.BAS	3610	3750	El rayo del enemigo
+URU-C.BAS	3760	3860	El espadazo del enemigo
+URU-C.BAS	3870	3890	Lo destruye: doce explosiones, que se pueden saltar con el botón
+URU-C.BAS	3900	3970	Cae
+URU-C.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+URU-C.BAS	4030	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+URU-C.BAS	4080	4120	A los 100 % cae
+URU-C.BAS	4130	4140	Lo ha destruido: suma sus puntos
+URU-C.BAS	4145	4145	La música de la cueva otra vez
+URU-C.BAS	4150	4180	Lo ha destruido: suma sus puntos
+URU-C.BAS	4190	4190	Suelta algo una vez de cada diez
+URU-C.BAS	4200	4205	Lo que suelta
+URU-C.BAS	4210	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+URU-C.BAS	4250	4290	¿Acierta el enemigo?
+URU-C.BAS	4300	4300	El daño que recibe Randar, según su defensa. Con 100 % muere
+URU-C.BAS	4305	4305	Aquí el daño se parte entre 35
+URU-C.BAS	4310	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+URU-C.BAS	4360	4380	Otra ronda
+URU-C.BAS	4390	4400	Usar el objeto de curar
+URU-C.BAS	4410	4550	El objeto: el Naoruze solo vale fuera de la pelea
+URU-C.BAS	4770	4831	Cura
+URU-C.BAS	4850	4880	El calambrazo
+URU-C.BAS	4890	4890	El calambrazo: baja por la pantalla
+URU-C.BAS	4900	4940	El calambrazo
+URU-C.BAS	4950	4950	Un arma entre los restos: cuál es, y si se queda
+URU-C.BAS	4960	4992	Un arma entre los restos
+URU-C.BAS	5100	5100	Randar muere: treinta explosiones, y al programa OVER
+URU-C.BAS	5105	5105	Queda de copiar la otra cueva: aquí no hay vieja
+URU-C.BAS	5110	5140	Randar muere: treinta explosiones, y al programa OVER
+URU-C.BAS	5150	5150	Una explosión al morir
+URU-C.BAS	5160	5180	Randar muere: treinta explosiones, y al programa OVER
+URU-C.BAS	5200	5300	El teletransporte de vuelta a Jin
+URU-C.BAS	5500	5560	La partida, al disco de la memoria
+URU-C.BAS	5570	5570	Los mandos, el planeta y la casilla
+URU-C.BAS	5580	5590	La partida, al disco de la memoria
+URU-C.BAS	5600	5690	Lee la partida del disco de la memoria
+URU-C.BAS	5700	5700	Al espacio o al pueblo
+URU-C.BAS	5710	5710	¿Al espacio, o al edificio?
+URU-C.BAS	5715	5720	A Uru o al campo
+URU-C.BAS	5730	5730	En la casilla D849 está el teletransporte: a la cueva de Jin
+URU-C.BAS	5740	5740	En la otra, sale a las ruinas
+URU-C.BAS	5800	5900	Fallo del disco: espera a que se meta
+URU-C.BAS	8000	8020	Los colores
+URU-C.BAS	8030	8080	El cursor y los dos sprites de Randar
+URU-C.BAS	8090	8090	Tablas de dibujo
+URU-C.BAS	8100	8110	Sus colores, línea a línea. El segundo está escrito en hexadecimal sin decirlo: 69 y 70 son números normales
+URU-C.BAS	8200	8200	Los cinco enemigos
+URU-C.BAS	8210	8210	スピダーキング: 720 puntos, ataque 1720, defensa 1600, falla el 10 %
+URU-C.BAS	8220	8220	パープルストーン: 680 puntos, ataque 1720, defensa 1600, falla el 20 %
+URU-C.BAS	8230	8230	レッドフライ: 460 puntos, ataque 1690, defensa 1640, falla el 30 %
+URU-C.BAS	8231	8231	シノビス: 750 puntos, ataque 1740 y 1750, defensa 1000, falla el 20 %; de lo que deja, el 3 % es un arma
+URU-C.BAS	8232	8232	トライザー: 580 puntos, ataque 1700 y 1690, defensa 1650, falla el 30 %; de lo que deja, el 2 % es un arma
+URU-C.BAS	8240	8240	Los nombres de los cinco enemigos
+URU-C.BAS	8250	8260	Qué dibujo tiene cada espada
+URU-C.BAS	8300	8340	Baja la música poco a poco y la calla
+ANK-C.BAS	10	20	La base del Planeta Oscuro
+ANK-C.BAS	30	30	Arranque: memoria y ventana de gráficos
+ANK-C.BAS	40	42	Los enemigos vienen de dos ficheros
+ANK-C.BAS	43	62	Los enemigos y los retratos de Curry, Josephine y Randar
+ANK-C.BAS	65	65	El mapa
+ANK-C.BAS	70	80	Lee la partida, y el canal de las letras
+ANK-C.BAS	85	86	Lee la partida; la entrada está abierta
+ANK-C.BAS	90	90	Sin la Dark Light entra la rutina que pinta a oscuras; con ella, la normal
+ANK-C.BAS	100	100	Lee la partida, y el canal de las letras
+ANK-C.BAS	110	110	Las dos rutinas en código máquina, y el azar
+ANK-C.BAS	115	120	Las rutinas y la entrada
+ANK-C.BAS	130	150	Desde qué casilla se pinta el mapa
+ANK-C.BAS	160	180	El motor decide lo deprisa que se anda: de 2 a 16 puntos por paso
+ANK-C.BAS	200	230	Los colores
+ANK-C.BAS	240	274	Los tres sprites: el cursor y Randar, en dos colores por línea
+ANK-C.BAS	275	275	La música del campo
+ANK-C.BAS	280	284	Le dice a la rutina de pintar el mapa desde qué casilla empieza
+ANK-C.BAS	285	295	Enseña el mapa subiendo siete filas
+ANK-C.BAS	300	300	Lo mismo hacia abajo. No se llega nunca
+ANK-C.BAS	320	330	Pone a Randar en medio
+ANK-C.BAS	335	345	Al entrar baja la persiana: no se puede salir
+ANK-C.BAS	350	390	El menú: mirar y curarse
+ANK-C.BAS	410	410	Una pausa corta
+ANK-C.BAS	420	460	Se elige
+ANK-C.BAS	470	510	Cierra el menú
+ANK-C.BAS	520	610	El recuadro de SÍ o NO
+ANK-C.BAS	620	660	A lo elegido
+ANK-C.BAS	700	720	Los cursores andan; el botón abre el menú
+ANK-C.BAS	730	730	Con la cuenta atrás en marcha no se abre el menú
+ANK-C.BAS	740	750	Los cursores andan; el botón abre el menú
+ANK-C.BAS	800	810	Hacia qué lado
+ANK-C.BAS	820	970	Mira la casilla de al lado y se mueve: cada fila del mapa son 50 casillas
+ANK-C.BAS	1000	1000	Por dónde no se pasa
+ANK-C.BAS	1010	1010	Solo se pisan los dibujos 19, 26 y 27
+ANK-C.BAS	1020	1020	Por dónde no se pasa
+ANK-C.BAS	1050	1060	Mueve el mapa, y mira si se ha llegado al pueblo o a la cueva
+ANK-C.BAS	1061	1061	La persiana
+ANK-C.BAS	1062	1062	El acorazado gigante
+ANK-C.BAS	1070	1070	La celda del doctor Curry
+ANK-C.BAS	1075	1075	La celda de las mujeres
+ANK-C.BAS	1080	1080	El ordenador central
+ANK-C.BAS	1081	1081	La salida
+ANK-C.BAS	1082	1083	Con la cuenta atrás, o con la Sadameja puesta, no salen enemigos
+ANK-C.BAS	1085	1110	Dos escaleras
+ANK-C.BAS	1150	1150	Mirar: ¿hay un cofre debajo?
+ANK-C.BAS	1180	1180	No hay nada
+ANK-C.BAS	1190	1190	Una pausa que quitaron
+ANK-C.BAS	1200	1240	No hay nada
+ANK-C.BAS	1250	1250	Una pausa y al menú
+ANK-C.BAS	1260	1260	No hay nada
+ANK-C.BAS	1600	1630	El acorazado, antes de rescatar a nadie
+ANK-C.BAS	1650	1690	Curry lo va a pilotar, y las mujeres suben
+ANK-C.BAS	1700	1750	Tú te quedas a acabar con Dead Randar. Romper el ordenador central destruirá el planeta
+ANK-C.BAS	1760	1800	Josephine te da su amuleto
+ANK-C.BAS	1805	1805	Escribe la frase y espera un botón
+ANK-C.BAS	1810	1840	La despedida
+ANK-C.BAS	1844	1860	El acorazado se va
+ANK-C.BAS	1900	1940	Dice una frase
+ANK-C.BAS	1945	1945	En los puntos suspensivos se para un poco más
+ANK-C.BAS	1950	1960	Dice una frase
+ANK-C.BAS	2030	2080	Los botones
+ANK-C.BAS	2090	2170	Los cursores en un menú
+ANK-C.BAS	2180	2180	Elige el enemigo
+ANK-C.BAS	2190	2196	Un enemigo: la pantalla parpadea
+ANK-C.BAS	2200	2280	Uno de cinco enemigos
+ANK-C.BAS	2285	2285	El enemigo especial sale entero
+ANK-C.BAS	2290	2335	Uno de cinco enemigos
+ANK-C.BAS	2360	2510	El menú de la pelea: disparar, espada, objeto o huir
+ANK-C.BAS	2520	2520	A lo elegido
+ANK-C.BAS	2530	2550	Huir depende del rango: cuanto más alto, más fácil
+ANK-C.BAS	2560	2560	Aquí no siempre se puede huir
+ANK-C.BAS	2570	2590	Ha escapado: otra vez al mapa
+ANK-C.BAS	2600	2615	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+ANK-C.BAS	2620	2740	El disparo, guardando el fondo en otra página
+ANK-C.BAS	2750	2750	La fuerza del arma contra este enemigo
+ANK-C.BAS	3000	3020	Sin espada no hay espadazo
+ANK-C.BAS	3030	3045	El espadazo: según cuál se lleve, un dibujo u otro
+ANK-C.BAS	3046	3046	Ruido de la espada
+ANK-C.BAS	3050	3150	El espadazo, guardando el fondo en otra página
+ANK-C.BAS	3290	3290	La fuerza de la espada contra este enemigo
+ANK-C.BAS	3420	3430	Una explosión, en tres dibujos
+ANK-C.BAS	3450	3510	La explosión, guardando el fondo en otra página
+ANK-C.BAS	3515	3520	Una explosión, en tres dibujos
+ANK-C.BAS	3530	3540	Le toca al enemigo: un rayo que baja
+ANK-C.BAS	3545	3545	El Zugai ataca con descargas
+ANK-C.BAS	3550	3550	El Ikooga, siempre con la espada
+ANK-C.BAS	3560	3570	Los que tienen espada la usan tres veces de cada diez
+ANK-C.BAS	3600	3605	Le toca al enemigo: un rayo que baja
+ANK-C.BAS	3610	3750	El rayo del enemigo
+ANK-C.BAS	3760	3860	El espadazo del enemigo
+ANK-C.BAS	3870	3890	Lo destruye: doce explosiones, que se pueden saltar con el botón
+ANK-C.BAS	3900	3970	Cae
+ANK-C.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+ANK-C.BAS	4030	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+ANK-C.BAS	4080	4120	A los 100 % cae
+ANK-C.BAS	4130	4180	Lo ha destruido: suma sus puntos
+ANK-C.BAS	4190	4190	Suelta algo una vez de cada diez
+ANK-C.BAS	4200	4205	Lo que suelta
+ANK-C.BAS	4210	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+ANK-C.BAS	4250	4290	¿Acierta el enemigo?
+ANK-C.BAS	4300	4300	El daño que recibe Randar, según su defensa. Con 100 % muere
+ANK-C.BAS	4305	4305	Aquí el daño se parte entre 35
+ANK-C.BAS	4310	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+ANK-C.BAS	4360	4380	Otra ronda
+ANK-C.BAS	4390	4400	Usar el objeto de curar
+ANK-C.BAS	4405	4550	El objeto: la Sadameja no se puede usar aquí
+ANK-C.BAS	4770	4831	Cura
+ANK-C.BAS	4850	4880	El calambrazo
+ANK-C.BAS	4890	4890	El calambrazo: baja por la pantalla
+ANK-C.BAS	4900	4940	El calambrazo
+ANK-C.BAS	4950	4950	Un arma entre los restos: cuál es, y si se queda
+ANK-C.BAS	4960	4993	Un arma entre los restos
+ANK-C.BAS	5100	5120	Randar muere: treinta explosiones, y al programa OVER
+ANK-C.BAS	5125	5125	Quita el sprite del héroe
+ANK-C.BAS	5130	5140	Randar muere: treinta explosiones, y al programa OVER
+ANK-C.BAS	5150	5150	Una explosión al morir
+ANK-C.BAS	5160	5180	Randar muere: treinta explosiones, y al programa OVER
+ANK-C.BAS	5200	5230	La persiana está cerrada
+ANK-C.BAS	5500	5590	La partida, al disco de la memoria
+ANK-C.BAS	5600	5660	Lee la partida del disco de la memoria
+ANK-C.BAS	5670	5670	Los mandos y el planeta
+ANK-C.BAS	5680	5690	Lee la partida del disco de la memoria
+ANK-C.BAS	5700	5730	A la pelea final
+ANK-C.BAS	5800	5900	Fallo del disco: espera a que se meta
+ANK-C.BAS	8000	8000	Los colores
+ANK-C.BAS	8010	8200	Colores y los cinco enemigos
+ANK-C.BAS	8210	8210	F-171: 1080 puntos, ataque 2180, defensa 1860, falla el 14 %
+ANK-C.BAS	8220	8220	ハイ・コッブラー: 685 puntos, ataque 2040, defensa 1750, falla el 40 %
+ANK-C.BAS	8230	8230	ズガイ: 990 puntos, ataque 2100, defensa 1860, falla el 15 %; de lo que deja, el 5 % es un arma
+ANK-C.BAS	8231	8231	イコーガ: 1200 puntos, ataque 2200 y 2275, defensa 1800, falla el 5 %; de lo que deja, el 5 % es un arma
+ANK-C.BAS	8232	8232	キャラク: 800 puntos, ataque 2030 y 2080, defensa 1900, falla el 20 %; de lo que deja, el 4 % es un arma
+ANK-C.BAS	8240	8240	Colores y los cinco enemigos
+ANK-C.BAS	8250	8260	Qué dibujo tiene cada espada
+ANK-C.BAS	9000	9110	El doctor Curry, preso: fabrica armas para ellos a la fuerza
+ANK-C.BAS	9120	9190	La Sadameja: el arma más fuerte, sin acabar. Si se usa, destroza la armadura
+ANK-C.BAS	9200	9290	Le pides que te la ponga
+ANK-C.BAS	9300	9380	Y que no la uses si puedes evitarlo
+ANK-C.BAS	9400	9460	Josephine y las demás, libres. Hay que encontrar el acorazado
+ANK-C.BAS	9500	9540	Espera un botón
+ANK-C.BAS	9550	9550	Espera un botón, o unos segundos, y borra la ventana
+ANK-C.BAS	9600	9650	Aparece Curry, a la izquierda
+ANK-C.BAS	9660	9660	Curry, dibujado de arriba abajo
+ANK-C.BAS	9700	9750	Se cierra la ventana
+ANK-C.BAS	9760	9760	Quita la figura, de abajo arriba
+ANK-C.BAS	9800	9830	Aparece Curry, a la derecha
+ANK-C.BAS	9840	9840	Curry, más a la derecha
+ANK-C.BAS	9900	9930	Aparece Randar
+ANK-C.BAS	9940	9940	El héroe, dibujado de arriba abajo
+ANK-C.BAS	9950	9980	Aparece Josephine
+ANK-C.BAS	9990	9990	Josephine, dibujada de arriba abajo
+ANK-C.BAS	10000	10040	Se cierra la ventana
+ANK-C.BAS	10050	10145	El acorazado despega y sale por el hangar
+ANK-C.BAS	10150	10200	El ordenador central, antes de tiempo
+ANK-C.BAS	10210	10265	Lo rompes
+ANK-C.BAS	10270	10310	Cuarenta segundos para salir, con el reloj del BASIC
+ANK-C.BAS	10350	10370	Un segundo menos; al acabarse, mueres
+ANK-C.BAS	10500	10540	Baja la música poco a poco y la calla
+KAI-I.BAS	10	20	El barco pirata
+KAI-I.BAS	30	30	Arranque: memoria y ventana de gráficos
+KAI-I.BAS	50	70	El Tomaton y compañía, y el planeta
+KAI-I.BAS	75	100	Lee la partida, y el canal de las letras
+KAI-I.BAS	110	110	La rutina que borra la ventana
+KAI-I.BAS	120	120	Borra la ventana de los textos
+KAI-I.BAS	240	290	Colores y sprites
+KAI-I.BAS	300	300	Siguiente sprite
+KAI-I.BAS	310	310	La música del campo
+KAI-I.BAS	320	320	Primer enemigo
+KAI-I.BAS	470	490	El menú de la nave
+KAI-I.BAS	500	510	Cierra el menú
+KAI-I.BAS	520	610	El recuadro de SÍ o NO
+KAI-I.BAS	900	1060	Ha llegado al barco
+KAI-I.BAS	1070	1070	Ha llegado: el planeta
+KAI-I.BAS	1100	1140	Un disparo que cae hacia Randar, en curva
+KAI-I.BAS	1141	1145	Y explota
+KAI-I.BAS	1150	1260	El enemigo salta por encima
+KAI-I.BAS	1270	1280	Cuál de los tres toca
+KAI-I.BAS	1300	1340	Koppu, Tomaton y Hitry
+KAI-I.BAS	1350	1400	Sale de abajo arriba, a tiras
+KAI-I.BAS	1500	1590	Vencidos los tres, al barco
+KAI-I.BAS	1600	1700	La nave se acerca
+KAI-I.BAS	1800	1870	Dice una frase
+KAI-I.BAS	2030	2080	Los botones
+KAI-I.BAS	2090	2130	Los cursores en un menú
+KAI-I.BAS	2140	2170	Cursores en un menú de cuatro
+KAI-I.BAS	2180	2180	Elige el enemigo
+KAI-I.BAS	2190	2190	Un enemigo: la pantalla parpadea
+KAI-I.BAS	2210	2270	Un enemigo del espacio
+KAI-I.BAS	2290	2290	Lo anuncia y lo dibuja
+KAI-I.BAS	2300	2360	Lo dibuja
+KAI-I.BAS	2370	2430	El menú de la pelea: disparar, espada, objeto o huir
+KAI-I.BAS	2440	2460	El menú de la pelea
+KAI-I.BAS	2470	2510	El menú de la pelea: disparar, espada, objeto o huir
+KAI-I.BAS	2520	2520	A lo elegido
+KAI-I.BAS	2530	2530	Huir depende del rango: cuanto más alto, más fácil
+KAI-I.BAS	2560	2560	Intentar huir: "¿Y tú te llamas policía del espacio?"
+KAI-I.BAS	2570	2570	Ha escapado: otra vez al mapa
+KAI-I.BAS	2600	2630	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+KAI-I.BAS	2640	2710	El disparo, con los dibujos de esta parte
+KAI-I.BAS	2730	2740	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+KAI-I.BAS	2750	2750	La fuerza del arma contra este enemigo
+KAI-I.BAS	3000	3020	Sin espada no hay espadazo
+KAI-I.BAS	3030	3035	El espadazo, con los dibujos de esta parte
+KAI-I.BAS	3040	3040	El espadazo: según cuál se lleve, un dibujo u otro
+KAI-I.BAS	3045	3140	El espadazo, con los dibujos de esta parte
+KAI-I.BAS	3150	3150	El espadazo: según cuál se lleve, un dibujo u otro
+KAI-I.BAS	3290	3290	La fuerza de la espada contra este enemigo
+KAI-I.BAS	3420	3425	Una explosión, en tres dibujos
+KAI-I.BAS	3430	3540	Explosiones y rayos, con los dibujos de esta parte
+KAI-I.BAS	3550	3550	Los que tienen espada la usan tres veces de cada diez
+KAI-I.BAS	3560	3570	Usa la espada tres veces de cada diez
+KAI-I.BAS	3590	3590	Le toca al enemigo: un rayo que baja
+KAI-I.BAS	3600	3700	Explosiones y rayos, con los dibujos de esta parte
+KAI-I.BAS	3710	3750	Le toca al enemigo: un rayo que baja
+KAI-I.BAS	3760	3860	El espadazo del enemigo
+KAI-I.BAS	3870	3950	Lo destruye: doce explosiones, que se pueden saltar con el botón
+KAI-I.BAS	3960	3960	Si el profesor trabaja en el escudo, cuenta la pelea
+KAI-I.BAS	3970	3970	Lo destruye: doce explosiones, que se pueden saltar con el botón
+KAI-I.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+KAI-I.BAS	4030	4050	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+KAI-I.BAS	4060	4060	Un poco más al azar, y partido por S2, que siempre vale 1
+KAI-I.BAS	4065	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+KAI-I.BAS	4080	4120	A los 100 % cae
+KAI-I.BAS	4130	4180	Lo ha destruido: suma sus puntos
+KAI-I.BAS	4185	4185	Tras el tercero, al barco
+KAI-I.BAS	4190	4190	Suelta algo una vez de cada diez
+KAI-I.BAS	4200	4200	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+KAI-I.BAS	4210	4230	Una vez de cada veinte queda un Naoruze
+KAI-I.BAS	4240	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+KAI-I.BAS	4250	4290	¿Acierta el enemigo?
+KAI-I.BAS	4300	4300	Ruido del golpe
+KAI-I.BAS	4305	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+KAI-I.BAS	4360	4380	Otra ronda
+KAI-I.BAS	4390	4430	Usar el objeto de curar
+KAI-I.BAS	4470	4530	Gasta uno
+KAI-I.BAS	4540	4820	A la nave
+KAI-I.BAS	4830	4830	Al enemigo, si se estaba en combate; si no, al menú
+KAI-I.BAS	5100	5180	Randar muere: treinta explosiones, y al programa OVER
+KAI-I.BAS	5500	5580	La partida, al disco de la memoria
+KAI-I.BAS	5590	5590	De vuelta al espacio
+KAI-I.BAS	5600	5660	Lee la partida del disco de la memoria
+KAI-I.BAS	5670	5670	Los mandos y el planeta
+KAI-I.BAS	5680	5690	Lee la partida del disco de la memoria
+KAI-I.BAS	5700	5760	Valkyrie, capitán de los piratas, da las gracias
+KAI-I.BAS	5770	5790	Arregla todo el daño
+KAI-I.BAS	5800	5825	Le preguntas por una medicina para los ojos caídos: la tiene la reina de Shizukani
+KAI-I.BAS	5830	5857	No hay medicina que valga, pero da su colgante. Shizuka es su hermana
+KAI-I.BAS	5860	5890	Un pirata no puede presentarse en un castillo: que vayas tú
+KAI-I.BAS	5895	5895	Escribe la frase
+KAI-I.BAS	5900	5905	El colgante real
+KAI-I.BAS	5910	5950	Y al espacio
+KAI-I.BAS	5960	5960	Baja la música poco a poco
+KAI-I.BAS	6000	6000	En el barco pirata Valkyrie arregla todo el daño gratis
+KAI-I.BAS	6500	6540	Espera un botón
+KAI-I.BAS	8030	8050	Colores y sprites
+KAI-I.BAS	8060	8060	El sprite de la bala
+KAI-I.BAS	8080	8080	Los tres enemigos: daño, puntos, ataque, defensa, corrección de cada arma, lo que suelta, lo que falla y por dónde dispara
+KAI-I.BAS	8100	8100	コップー: 50 puntos, ataque 200, defensa 180, falla el 30 %
+KAI-I.BAS	8110	8110	トマトーン: 180 puntos, ataque 222 y 250, defensa 260, falla el 20 %
+KAI-I.BAS	8120	8120	ヒットリー: 240 puntos, ataque 300, defensa 720, falla el 20 %
+KAI-I.BAS	8130	8130	Los tres enemigos y sus nombres
+KAI-I.BAS	8200	8210	Qué dibujo tiene cada espada
+KAI-I.BAS	8300	8340	Baja la música poco a poco y la calla
+SPACE2.BAS	10	20	El espacio del otro universo
+SPACE2.BAS	30	30	Arranque: memoria y ventana de gráficos
+SPACE2.BAS	40	60	El mapa, los enemigos y los planetas
+SPACE2.BAS	65	66	El mapa de estrellas, los enemigos, los planetas y los disparos
+SPACE2.BAS	70	90	Lee la partida, y el canal de las letras
+SPACE2.BAS	95	95	El Ombligo es aquí el primer sitio
+SPACE2.BAS	100	100	Lee la partida, y el canal de las letras
+SPACE2.BAS	110	110	La rutina que borra la ventana
+SPACE2.BAS	120	120	Los años luz de cada ruta: 20, 16, 10, 12 y 10
+SPACE2.BAS	130	140	Tres rutas: 30, 24 y 14 años luz
+SPACE2.BAS	150	160	Lo que falla al disparar y al usar la espada según el rango: del 30 % al 0 %
+SPACE2.BAS	170	170	Las dos rutinas en código máquina, y el azar
+SPACE2.BAS	180	190	Cómo se llama donde se está
+SPACE2.BAS	200	210	Los colores
+SPACE2.BAS	220	220	Colores y sprites
+SPACE2.BAS	230	235	Los colores, escritos directamente en la memoria de vídeo
+SPACE2.BAS	240	290	Colores y sprites
+SPACE2.BAS	300	300	Siguiente sprite
+SPACE2.BAS	305	305	La música del campo
+SPACE2.BAS	310	340	La música, y a elegir destino
+SPACE2.BAS	350	490	El menú de la nave
+SPACE2.BAS	500	510	Cierra el menú
+SPACE2.BAS	520	610	El recuadro de SÍ o NO
+SPACE2.BAS	620	640	A lo elegido
+SPACE2.BAS	650	650	Warp, rumbo, mapa y objeto
+SPACE2.BAS	660	660	A lo elegido
+SPACE2.BAS	670	700	El mapa: dónde se está, o cuánto falta
+SPACE2.BAS	710	710	Donde se está
+SPACE2.BAS	720	720	El mapa: dónde se está, o cuánto falta
+SPACE2.BAS	740	810	Espera un botón
+SPACE2.BAS	820	830	Dibuja la ruta
+SPACE2.BAS	840	870	Las tres rutas
+SPACE2.BAS	900	915	Warp: avanza tantos años luz como dé el motor. Una vez de cada cinco sale un enemigo
+SPACE2.BAS	920	920	Un cofre: qué lleva, según la casilla. El mapa se queda sin él hasta que se vuelve a entrar
+SPACE2.BAS	921	921	Un fogonazo azul en la ventana de la nave
+SPACE2.BAS	925	950	Warp: avanza tantos años luz como dé el motor. Una vez de cada cinco sale un enemigo
+SPACE2.BAS	955	955	Yendo del Ombligo a Mikan, a menos de 15 años luz, aparece una nave a la deriva
+SPACE2.BAS	960	1000	Warp: avanza tantos años luz como dé el motor. Una vez de cada cinco sale un enemigo
+SPACE2.BAS	1010	1040	Ha llegado
+SPACE2.BAS	1070	1070	Repone la ventana de la nave
+SPACE2.BAS	1090	1130	¿Aterrizar?
+SPACE2.BAS	1135	1210	La nave baja hacia el planeta
+SPACE2.BAS	1215	1215	Si aún queda camino, vuelve
+SPACE2.BAS	1220	1260	La nave baja hacia el planeta
+SPACE2.BAS	1270	1300	Elegir destino: por dónde va el cursor
+SPACE2.BAS	1310	1570	Elegir destino: el Ombligo, Mikan o Jin
+SPACE2.BAS	1580	1580	Los nombres
+SPACE2.BAS	1590	1680	En tierra solo se va a los planetas que tienen ruta
+SPACE2.BAS	1690	1770	A medio camino solo se puede dar la vuelta
+SPACE2.BAS	1780	1970	Qué ruta es y cuántos años luz
+SPACE2.BAS	1980	2020	Pone el rumbo
+SPACE2.BAS	2030	2080	Los botones
+SPACE2.BAS	2090	2130	Los cursores en un menú
+SPACE2.BAS	2140	2170	Cursores en un menú de cuatro
+SPACE2.BAS	2180	2180	Elige el enemigo
+SPACE2.BAS	2190	2190	Un enemigo del espacio
+SPACE2.BAS	2191	2194	Los colores de los enemigos
+SPACE2.BAS	2200	2270	Un enemigo del espacio
+SPACE2.BAS	2280	2280	Sale ya con algo de daño, al azar, hasta 80 %, y con la fuerza cambiada
+SPACE2.BAS	2290	2295	Lo anuncia y lo dibuja
+SPACE2.BAS	2300	2310	Lo dibuja
+SPACE2.BAS	2320	2350	Dibuja al enemigo
+SPACE2.BAS	2360	2360	Lo dibuja
+SPACE2.BAS	2370	2430	El menú de la pelea: disparar, espada, objeto o huir
+SPACE2.BAS	2440	2460	El menú de la pelea
+SPACE2.BAS	2470	2510	El menú de la pelea: disparar, espada, objeto o huir
+SPACE2.BAS	2520	2520	A lo elegido
+SPACE2.BAS	2530	2550	Huir depende del rango: cuanto más alto, más fácil
+SPACE2.BAS	2560	2590	Huir
+SPACE2.BAS	2600	2630	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+SPACE2.BAS	2640	2710	El disparo, con los dibujos de esta parte
+SPACE2.BAS	2730	2740	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+SPACE2.BAS	2750	2750	La fuerza del arma contra este enemigo
+SPACE2.BAS	3000	3020	Sin espada no hay espadazo
+SPACE2.BAS	3030	3030	«¡Ataca!», con el nombre del jugador
+SPACE2.BAS	3035	3140	El espadazo, con los dibujos de esta parte
+SPACE2.BAS	3150	3150	El espadazo: según cuál se lleve, un dibujo u otro
+SPACE2.BAS	3290	3290	La fuerza de la espada contra este enemigo
+SPACE2.BAS	3420	3425	Una explosión, en tres dibujos
+SPACE2.BAS	3430	3590	Explosiones y rayos, con los dibujos de esta parte
+SPACE2.BAS	3595	3596	El Pitan MK-3 da un calambrazo, y la Spaceship lanza un trueno
+SPACE2.BAS	3600	3700	Explosiones y rayos, con los dibujos de esta parte
+SPACE2.BAS	3710	3750	Le toca al enemigo: un rayo que baja
+SPACE2.BAS	3760	3810	El trueno, que baja torcido
+SPACE2.BAS	3860	3860	A contar el daño
+SPACE2.BAS	3870	3950	Lo destruye: doce explosiones, que se pueden saltar con el botón
+SPACE2.BAS	3960	3960	Si el profesor trabaja en el escudo, cuenta la pelea
+SPACE2.BAS	3970	3970	Lo destruye: doce explosiones, que se pueden saltar con el botón
+SPACE2.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+SPACE2.BAS	4030	4030	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+SPACE2.BAS	4035	4035	Aquí el daño puede quedarse en nada
+SPACE2.BAS	4040	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+SPACE2.BAS	4080	4120	A los 100 % cae
+SPACE2.BAS	4130	4180	Lo ha destruido: suma sus puntos
+SPACE2.BAS	4190	4230	Una vez de cada veinte queda un Naoruze
+SPACE2.BAS	4240	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+SPACE2.BAS	4250	4290	¿Acierta el enemigo?
+SPACE2.BAS	4300	4300	En el espacio el daño que se recibe es la mitad
+SPACE2.BAS	4305	4305	Ruido del golpe
+SPACE2.BAS	4310	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+SPACE2.BAS	4360	4380	Otra ronda
+SPACE2.BAS	4390	4430	Usar el objeto de curar
+SPACE2.BAS	4470	4530	Gasta uno
+SPACE2.BAS	4540	4840	A la nave
+SPACE2.BAS	4850	4940	El calambrazo
+SPACE2.BAS	5100	5180	Randar muere: treinta explosiones, y al programa OVER
+SPACE2.BAS	5200	5240	Los colores del mapa otra vez
+SPACE2.BAS	5250	5250	Repone los colores y al menú
+SPACE2.BAS	5500	5590	La partida, al disco de la memoria
+SPACE2.BAS	5600	5660	Lee la partida del disco de la memoria
+SPACE2.BAS	5670	5670	Los mandos y el planeta
+SPACE2.BAS	5680	5690	Lee la partida del disco de la memoria
+SPACE2.BAS	5700	5740	Baja al planeta
+SPACE2.BAS	5800	5850	La nave a la deriva: hay alguien vivo dentro
+SPACE2.BAS	5860	5920	Lo sube a bordo
+SPACE2.BAS	5940	6010	Es el profesor Mirin: pide que le lleves a Otto
+SPACE2.BAS	6020	6020	En el barco pirata Valkyrie arregla todo el daño gratis
+SPACE2.BAS	6200	6260	Dice una frase
+SPACE2.BAS	8000	8000	Colores y sprites
+SPACE2.BAS	8010	8070	Colores y nombres. En la lista están también los planetas de la tercera parte
+SPACE2.BAS	8080	8080	Los tres enemigos: daño, puntos, ataque, defensa, corrección de cada arma, lo que suelta, lo que falla y por dónde dispara
+SPACE2.BAS	8100	8100	ピータンMK-3: 250 puntos, ataque 650, defensa 780, falla el 10 %
+SPACE2.BAS	8110	8110	ブルーフライ: 200 puntos, ataque 530, defensa 620, falla el 40 %
+SPACE2.BAS	8120	8120	スペシップ: 160 puntos, ataque 420, defensa 700, falla el 40 %
+SPACE2.BAS	8130	8130	Los tres enemigos
+SPACE2.BAS	8200	8210	Qué dibujo tiene cada espada
+SPACE2.BAS	8300	8340	Baja la música poco a poco y la calla
+SPACE2.BAS	8400	8420	Los colores de los enemigos
+SPACE3.BAS	10	20	El espacio de Uru
+SPACE3.BAS	30	30	Arranque: memoria y ventana de gráficos
+SPACE3.BAS	40	60	El mapa, los enemigos y los planetas
+SPACE3.BAS	65	66	El mapa de estrellas, los enemigos, los planetas y los disparos
+SPACE3.BAS	70	100	Lee la partida, y el canal de las letras
+SPACE3.BAS	110	110	La rutina que borra la ventana
+SPACE3.BAS	120	120	Los años luz de cada ruta: 20, 16, 10, 12 y 10
+SPACE3.BAS	130	140	Tres rutas: 20, 15 y 30 años luz
+SPACE3.BAS	150	160	Lo que falla al disparar y al usar la espada según el rango: del 30 % al 0 %
+SPACE3.BAS	170	170	Las dos rutinas en código máquina, y el azar
+SPACE3.BAS	180	190	Cómo se llama donde se está
+SPACE3.BAS	200	235	Los colores
+SPACE3.BAS	240	290	Colores y sprites
+SPACE3.BAS	300	300	Siguiente sprite
+SPACE3.BAS	305	305	La música del campo
+SPACE3.BAS	310	320	La música, y a elegir destino
+SPACE3.BAS	330	345	Los colores del mapa
+SPACE3.BAS	350	390	El menú de la nave
+SPACE3.BAS	410	410	Una pausa corta
+SPACE3.BAS	420	490	El menú de la nave
+SPACE3.BAS	500	510	Cierra el menú
+SPACE3.BAS	520	610	El recuadro de SÍ o NO
+SPACE3.BAS	620	640	A lo elegido
+SPACE3.BAS	650	650	Warp, rumbo, mapa y objeto
+SPACE3.BAS	660	660	A lo elegido
+SPACE3.BAS	670	700	El mapa: dónde se está, o cuánto falta
+SPACE3.BAS	710	710	Donde se está
+SPACE3.BAS	720	730	El mapa: dónde se está, o cuánto falta
+SPACE3.BAS	740	810	Espera un botón
+SPACE3.BAS	820	830	Dibuja la ruta
+SPACE3.BAS	840	870	Las tres rutas
+SPACE3.BAS	900	915	Warp: avanza tantos años luz como dé el motor. Una vez de cada cinco sale un enemigo
+SPACE3.BAS	920	920	Un cofre: qué lleva, según la casilla. El mapa se queda sin él hasta que se vuelve a entrar
+SPACE3.BAS	921	921	Un fogonazo azul en la ventana de la nave
+SPACE3.BAS	925	1000	Warp: avanza tantos años luz como dé el motor. Una vez de cada cinco sale un enemigo
+SPACE3.BAS	1010	1040	Ha llegado
+SPACE3.BAS	1070	1070	Repone la ventana de la nave
+SPACE3.BAS	1075	1080	En Uru, con el rango más alto y sin el Magnetune, llega un SOS
+SPACE3.BAS	1085	1085	Y en Nantoka está quien lo mandó
+SPACE3.BAS	1090	1130	¿Aterrizar?
+SPACE3.BAS	1135	1135	Ruido del salto
+SPACE3.BAS	1140	1210	La nave baja hacia el planeta
+SPACE3.BAS	1215	1215	Si aún queda camino, vuelve
+SPACE3.BAS	1220	1260	La nave baja hacia el planeta
+SPACE3.BAS	1270	1300	Elegir destino: por dónde va el cursor
+SPACE3.BAS	1310	1570	Elegir destino: Uru, el Planeta Oscuro (solo con el Magnetune) o Nantoka
+SPACE3.BAS	1580	1580	Los nombres
+SPACE3.BAS	1590	1680	En tierra solo se va a los planetas que tienen ruta
+SPACE3.BAS	1690	1770	A medio camino solo se puede dar la vuelta
+SPACE3.BAS	1780	1970	Qué ruta es y cuántos años luz
+SPACE3.BAS	1980	2020	Pone el rumbo
+SPACE3.BAS	2030	2080	Los botones
+SPACE3.BAS	2090	2130	Los cursores en un menú
+SPACE3.BAS	2140	2170	Cursores en un menú de cuatro
+SPACE3.BAS	2180	2180	Elige el enemigo
+SPACE3.BAS	2190	2190	Un enemigo del espacio
+SPACE3.BAS	2191	2230	Los colores de los enemigos, y si es Fuma
+SPACE3.BAS	2240	2240	El primer enemigo
+SPACE3.BAS	2250	2270	Un enemigo del espacio
+SPACE3.BAS	2280	2280	Sale ya con algo de daño, al azar, hasta 80 %, y con la fuerza cambiada
+SPACE3.BAS	2290	2295	Lo anuncia y lo dibuja
+SPACE3.BAS	2300	2310	Lo dibuja
+SPACE3.BAS	2320	2355	Dibuja al enemigo
+SPACE3.BAS	2360	2360	Lo dibuja
+SPACE3.BAS	2370	2430	El menú de la pelea: disparar, espada, objeto o huir
+SPACE3.BAS	2440	2460	El menú de la pelea
+SPACE3.BAS	2470	2510	El menú de la pelea: disparar, espada, objeto o huir
+SPACE3.BAS	2520	2520	A lo elegido
+SPACE3.BAS	2530	2550	Huir depende del rango: cuanto más alto, más fácil
+SPACE3.BAS	2560	2570	Huir
+SPACE3.BAS	2575	2575	La música del espacio otra vez
+SPACE3.BAS	2580	2590	Huir
+SPACE3.BAS	2600	2630	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+SPACE3.BAS	2640	2710	El disparo, con los dibujos de esta parte
+SPACE3.BAS	2730	2740	El disparo, dibujado sobre la pantalla y borrado con lo que había debajo
+SPACE3.BAS	2750	2750	La fuerza del arma contra este enemigo
+SPACE3.BAS	3000	3020	Sin espada no hay espadazo
+SPACE3.BAS	3030	3035	El espadazo, con los dibujos de esta parte
+SPACE3.BAS	3040	3040	El espadazo: según cuál se lleve, un dibujo u otro
+SPACE3.BAS	3045	3140	El espadazo, con los dibujos de esta parte
+SPACE3.BAS	3150	3150	El espadazo: según cuál se lleve, un dibujo u otro
+SPACE3.BAS	3290	3290	La fuerza de la espada contra este enemigo
+SPACE3.BAS	3420	3425	Una explosión, en tres dibujos
+SPACE3.BAS	3430	3590	Explosiones y rayos, con los dibujos de esta parte
+SPACE3.BAS	3591	3591	Fuma usa la espada
+SPACE3.BAS	3600	3700	Explosiones y rayos, con los dibujos de esta parte
+SPACE3.BAS	3710	3740	Le toca al enemigo: un rayo que baja
+SPACE3.BAS	3750	3750	El daño es el del ataque del rayo
+SPACE3.BAS	3870	3950	Lo destruye: doce explosiones, que se pueden saltar con el botón
+SPACE3.BAS	3960	3960	Con el Sasanishiki encima y sin entregar, cuenta las victorias
+SPACE3.BAS	3970	3970	Lo destruye: doce explosiones, que se pueden saltar con el botón
+SPACE3.BAS	3980	4020	¿Acierta el héroe? Aquí R está sin rellenar, y vale cero: en tierra nunca falla
+SPACE3.BAS	4030	4030	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+SPACE3.BAS	4035	4035	Aquí el daño puede quedarse en nada
+SPACE3.BAS	4040	4050	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+SPACE3.BAS	4060	4060	Un poco más al azar, y partido por S2, que siempre vale 1
+SPACE3.BAS	4065	4070	El daño: la fuerza del arma entre la defensa del enemigo, con algo de azar
+SPACE3.BAS	4080	4120	A los 100 % cae
+SPACE3.BAS	4130	4180	Lo ha destruido: suma sus puntos
+SPACE3.BAS	4185	4185	Fuma llevaba el Magnetune
+SPACE3.BAS	4190	4230	Una vez de cada veinte queda un Naoruze
+SPACE3.BAS	4240	4240	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+SPACE3.BAS	4241	4243	El Magnetune: con él se encuentra el Planeta Oscuro
+SPACE3.BAS	4250	4290	¿Acierta el enemigo?
+SPACE3.BAS	4300	4300	Ruido del golpe
+SPACE3.BAS	4305	4320	Aquí el daño se parte entre 35
+SPACE3.BAS	4330	4350	El daño que recibe Randar, según su defensa. Con 100 % muere
+SPACE3.BAS	4360	4380	Otra ronda
+SPACE3.BAS	4390	4430	Usar el objeto de curar
+SPACE3.BAS	4470	4530	Gasta uno
+SPACE3.BAS	4540	4840	A la nave
+SPACE3.BAS	4850	4940	El espadazo del enemigo
+SPACE3.BAS	4960	5000	Repone el fondo entre estallido y estallido
+SPACE3.BAS	5010	5010	El daño es el del segundo ataque
+SPACE3.BAS	5100	5180	Randar muere: treinta explosiones, y al programa OVER
+SPACE3.BAS	5500	5590	La partida, al disco de la memoria
+SPACE3.BAS	5600	5660	Lee la partida del disco de la memoria
+SPACE3.BAS	5670	5670	Los mandos y el planeta
+SPACE3.BAS	5680	5690	Lee la partida del disco de la memoria
+SPACE3.BAS	5700	5740	Baja a Uru, al Planeta Oscuro o a Nantoka
+SPACE3.BAS	5800	5910	El SOS, y de dónde viene
+SPACE3.BAS	5990	6020	Se apunta
+SPACE3.BAS	6050	6070	Fuma
+SPACE3.BAS	6200	6260	Dice una frase
+SPACE3.BAS	8000	8070	Colores y nombres
+SPACE3.BAS	8080	8080	Los tres enemigos: daño, puntos, ataque, defensa, corrección de cada arma, lo que suelta, lo que falla y por dónde dispara
+SPACE3.BAS	8100	8100	ホエールンX: 822 puntos, ataque 2120, defensa 1780, falla el 30 %
+SPACE3.BAS	8110	8110	ビューティーフライ: 605 puntos, ataque 1740, defensa 1800, falla el 10 %
+SPACE3.BAS	8120	8120	ホワイトシップ: 450 puntos, ataque 1760, defensa 1700, falla el 20 %
+SPACE3.BAS	8125	8125	フーマ: 1000 puntos, ataque 2050, defensa 1700, falla el 10 %
+SPACE3.BAS	8130	8130	Los tres enemigos y Fuma
+SPACE3.BAS	8200	8210	Qué dibujo tiene cada espada
+SPACE3.BAS	8300	8340	Baja la música poco a poco y la calla
+BATTLE.BAS	10	20	La pelea final
+BATTLE.BAS	30	30	Arranque: memoria y ventana de gráficos
+BATTLE.BAS	40	80	Los dibujos de Dead Randar, el planeta y los menús. C guarda los colores para el final
+BATTLE.BAS	90	100	Lee la partida, y el canal de las letras
+BATTLE.BAS	110	110	La rutina que borra la ventana
+BATTLE.BAS	120	120	Borra la ventana de los textos
+BATTLE.BAS	240	290	Colores y sprites
+BATTLE.BAS	300	300	Siguiente sprite
+BATTLE.BAS	320	320	La música, y a elegir destino
+BATTLE.BAS	330	330	Los dieciséis colores
+BATTLE.BAS	340	400	Lee los colores y los apunta
+BATTLE.BAS	470	490	El menú de la nave
+BATTLE.BAS	500	510	Cierra el menú
+BATTLE.BAS	520	620	El Planeta Oscuro estalla
+BATTLE.BAS	900	1020	Dead Randar aparece a rayas, y luego se abre desde el centro
+BATTLE.BAS	1030	1030	El jefe aparece desde el centro, creciendo
+BATTLE.BAS	1040	1080	"¿Quién eres?" - "Yo soy Dead Randar"
+BATTLE.BAS	1090	1200	Guarda su dibujo limpio para poder borrar
+BATTLE.BAS	1300	1400	Sobra: es lo del barco pirata
+BATTLE.BAS	1800	1950	Dice una frase. Con D habla él, y se le mueve la boca
+BATTLE.BAS	2030	2080	Los botones
+BATTLE.BAS	2090	2130	Los cursores en un menú
+BATTLE.BAS	2140	2170	Cursores en un menú de cuatro
+BATTLE.BAS	2180	2180	Elige el enemigo
+BATTLE.BAS	2190	2290	Los números de la pelea
+BATTLE.BAS	2370	2430	El menú de la pelea: disparar, espada, objeto o huir
+BATTLE.BAS	2440	2440	El menú de la pelea
+BATTLE.BAS	2450	2450	El menú
+BATTLE.BAS	2460	2460	El menú de la pelea
+BATTLE.BAS	2470	2510	El menú de la pelea: disparar, espada, objeto o huir
+BATTLE.BAS	2520	2520	A lo elegido
+BATTLE.BAS	2530	2530	Huir depende del rango: cuanto más alto, más fácil
+BATTLE.BAS	2560	2560	"Si huyes ahora, estás loco"
+BATTLE.BAS	2570	2570	Ha escapado: otra vez al mapa
+BATTLE.BAS	2600	2750	El disparo: él saca el escudo
+BATTLE.BAS	3000	3290	El espadazo: también lo para
+BATTLE.BAS	3300	3370	El escudo de Dead Randar sube y baja
+BATTLE.BAS	3380	3380	Repone el dibujo del jefe
+BATTLE.BAS	3420	3425	Una explosión, en tres dibujos
+BATTLE.BAS	3430	3520	Explosiones y rayos, con los dibujos de esta parte
+BATTLE.BAS	3530	3550	Su ataque: el Bright Limit
+BATTLE.BAS	3600	3780	El rayo va creciendo en doce dibujos
+BATTLE.BAS	3800	3800	Le toca al enemigo: un rayo que baja
+BATTLE.BAS	3870	3940	Lo destruye: doce explosiones, que se pueden saltar con el botón
+BATTLE.BAS	3950	3950	Borra la ventana
+BATTLE.BAS	3960	4000	Pegarle no sirve de nada: se ríe
+BATTLE.BAS	4080	4080	Sigue su turno
+BATTLE.BAS	4110	4110	Lo ha destruido: suma sus puntos
+BATTLE.BAS	4120	4120	Una vez de cada veinte queda algo entre los restos: un Sugunaoru o un arma
+BATTLE.BAS	4250	4300	Lo que hace el Bright Limit, según la defensa
+BATTLE.BAS	4310	4330	El daño que recibe Randar, según su defensa. Con 100 % muere
+BATTLE.BAS	4340	4356	Si se aguanta: "¿Sigues vivo?"
+BATTLE.BAS	4360	4380	Otra ronda
+BATTLE.BAS	4390	4430	Usar la Sadameja: la armadura brilla
+BATTLE.BAS	4440	4450	Se le va toda la fuerza
+BATTLE.BAS	4460	4540	La pantalla se vuelve blanca, color a color
+BATTLE.BAS	4545	4550	Al final
+BATTLE.BAS	5100	5180	Randar muere: treinta explosiones, y al programa OVER
+BATTLE.BAS	5500	5580	La partida, al disco de la memoria
+BATTLE.BAS	5590	5590	De vuelta al espacio
+BATTLE.BAS	5600	5660	Lee la partida del disco de la memoria
+BATTLE.BAS	5670	5670	Los mandos y el planeta
+BATTLE.BAS	5680	5690	Lee la partida del disco de la memoria
+BATTLE.BAS	6500	6540	Espera un botón
+BATTLE.BAS	8000	8010	Los colores
+BATTLE.BAS	8030	8040	Colores y sprites
+BATTLE.BAS	8050	8050	El segundo sprite, igual que el primero
+BATTLE.BAS	8080	8100	Los números de Dead Randar
+BATTLE.BAS	8200	8210	Qué dibujo tiene cada espada
+OVER.BAS	10	20	Lo que pasa al morir. Aquí firma KEMSX
+OVER.BAS	30	70	Apaga la pantalla
+OVER.BAS	170	170	Prepara la pantalla del juego
+OVER.BAS	180	360	Los nombres y los números, como en el título
+OVER.BAS	370	480	La partida, al disco de la memoria, y a su pueblo
+OVER.BAS	500	720	Los nombres de todo
+OVER.BAS	730	790	"Has muerto"
+OVER.BAS	800	890	Espera un botón y lee la partida del disco: se vuelve a donde se guardó
+OVER.BAS	895	1100	Limpia lo que había y dibuja los objetos
+OVER.BAS	1200	1240	Baja la música poco a poco y la calla
+END.BAS	10	20	El final. "6/10 MASTER UP": el programa se dio por acabado un 10 de junio
+END.BAS	30	150	Los sprites y sus colores
+END.BAS	160	160	Los dibujos
+END.BAS	170	250	Los dibujos del final, comprimidos, en las cuatro páginas
+END.BAS	260	390	El acorazado cruza hacia el planeta
+END.BAS	400	400	La nave, en otro sitio de la pantalla
+END.BAS	410	570	El planeta estalla, en seis dibujos
+END.BAS	580	660	Josephine lo mira por la ventana
+END.BAS	670	690	Esperas
+END.BAS	700	810	Trozos del planeta por el cielo, al azar
+END.BAS	820	950	Se apaga el estallido
+END.BAS	960	1110	Una luz se acerca
+END.BAS	1120	1290	Randar vuelve, cada vez más grande
+END.BAS	1300	1590	Entra en el acorazado por la trampilla
+END.BAS	1600	1770	La puerta se abre poco a poco
+END.BAS	1780	1780	Una pausa larga
+END.BAS	1790	1930	El planeta azul, y la nave de vuelta
+END.BAS	1940	2010	Josephine parpadea
+END.BAS	2020	2340	Los créditos suben mientras la nave echa fuego
+END.BAS	2350	2380	El fuego del motor
+END.BAS	2390	2440	Pone dieciséis colores
+END.BAS	2450	2620	Los sprites y sus colores
+END.BAS	2630	2740	Los colores de cada escena
+END.BAS	2750	2780	Dónde van los trozos del planeta
+END.BAS	2790	3090	El equipo

@@ -1,0 +1,47 @@
+# el sector 0, el arranque de un disco formateado
+B 0xC000 ===== EL SECTOR DE ARRANQUE =====
+B 0xC000 El que pone FORMAT en un disco de dos caras. Busca MSXDOS.SYS y, como no esta, devuelve el mando a la ROM de disco, que arranca el BASIC y
+B 0xC000 ejecuta AUTOEXEC.BAS. El juego no lo cambia.
+L 0xC01E arranca  La ROM entra aqui; la primera vez, sin acarreo
+L 0xC02B arranca_C02B
+L 0xC058 error_disco  La ROM llama aqui si algo falla al leer
+L 0xC063 sin_msxdos  Si se vino al encender, al BASIC
+L 0xC06A otra_vez  Pide una tecla y lo intenta otra vez
+D 0xC000 0xC003 salto_pc  Un salto de PC, como en todos los discos
+D 0xC003 0xC00B marca  "MSX_04": el nombre que escribio el ordenador que lo formateo
+D 0xC00B 0xC01E formato  Los numeros del formato: 512 bytes por sector, 2 por trozo, 2 FAT, 112 fichas, 1.440 sectores, F9, 3 sectores por FAT, 9 por pista y 2 caras
+F 0xC00B w1,2,w2,1,w5
+D 0xC056 0xC058 errores  Donde esta la rutina que sigue, para los errores de disco
+F 0xC056 w1
+D 0xC079 0xC09F texto_error  "Boot error / Press any key for retry"
+D 0xC09F 0xC0C4 ficha_msxdos  La ficha para abrir MSXDOS.SYS
+D 0xC0C4 0xC200 ceros  El motivo de la llamada, y ceros
+C 0xC01E a la primera no hace nada
+C 0xC01F DE: donde guarda la ROM su gancho de errores
+C 0xC023 de quien es la llamada
+C 0xC026 los errores de disco, a 0xC058
+C 0xC02B la pila, debajo del programa
+C 0xC02E la ficha de MSXDOS.SYS
+C 0xC031 0F: abrir un fichero
+C 0xC033 el BDOS
+C 0xC036 FF: no esta
+C 0xC037 no esta: aqui acaba siempre este disco
+C 0xC03A desde 0x0100
+C 0xC03D 1A: donde se va a leer
+C 0xC03F el BDOS
+C 0xC042 trozos de un byte
+C 0xC048 16.128 como mucho
+C 0xC04E 27: leer
+C 0xC050 el BDOS
+C 0xC053 y a ejecutarlo
+C 0xC058 la direccion la pone la 0xC01F
+C 0xC05B que ha pasado
+C 0xC05E lector sin preparar
+C 0xC060 otra_vez: Pide una tecla y lo intenta otra vez
+C 0xC067 en la ROM de disco: arranca el BASIC de disco
+C 0xC06A el aviso
+C 0xC06D BDOS 9: escribirlo
+C 0xC06F el BDOS
+C 0xC072 BDOS 7: esperar una tecla
+C 0xC074 el BDOS
+C 0xC077 y otra vez a leer

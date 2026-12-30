@@ -1,0 +1,67 @@
+# BRN2-2.OBJ: el instalador de la musica
+B 0x9700 ===== INSTALAR LA MUSICA =====
+B 0x9700 BLOAD ...,R lo ejecuta. Busca una ranura con memoria en la pagina 1 (0x4000) y copia alli los 15.872 bytes que hay desde 0x9800: el
+B 0x9700 fichero solo trae 7.404, asi que el resto es lo que hubiera en la memoria.
+L 0x9700 instala  Mira las cuatro ranuras
+L 0x9705 mira_ranura  Una ranura
+L 0x9713 ampliada  Sus cuatro subranuras, una por una
+L 0x9737 otra_ranura  La siguiente
+L 0x973F hay_memoria  Guarda la ranura y busca su sitio en SLTATR
+L 0x974C sitio_ampliada  16 por ranura, mas 4 por subranura
+L 0x9759 pon_atributo  La casilla de su pagina 1
+L 0x97A4 prueba  Cero si en la ranura A hay memoria: escribe lo contrario y mira si se queda
+L 0x97AA prueba_byte  Un byte de cada 4 KB
+L 0x97D5 prueba_fin  Cero si es memoria
+D 0x97D8 0x9800 relleno  Relleno del ensamblador, a FF
+C 0x9700 EXPTBL: que ranuras estan ampliadas
+C 0x9703 la ranura 0
+C 0x9707 bit 7: tiene cuatro dentro
+C 0x970A la ranura tal cual
+C 0x970B prueba: Cero si en la ranura A hay memoria: escribe lo contrario y mira si se queda
+C 0x970E encontrada
+C 0x9711 otra_ranura: La siguiente
+C 0x9714 F000SSPP: ampliada, subranura 0
+C 0x9716 prueba: Cero si en la ranura A hay memoria: escribe lo contrario y mira si se queda
+C 0x9719 hay_memoria: Guarda la ranura y busca su sitio en SLTATR
+C 0x971D subranura 1
+C 0x971F prueba: Cero si en la ranura A hay memoria: escribe lo contrario y mira si se queda
+C 0x9722 hay_memoria: Guarda la ranura y busca su sitio en SLTATR
+C 0x9726 subranura 2
+C 0x9728 prueba: Cero si en la ranura A hay memoria: escribe lo contrario y mira si se queda
+C 0x972B hay_memoria: Guarda la ranura y busca su sitio en SLTATR
+C 0x972F subranura 3
+C 0x9731 prueba: Cero si en la ranura A hay memoria: escribe lo contrario y mira si se queda
+C 0x9734 hay_memoria: Guarda la ranura y busca su sitio en SLTATR
+C 0x973A solo hay cuatro
+C 0x973C mira_ranura: Una ranura
+C 0x973E sin memoria en la pagina 1 no se instala, y no lo dice
+C 0x973F ira en el `rst 30h` del gancho
+C 0x9743 ampliada
+C 0x9746 16 bytes por ranura
+C 0x974A pon_atributo: La casilla de su pagina 1
+C 0x9756 los bits de la subranura
+C 0x975C SLTATR mas uno
+C 0x9760 bit 5: atiende ordenes CALL
+C 0x9762 RSLREG: que hay ahora en cada pagina
+C 0x9765 la pagina 1, al fondo
+C 0x976C la misma cuenta, para la ranura que esta puesta: hay que reponerla luego
+C 0x9775 de EXPTBL a SLTTBL, cuatro bytes mas alla
+C 0x977D la que habia, a la pila
+C 0x977E la nueva
+C 0x9783 ENASLT la pone en la pagina 1
+C 0x9786 si ya habia un gancho guardado de antes, se respeta
+C 0x9791 y se copia todo
+C 0x979C la que estaba puesta vuelve
+C 0x979F ENASLT
+C 0x97A2 ENASLT deja las interrupciones cerradas
+C 0x97AB RDSLT
+C 0x97AE del reves
+C 0x97B4 WRSLT
+C 0x97BB RDSLT otra vez
+C 0x97BF distinto: no es memoria
+C 0x97C0 prueba_fin: Cero si es memoria
+C 0x97C3 es memoria: el byte vuelve a como estaba
+C 0x97C8 WRSLT
+C 0x97CD y prueba 4 KB mas alla, hasta 0x8000
+C 0x97D2 prueba_byte: Un byte de cada 4 KB
+C 0x97D4 con las cuatro bien, cero

@@ -1,0 +1,249 @@
+# DN1.BIN: mueve el mapa a oscuras
+B 0xCA20 ===== ANDAR POR EL MAPA A OSCURAS =====
+B 0xCA20 La misma rutina de HM1.BIN con otros numeros: solo pinta y mueve las tres casillas por tres del centro. Es la que se carga en la cueva de Mikan
+B 0xCA20 si no se lleva la Dark Light.
+L 0xCA20 anda  Mueve el mapa una casilla hacia donde diga 0xCA0F, que es lo que da STICK
+L 0xCA42 arriba  La fila que asoma por arriba
+L 0xCA7A abajo  La fila que asoma por abajo
+L 0xCAB0 derecha  La columna que asoma por la derecha
+L 0xCAE4 izquierda  La columna que asoma por la izquierda
+L 0xCB18 casilla_de_fila  Pinta una casilla de la fila nueva
+L 0xCB2E por_16  El numero de dibujo, por 16: su columna
+L 0xCB31 pon_dibujo_fila  Ya se sabe de donde copiar
+L 0xCB3A sigue_fila  La casilla de al lado
+L 0xCB4D casilla_de_columna  Pinta una casilla de la columna nueva
+L 0xCB63 por_16_columna  El numero de dibujo, por 16: su columna
+L 0xCB66 pon_dibujo_columna  Ya se sabe de donde copiar
+L 0xCB6F sigue_columna  La casilla de debajo
+L 0xCB86 renglon_de_dibujos  En que renglon de la hoja esta el dibujo: hay 16 por renglon
+L 0xCB9F segundo_renglon  Los dibujos 16 a 31
+L 0xCBA9 copia_casilla  Copia una casilla de 16 x 16 de la hoja de dibujos al borde de la pagina 2
+L 0xCBFE que_sigue  Segun si se pinta una fila o una columna
+L 0xCC0A copia_ventana  Lo que hay en la ventana, a la pagina 2, pegado a lo que se acaba de pintar
+L 0xCC32 a_la_pantalla  Y de ahi a la pantalla, corrido unos puntos
+L 0xCC5D un_paso  Corre la copia lo que diga 0xCA12
+L 0xCC79 paso_arriba  Hacia arriba
+L 0xCC89 paso_abajo  Hacia abajo
+L 0xCC97 paso_derecha  Hacia la derecha
+L 0xCCA5 paso_izquierda  Hacia la izquierda
+L 0xCCB5 copia_cuadro  Copia el cuadro de la ventana entero
+L 0xCD0F espera_vdp  Espera a que el VDP acabe la copia anterior
+L 0xCD1C lee_estado  Lee el registro de estado A del VDP y lo deja en 0xCA1F
+L 0xCD38 espera  Una espera
+L 0xCD3A espera_fuera  Cuarenta vueltas
+L 0xCD3C espera_dentro  De cien
+D 0xCC09 0xCC0A ret_suelto  Un RET al que no se llega nunca
+C 0xCA20 la casilla del heroe en el mapa
+C 0xCA23 0xCA08 la casilla que se pinta
+C 0xCA26 1: arriba
+C 0xCA28 0xCA0F hacia donde se anda
+C 0xCA2C arriba: La fila que asoma por arriba
+C 0xCA2F 3: derecha
+C 0xCA32 derecha: La columna que asoma por la derecha
+C 0xCA35 5: abajo
+C 0xCA38 abajo: La fila que asoma por abajo
+C 0xCA3B 7: izquierda
+C 0xCA3E izquierda: La columna que asoma por la izquierda
+C 0xCA41 en diagonal no se anda
+C 0xCA42 quita el acarreo para restar
+C 0xCA43 0xCA06 la casilla del heroe
+C 0xCA46 el mapa tiene 50 casillas de ancho
+C 0xCA49 el heroe, una fila mas arriba
+C 0xCA4C 0xCA06 la casilla del heroe
+C 0xCA4F 0xCA08 la casilla que se pinta
+C 0xCA52 la esquina de arriba a la izquierda: 2 x 50 + 1
+C 0xCA57 0xCA08 la casilla que se pinta
+C 0xCA5A la hoja de los dibujos esta en la pagina 2
+C 0xCA5D 0xCA02 de donde se copia: fila
+C 0xCA61 justo encima de la copia de la ventana
+C 0xCA64 0xCA0A a donde se copia: fila
+C 0xCA68 desde la columna 48
+C 0xCA6A 0xCA0C a donde se copia: columna
+C 0xCA6D casillas de 16 x 16
+C 0xCA6F 0xCA0D el lado de la casilla
+C 0xCA72 tres casillas: es lo que se ve a oscuras
+C 0xCA74 0xCA05 cuantas quedan
+C 0xCA77 casilla_de_fila: Pinta una casilla de la fila nueva
+C 0xCA7B 0xCA06 la casilla del heroe
+C 0xCA7E una fila entera
+C 0xCA81 el heroe, una fila mas abajo
+C 0xCA83 0xCA06 la casilla del heroe
+C 0xCA86 0xCA08 la casilla que se pinta
+C 0xCA89 la esquina de abajo a la izquierda: 2 x 50 - 1
+C 0xCA8D 0xCA08 la casilla que se pinta
+C 0xCA93 0xCA02 de donde se copia: fila
+C 0xCA97 justo debajo de la copia de la ventana
+C 0xCA9A 0xCA0A a donde se copia: fila
+C 0xCA9E desde la columna 48
+C 0xCAA0 0xCA0C a donde se copia: columna
+C 0xCAA3 casillas de 16 x 16
+C 0xCAA5 0xCA0D el lado de la casilla
+C 0xCAA8 tres casillas: es lo que se ve a oscuras
+C 0xCAAA 0xCA05 cuantas quedan
+C 0xCAAD casilla_de_fila: Pinta una casilla de la fila nueva
+C 0xCAB1 0xCA06 la casilla del heroe
+C 0xCAB4 el heroe, a la derecha
+C 0xCAB6 0xCA06 la casilla del heroe
+C 0xCAB9 0xCA08 la casilla que se pinta
+C 0xCABC la de arriba a la derecha: 50 - 2
+C 0xCAC1 0xCA08 la casilla que se pinta
+C 0xCAC7 0xCA02 de donde se copia: fila
+C 0xCACB la columna nueva empieza a la altura de la copia
+C 0xCACE 0xCA0A a donde se copia: fila
+C 0xCAD2 pegada a la derecha de la copia
+C 0xCAD4 0xCA0C a donde se copia: columna
+C 0xCAD7 casillas de 16 x 16
+C 0xCAD9 0xCA0D el lado de la casilla
+C 0xCADC tres casillas: es lo que se ve a oscuras
+C 0xCADE 0xCA05 cuantas quedan
+C 0xCAE1 casilla_de_columna: Pinta una casilla de la columna nueva
+C 0xCAE5 0xCA06 la casilla del heroe
+C 0xCAE8 el heroe, a la izquierda
+C 0xCAEA 0xCA06 la casilla del heroe
+C 0xCAED 0xCA08 la casilla que se pinta
+C 0xCAF0 la de arriba a la izquierda: 50 + 2
+C 0xCAF5 0xCA08 la casilla que se pinta
+C 0xCAFB 0xCA02 de donde se copia: fila
+C 0xCAFF la columna nueva empieza a la altura de la copia
+C 0xCB02 0xCA0A a donde se copia: fila
+C 0xCB06 pegada a la izquierda de la copia
+C 0xCB08 0xCA0C a donde se copia: columna
+C 0xCB0B casillas de 16 x 16
+C 0xCB0D 0xCA0D el lado de la casilla
+C 0xCB10 tres casillas: es lo que se ve a oscuras
+C 0xCB12 0xCA05 cuantas quedan
+C 0xCB15 casilla_de_columna: Pinta una casilla de la columna nueva
+C 0xCB18 1: se esta pintando una fila
+C 0xCB1A 0xCA10 1 fila, 2 columna
+C 0xCB1D 0xCA08 la casilla que se pinta
+C 0xCB20 que dibujo hay en esa casilla
+C 0xCB21 renglon_de_dibujos: En que renglon de la hoja esta el dibujo: hay 16 por renglon
+C 0xCB27 el dibujo 0 no hay que multiplicarlo
+C 0xCB2F por_16: El numero de dibujo, por 16: su columna
+C 0xCB34 0xCA00 de donde se copia: columna
+C 0xCB37 copia_casilla: Copia una casilla de 16 x 16 de la hoja de dibujos al borde de la pagina 2
+C 0xCB3A 16 puntos a la derecha
+C 0xCB3C 0xCA0C a donde se copia: columna
+C 0xCB40 0xCA0C a donde se copia: columna
+C 0xCB43 0xCA08 la casilla que se pinta
+C 0xCB46 la casilla siguiente del mapa
+C 0xCB47 0xCA08 la casilla que se pinta
+C 0xCB4A casilla_de_fila: Pinta una casilla de la fila nueva
+C 0xCB4D 2: se esta pintando una columna
+C 0xCB4F 0xCA10 1 fila, 2 columna
+C 0xCB52 0xCA08 la casilla que se pinta
+C 0xCB55 que dibujo hay en esa casilla
+C 0xCB56 renglon_de_dibujos: En que renglon de la hoja esta el dibujo: hay 16 por renglon
+C 0xCB5C el dibujo 0 no hay que multiplicarlo
+C 0xCB64 por_16_columna: El numero de dibujo, por 16: su columna
+C 0xCB69 0xCA00 de donde se copia: columna
+C 0xCB6C copia_casilla: Copia una casilla de 16 x 16 de la hoja de dibujos al borde de la pagina 2
+C 0xCB6F 16 puntos mas abajo
+C 0xCB72 0xCA0A a donde se copia: fila
+C 0xCB76 0xCA0A a donde se copia: fila
+C 0xCB79 0xCA08 la casilla que se pinta
+C 0xCB7C la misma columna, una fila mas abajo
+C 0xCB80 0xCA08 la casilla que se pinta
+C 0xCB83 casilla_de_columna: Pinta una casilla de la columna nueva
+C 0xCB86 el primer renglon: 0 a 15
+C 0xCB89 0xCA02 de donde se copia: fila
+C 0xCB90 del 32 en adelante
+C 0xCB93 segundo_renglon: Los dibujos 16 a 31
+C 0xCB98 el tercero
+C 0xCB9B 0xCA02 de donde se copia: fila
+C 0xCBA2 el segundo
+C 0xCBA5 0xCA02 de donde se copia: fila
+C 0xCBA9 espera_vdp: que acabe la copia anterior
+C 0xCBAC el puerto en el que se escribe al VDP
+C 0xCBB1 registro 32, y los que siguen solos (R#17)
+C 0xCBBA a R#44 no: el puerto de los registros seguidos
+C 0xCBBD de donde: columna
+C 0xCBC4 de donde: fila
+C 0xCBCB a donde: columna
+C 0xCBD3 a donde: fila
+C 0xCBDB cuanto: ancho
+C 0xCBE3 y alto
+C 0xCBE7 sin color, y hacia abajo a la derecha
+C 0xCBEC HMMM: copiar de VRAM a VRAM byte a byte
+C 0xCBF1 una casilla menos
+C 0xCBF5 0xCA05 cuantas quedan
+C 0xCBF8 que_sigue: Segun si se pinta una fila o una columna
+C 0xCBFB ya esta todo el borde
+C 0xCBFE 0xCA10 1 fila, 2 columna
+C 0xCC01 1: fila; 2: columna
+C 0xCC02 sigue_fila: La casilla de al lado
+C 0xCC06 sigue_columna: La casilla de debajo
+C 0xCC0A solo el centro de la ventana, en (48, 56)
+C 0xCC10 0xCA00 de donde se copia: columna
+C 0xCC13 0xCA02 de donde se copia: fila
+C 0xCC17 a la misma columna
+C 0xCC1A 0xCA0C a donde se copia: columna
+C 0xCC1E de la pagina 2
+C 0xCC21 0xCA08 la casilla que se pinta
+C 0xCC25 48 x 48: tres casillas por tres
+C 0xCC27 0xCA0A a donde se copia: fila
+C 0xCC2A 1: a la ida
+C 0xCC2C 0xCA0B 1 a la ida, 2 a la vuelta
+C 0xCC2F copia_cuadro: Copia el cuadro de la ventana entero
+C 0xCC35 ahora, de la pagina 2
+C 0xCC38 0xCA00 de donde se copia: columna
+C 0xCC3B 0xCA02 de donde se copia: fila
+C 0xCC42 0xCA0C a donde se copia: columna
+C 0xCC46 al centro de la ventana, en (48, 56)
+C 0xCC49 0xCA08 la casilla que se pinta
+C 0xCC4D 48 x 48: tres casillas por tres
+C 0xCC4F 0xCA0A a donde se copia: fila
+C 0xCC52 en cuantos pasos se corre
+C 0xCC55 0xCA05 cuantas quedan
+C 0xCC58 2: a la vuelta
+C 0xCC5A 0xCA0B 1 a la ida, 2 a la vuelta
+C 0xCC5D el mismo mando de antes
+C 0xCC5F 0xCA0F hacia donde se anda
+C 0xCC63 paso_arriba: Hacia arriba
+C 0xCC69 paso_derecha: Hacia la derecha
+C 0xCC6F paso_abajo: Hacia abajo
+C 0xCC75 paso_izquierda: Hacia la izquierda
+C 0xCC78 si no es ninguno de los cuatro, nada
+C 0xCC79 0xCA02 de donde se copia: fila
+C 0xCC7C cuantos puntos por paso
+C 0xCC83 0xCA02 de donde se copia: fila
+C 0xCC86 copia_cuadro: Copia el cuadro de la ventana entero
+C 0xCC89 0xCA02 de donde se copia: fila
+C 0xCC8C cuantos puntos por paso
+C 0xCC91 0xCA02 de donde se copia: fila
+C 0xCC94 copia_cuadro: Copia el cuadro de la ventana entero
+C 0xCC97 0xCA00 de donde se copia: columna
+C 0xCC9A cuantos puntos por paso
+C 0xCC9F 0xCA00 de donde se copia: columna
+C 0xCCA2 copia_cuadro: Copia el cuadro de la ventana entero
+C 0xCCA5 0xCA00 de donde se copia: columna
+C 0xCCA8 cuantos puntos por paso
+C 0xCCAF 0xCA00 de donde se copia: columna
+C 0xCCB2 copia_cuadro: Copia el cuadro de la ventana entero
+C 0xCCB5 espera_vdp: que acabe la copia anterior
+C 0xCCBD registro 32, y los que siguen solos
+C 0xCCC9 de donde: columna
+C 0xCCD0 de donde: fila
+C 0xCCD7 a donde: columna
+C 0xCCDF a donde: fila
+C 0xCCE7 lado del cuadro
+C 0xCCEF el alto es igual que el ancho
+C 0xCCF8 HMMM: copiar de VRAM a VRAM byte a byte
+C 0xCCFD la primera vez guarda; las demas ensenia
+C 0xCD01 a_la_pantalla: Y de ahi a la pantalla, corrido unos puntos
+C 0xCD04 0xCA05 cuantas quedan
+C 0xCD07 un paso menos
+C 0xCD08 0xCA05 cuantas quedan
+C 0xCD0B un_paso: Corre la copia lo que diga 0xCA12
+C 0xCD0F S#2
+C 0xCD11 lee_estado: Lee el registro de estado A del VDP y lo deja en 0xCA1F
+C 0xCD14 0xCA1F lo leido del VDP
+C 0xCD17 el bit 0 dice que el VDP sigue copiando
+C 0xCD18 espera_vdp: Espera a que el VDP acabe la copia anterior
+C 0xCD1D el puerto de estado
+C 0xCD24 R#15: que registro de estado se quiere
+C 0xCD2A y se lee
+C 0xCD2C 0xCA1F lo leido del VDP
+C 0xCD2F deja puesto el S#0, que es el que espera la BIOS
+C 0xCD3C espera_dentro: De cien
+C 0xCD3F espera_fuera: Cuarenta vueltas

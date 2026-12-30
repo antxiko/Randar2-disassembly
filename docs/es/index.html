@@ -1,0 +1,99 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Randar II - desensamblado comentado</title>
+<style>
+:root{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;--linea:#23262e;
+  --rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}
+@media (prefers-color-scheme:light){:root{--tinta:#191a1e;--suave:#5a5d66;--fondo:#e9e7e1;
+  --panel:#f7f6f2;--linea:#d0cdc5;--rojo:#b23f34;--cyan:#1c6b7c;--verde:#2b7734;--oro:#8a7420}}
+:root[data-theme="dark"]{--tinta:#cfd0d4;--suave:#83868f;--fondo:#000;--panel:#0c0e13;
+  --linea:#23262e;--rojo:#ff897d;--cyan:#65dbef;--verde:#3eb849;--oro:#ded087}
+:root[data-theme="light"]{--tinta:#191a1e;--suave:#5a5d66;--fondo:#e9e7e1;--panel:#f7f6f2;
+  --linea:#d0cdc5;--rojo:#b23f34;--cyan:#1c6b7c;--verde:#2b7734;--oro:#8a7420}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--tinta);padding:0 1.25rem 6rem;
+  font:15px/1.7 ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.w{max-width:1120px;margin:0 auto}
+.n{max-width:68ch}
+h1,h2,h3,h4{font-weight:400;text-wrap:balance}
+a{color:var(--cyan)}
+img{image-rendering:pixelated;max-width:100%;height:auto;display:block}
+header.top{display:flex;flex-direction:column;align-items:center;gap:1.5rem;
+  padding:4rem 0 2rem;text-align:center}
+header.top img{width:min(100%,642px)}
+.claim{max-width:60ch;color:var(--suave);font-size:1.05rem}
+.claim b{color:var(--tinta);font-weight:400}
+.ficha{display:flex;flex-wrap:wrap;justify-content:center;gap:0 1.5rem;width:100%;
+  font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--suave);
+  border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);padding:.85rem 0}
+.ficha b{color:var(--rojo);font-weight:400}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:center;padding:1.25rem 0;
+  font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+nav a{color:var(--suave);text-decoration:none;border-bottom:1px solid transparent}
+nav a:hover,nav a:focus{color:var(--tinta);border-bottom-color:var(--rojo)}
+nav.docs{border-top:1px solid var(--linea);border-bottom:1px solid var(--linea);
+  margin-bottom:1rem}
+section{margin-top:4.5rem;scroll-margin-top:1rem}
+section>h2{font-size:1rem;letter-spacing:.1em;text-transform:uppercase;
+  border-left:3px solid var(--rojo);padding-left:.9rem;margin:0 0 1.5rem}
+.cifras{display:grid;gap:1px;background:var(--linea);border:1px solid var(--linea);
+  grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.cifra{background:var(--panel);padding:1.1rem}
+.cifra b{display:block;font-size:1.7rem;color:var(--oro);font-weight:400;
+  font-variant-numeric:tabular-nums;line-height:1.2}
+.cifra span{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--suave)}
+.hall{border-top:1px solid var(--linea);padding-top:1.75rem;margin-top:2.5rem}
+.hall:first-of-type{border-top:0;padding-top:0;margin-top:0}
+.hall h3{margin:0 0 .75rem;font-size:1.15rem;color:var(--rojo)}
+.hall h4{color:var(--oro);margin:1.5rem 0 .5rem;font-size:.95rem}
+.hall p{margin:0 0 1rem}
+pre.asm{background:var(--panel);border-left:2px solid var(--verde);margin:1.25rem 0;
+  padding:1rem 1.1rem;overflow-x:auto;font-size:13px;line-height:1.6;color:var(--tinta)}
+.par{display:grid;gap:1.25rem;grid-template-columns:1fr}
+@media(min-width:820px){.par{grid-template-columns:1fr 1fr}}
+.par figure{margin:0}
+table{border-collapse:collapse;width:100%;margin:1.25rem 0;font-size:13px;display:block;
+  overflow-x:auto}
+th,td{text-align:left;padding:.5rem .75rem;border-bottom:1px solid var(--linea)}
+th{color:var(--suave);font-weight:400;font-size:11px;letter-spacing:.07em;text-transform:uppercase}
+td.num{font-variant-numeric:tabular-nums;color:var(--oro)}
+.nivel{margin-top:2rem}
+.nivel h3{margin:0 0 .9rem;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase}
+.nivel em{color:var(--cyan);font-style:normal}
+.sep{color:var(--suave);margin:0 .6rem}
+.rejilla{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.rejilla figure{margin:0;background:var(--panel);box-shadow:0 0 0 1px var(--linea)}
+.rejilla figcaption{display:flex;justify-content:space-between;padding:.45rem .65rem;
+  font-size:11px;color:var(--suave);border-top:1px solid var(--linea)}
+.dir{font-variant-numeric:tabular-nums;color:var(--verde)}
+footer{margin-top:5rem;padding-top:1.5rem;border-top:1px solid var(--linea);
+  color:var(--suave);font-size:12px}
+
+/* Aviso de trabajo en curso: tiene que verse antes que las cifras, porque un
+   100% mal leido hace mas dano que no ponerlo. */
+.aviso{background:#3a2a10;border-left:3px solid var(--oro);margin:1.5rem auto;
+  padding:1rem 1.2rem;max-width:900px;border-radius:4px}
+.aviso p{margin:0;color:var(--tinta);font-size:15px;line-height:1.65}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:1.5rem;margin:1.5rem 0}
+.galeria figure{margin:0}
+.galeria img{width:100%;height:auto;image-rendering:pixelated;
+  border:1px solid var(--linea);border-radius:3px}
+.galeria figcaption{color:var(--suave);font-size:13px;margin-top:.5rem}
+td audio{min-width:270px}
+audio{display:block;width:100%;max-width:640px;margin:.75rem 0 1.5rem}
+</style>
+<header class="top">
+  <img src="data:image/png;base64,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" alt="Randar II">
+  <p class="claim">Un juego de rol en el que una bola azul pilota un robot por ocho planetas. Aqu&iacute; est&aacute;n <b>los once mapas enteros, con todos los cofres</b>, <b>los sesenta enemigos en movimiento</b>, toda la historia traducida y <b>la gu&iacute;a para acabarlo</b>, sacada del propio programa. Y lo que no se ve jugando: <b>un cofre de 40.000 GOLD que se vuelve a llenar</b>, <b>un taller que te deja con dinero negativo</b> y <b>una m&uacute;sica escondida que ning&uacute;n programa toca</b>.</p>
+  <p class="ficha"><b>Compile</b> - <b>1989</b> - <b>disquete</b>, en BASIC - <b>MSX2</b> - Volcado <b>bb608364...</b></p>
+</header>
+<p class="ficha" style="border:1px solid var(--oro);padding:.8em 1em;margin:1.5em 0">
+<b>Aqu&iacute; no hay capturas de otro emulador.</b> Cada imagen sale de <b>leer el disquete</b> o de <b>ejecutarlo</b> en un emulador nuestro. A casi todas las escenas se llega con una partida preparada; donde adem&aacute;s hemos tocado algo, est&aacute; dicho.</p>
+<nav><a href="EL-JUEGO.html">El juego</a><a href="LA-GUIA.html">La gu&iacute;a</a><a href="LOS-MAPAS.html">Los mapas</a><a href="LOS-ENEMIGOS.html">Los enemigos</a><a href="LAS-PIEZAS.html">Las piezas</a><a href="LA-HISTORIA.html">La historia</a><a href="EL-SONIDO.html">El sonido</a><a href="LOS-TEXTOS.html">Los textos</a><span style="opacity:.35">|</span><a href="SECRETOS-Y-FALLOS.html">Secretos y fallos</a><span style="opacity:.35">|</span><a href="EL-DISQUETE.html">El disquete</a><a href="POR-DENTRO.html">Por dentro</a><a href="../" style="margin-left:auto;color:var(--oro)">In English</a></nav>
+<section id="numbers">
+  <h2>El disquete en cifras</h2>
+  <div class="cifras"><div class="cifra"><b>100 %</b><span>del binario explicado</span></div><div class="cifra"><b>1.208</b><span>rutinas y etiquetas</span></div><div class="cifra"><b>44,5 %</b><span>del listado comentado</span></div><div class="cifra"><b>17.977</b><span>bytes de código</span></div><div class="cifra"><b>52.303</b><span>bytes de datos</span></div><div class="cifra"><b>0</b><span>bytes sin identificar</span></div></div>
+</section>
+<section id="pages"><h2>Lo que hay dentro</h2><div class="hall"><h3>El juego</h3><ul><li><a href="EL-JUEGO.html">El juego</a>: qu&eacute; es, los mandos, la pantalla y c&oacute;mo te haces m&aacute;s fuerte.</li><li><a href="LA-GUIA.html">La gu&iacute;a</a>: del primer planeta al &uacute;ltimo jefe, paso a paso.</li><li><a href="LOS-MAPAS.html">Los mapas</a>: el espacio, cinco campos y seis cuevas, con cada cofre y cada escalera.</li><li><a href="LOS-ENEMIGOS.html">Los enemigos</a>: los sesenta, en movimiento y con sus n&uacute;meros.</li><li><a href="LAS-PIEZAS.html">Las piezas</a>: cada arma, armadura, escudo y motor: qu&eacute; hace, qu&eacute; cuesta y d&oacute;nde est&aacute;.</li><li><a href="LA-HISTORIA.html">La historia</a>: escena a escena, traducida, hasta los cr&eacute;ditos.</li><li><a href="EL-SONIDO.html">El sonido</a>: todas las m&uacute;sicas y los ruidos, por los dos chips.</li><li><a href="LOS-TEXTOS.html">Los textos</a>: los 403, en japon&eacute;s y traducidos.</li></ul></div><div class="hall"><h3>Curiosidades</h3><ul><li><a href="SECRETOS-Y-FALLOS.html">Secretos y fallos</a>: dinero f&aacute;cil, la m&uacute;sica escondida y en qu&eacute; se equivocaron.</li></ul></div><div class="hall"><h3>Por dentro</h3><ul><li><a href="EL-DISQUETE.html">El disquete</a>: qui&eacute;n lo hizo, y la copia retocada que circula.</li><li><a href="POR-DENTRO.html">Por dentro</a>: rehacer el disquete, c&oacute;mo se pasan la partida veintiocho programas, y las cifras.</li></ul></div></section>
+<footer><p>Esto es trabajo de documentación y preservación: el código y los gráficos siguen siendo de sus autores y de Compile, y la imagen del disquete no se distribuye.</p></footer>
